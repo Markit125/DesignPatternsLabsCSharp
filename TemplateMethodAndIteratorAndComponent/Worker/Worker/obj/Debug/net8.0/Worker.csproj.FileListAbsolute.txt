@@ -1,0 +1,14 @@
+C:\Labs\CSharp\TemplateMethodAndIteratorAndComponent\Worker\Worker\obj\Debug\net8.0\Worker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Labs\CSharp\TemplateMethodAndIteratorAndComponent\Worker\Worker\obj\Debug\net8.0\Worker.AssemblyInfoInputs.cache
+C:\Labs\CSharp\TemplateMethodAndIteratorAndComponent\Worker\Worker\obj\Debug\net8.0\Worker.AssemblyInfo.cs
+C:\Labs\CSharp\TemplateMethodAndIteratorAndComponent\Worker\Worker\obj\Debug\net8.0\Worker.csproj.CoreCompileInputs.cache
+C:\Labs\CSharp\TemplateMethodAndIteratorAndComponent\Worker\Worker\bin\Debug\net8.0\Worker.exe
+C:\Labs\CSharp\TemplateMethodAndIteratorAndComponent\Worker\Worker\bin\Debug\net8.0\Worker.deps.json
+C:\Labs\CSharp\TemplateMethodAndIteratorAndComponent\Worker\Worker\bin\Debug\net8.0\Worker.runtimeconfig.json
+C:\Labs\CSharp\TemplateMethodAndIteratorAndComponent\Worker\Worker\bin\Debug\net8.0\Worker.dll
+C:\Labs\CSharp\TemplateMethodAndIteratorAndComponent\Worker\Worker\bin\Debug\net8.0\Worker.pdb
+C:\Labs\CSharp\TemplateMethodAndIteratorAndComponent\Worker\Worker\obj\Debug\net8.0\Worker.dll
+C:\Labs\CSharp\TemplateMethodAndIteratorAndComponent\Worker\Worker\obj\Debug\net8.0\refint\Worker.dll
+C:\Labs\CSharp\TemplateMethodAndIteratorAndComponent\Worker\Worker\obj\Debug\net8.0\Worker.pdb
+C:\Labs\CSharp\TemplateMethodAndIteratorAndComponent\Worker\Worker\obj\Debug\net8.0\Worker.genruntimeconfig.cache
+C:\Labs\CSharp\TemplateMethodAndIteratorAndComponent\Worker\Worker\obj\Debug\net8.0\ref\Worker.dll

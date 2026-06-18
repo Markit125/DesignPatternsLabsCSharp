@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Labs\\CSharp\\ObserverAndDecorator\\Observer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F95A492-EC36-48EE-8059-C8327F9078BA}|Observer\\Observer.csproj|c:\\labs\\csharp\\observeranddecorator\\observer\\observer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F95A492-EC36-48EE-8059-C8327F9078BA}|Observer\\Observer.csproj|solutionrelative:observer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F95A492-EC36-48EE-8059-C8327F9078BA}|Observer\\Observer.csproj|c:\\labs\\csharp\\observeranddecorator\\observer\\observer\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F95A492-EC36-48EE-8059-C8327F9078BA}|Observer\\Observer.csproj|solutionrelative:observer\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F95A492-EC36-48EE-8059-C8327F9078BA}|Observer\\Observer.csproj|c:\\labs\\csharp\\observeranddecorator\\observer\\observer\\observers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F95A492-EC36-48EE-8059-C8327F9078BA}|Observer\\Observer.csproj|solutionrelative:observer\\observers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F95A492-EC36-48EE-8059-C8327F9078BA}|Observer\\Observer.csproj|c:\\labs\\csharp\\observeranddecorator\\observer\\observer\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F95A492-EC36-48EE-8059-C8327F9078BA}|Observer\\Observer.csproj|solutionrelative:observer\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F95A492-EC36-48EE-8059-C8327F9078BA}|Observer\\Observer.csproj|c:\\labs\\csharp\\observeranddecorator\\observer\\observer\\iordernotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F95A492-EC36-48EE-8059-C8327F9078BA}|Observer\\Observer.csproj|solutionrelative:observer\\iordernotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F95A492-EC36-48EE-8059-C8327F9078BA}|Observer\\Observer.csproj|c:\\labs\\csharp\\observeranddecorator\\observer\\observer\\iorderobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F95A492-EC36-48EE-8059-C8327F9078BA}|Observer\\Observer.csproj|solutionrelative:observer\\iorderobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F95A492-EC36-48EE-8059-C8327F9078BA}|Observer\\Observer.csproj|c:\\labs\\csharp\\observeranddecorator\\observer\\observer\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F95A492-EC36-48EE-8059-C8327F9078BA}|Observer\\Observer.csproj|solutionrelative:observer\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\ObserverAndDecorator\\Observer\\Observer\\OrderService.cs",
+              "RelativeDocumentMoniker": "Observer\\OrderService.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\ObserverAndDecorator\\Observer\\Observer\\OrderService.cs",
+              "RelativeToolTip": "Observer\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T21:32:11.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\ObserverAndDecorator\\Observer\\Observer\\IOrderService.cs",
+              "RelativeDocumentMoniker": "Observer\\IOrderService.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\ObserverAndDecorator\\Observer\\Observer\\IOrderService.cs",
+              "RelativeToolTip": "Observer\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T21:31:49.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IOrderNotifier.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\ObserverAndDecorator\\Observer\\Observer\\IOrderNotifier.cs",
+              "RelativeDocumentMoniker": "Observer\\IOrderNotifier.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\ObserverAndDecorator\\Observer\\Observer\\IOrderNotifier.cs",
+              "RelativeToolTip": "Observer\\IOrderNotifier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T21:31:03.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Observers.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\ObserverAndDecorator\\Observer\\Observer\\Observers.cs",
+              "RelativeDocumentMoniker": "Observer\\Observers.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\ObserverAndDecorator\\Observer\\Observer\\Observers.cs",
+              "RelativeToolTip": "Observer\\Observers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T21:30:25.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\ObserverAndDecorator\\Observer\\Observer\\Order.cs",
+              "RelativeDocumentMoniker": "Observer\\Order.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\ObserverAndDecorator\\Observer\\Observer\\Order.cs",
+              "RelativeToolTip": "Observer\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T21:28:41.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IOrderObserver.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\ObserverAndDecorator\\Observer\\Observer\\IOrderObserver.cs",
+              "RelativeDocumentMoniker": "Observer\\IOrderObserver.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\ObserverAndDecorator\\Observer\\Observer\\IOrderObserver.cs",
+              "RelativeToolTip": "Observer\\IOrderObserver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T21:28:04.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\ObserverAndDecorator\\Observer\\Observer\\Program.cs",
+              "RelativeDocumentMoniker": "Observer\\Program.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\ObserverAndDecorator\\Observer\\Observer\\Program.cs",
+              "RelativeToolTip": "Observer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T21:27:24.676Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

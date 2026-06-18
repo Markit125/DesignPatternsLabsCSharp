@@ -1,0 +1,170 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="14.82" multi-file="no" uid="simp72da26e3c0364783b87bb85db9276f39" creation-date="06/15/2025 20:02:39">
+  <meta>
+    <name>DocumentPrinter</name>
+    <authors> </authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>3</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="generalization" type="Generalization" />
+        <value>4</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlClassDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.OperationField</type>
+        <value>11</value>
+      </counter>
+    </fields>
+  </counters>
+  <alias-groups />
+  <management uid="md-e958cec639f84e7fba553da66562a5ab" name="" task-id-sequence="0">
+    <persons>
+      <person id="">
+        <first-name />
+        <last-name />
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-495498fe868a4b9b9dd9b26722086330" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types>
+        <type id="void" name="void" />
+      </types>
+    </custom-types>
+  </types>
+  <items />
+  <models>
+    <model id="pb57276401a404e4dbeebfbcfbf4e9835_125314143" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>06/15/2025 20:02:58</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-class" id="pa0f1cb3e9a1a4d63a49e82d7ae2b9911_870483809" name="ClassDiagram1" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>06/15/2025 20:02:58</creation-date>
+          <change-date>06/15/2025 20:06:15</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="d173a234e1dc4aef9d8d1c2aeb1a0cc2" cid="GNR003" type="generalization" creator="" creation-date="06/15/2025 20:06:15" from="7f08b6957f8242e3ac0c2c360a960057" to="a797c1c42d0540d186361ded3335064e" visibility="package" />
+          <item id="dc828d55d4b34c0892e6c17ec79d9faa" cid="C002" type="class" name="HTMLDocument" creator="" creation-date="06/15/2025 20:03:47">
+            <operations>
+              <operation id="o10497f5283fc49749d913d1d9018fe29744" cid="OP005" name="PrintBody" creation-date="06/15/2025 20:03:54" type="void" type-id="void" visibility="public" />
+              <operation id="odc083ae3dda54ef98f342a12ee126a8d732" cid="OP006" name="PrintFooter" creation-date="06/15/2025 20:04:00" type="void" type-id="void" visibility="public" />
+              <operation id="o788bc26456b446e29e00cb64e0e9190f670" cid="OP007" name="PrintHeader" creation-date="06/15/2025 20:04:07" type="void" type-id="void" visibility="public" />
+            </operations>
+          </item>
+          <item id="a797c1c42d0540d186361ded3335064e" cid="C001" type="class" name="Document" creator="" creation-date="06/15/2025 20:03:03">
+            <operations>
+              <operation id="ob29a465339434fa6853b7170c2599cbf959" cid="OP001" name="Print" creation-date="06/15/2025 20:03:07" type="void" type-id="void" visibility="public" />
+              <operation id="o646ec50371794257a1256fb7850acfe9257" cid="OP002" name="PrintBody" creation-date="06/15/2025 20:03:14" type="void" type-id="void" visibility="public" />
+              <operation id="o727627f8e04440fba1d03da5d39f0319657" cid="OP003" name="PrintFooter" creation-date="06/15/2025 20:03:23" type="void" type-id="void" visibility="public" />
+              <operation id="o4aaa6a4eb4fe491a8ef9c48ea789a71c922" cid="OP004" name="PrintHeader" creation-date="06/15/2025 20:03:31" type="void" type-id="void" visibility="public" />
+            </operations>
+          </item>
+          <item id="30b85a640d014cf98692395f69334e02" cid="GNR001" type="generalization" creator="" creation-date="06/15/2025 20:06:13" from="dc828d55d4b34c0892e6c17ec79d9faa" to="a797c1c42d0540d186361ded3335064e" visibility="package" />
+          <item id="7f08b6957f8242e3ac0c2c360a960057" cid="C003" type="class" name="XMLDocument" creator="" creation-date="06/15/2025 20:04:15">
+            <owned-items />
+            <operations>
+              <operation id="o6d14b140a84d413c95428caa931d6c22621" cid="OP008" name="PrintBody" creation-date="06/15/2025 20:04:25" type="void" type-id="void" visibility="public" />
+              <operation id="o4123708a76924182a54b69f12ff7d668782" cid="OP009" name="PrintFooter" creation-date="06/15/2025 20:04:31" type="void" type-id="void" visibility="public" />
+              <operation id="ocba9bbff41a34e25a9685fdb5c3828da119" cid="OP010" name="PrintHeader" creation-date="06/15/2025 20:04:40" type="void" type-id="void" visibility="public" />
+            </operations>
+          </item>
+        </abstract-items>
+        <layer id="758b2935c9524b10b312a92517eb95ec" name="Default" visible="true" enabled="true" locked="false">
+          <item id="a797c1c42d0540d186361ded3335064e" iid="83c9072d21114c3c8fcc3459f2ffcf24" show-fields="true" creation-date="06/15/2025 20:03:03" order-index="0" type="entity">
+            <layout ax="515" ay="206" awidth="140" aheight="115" x="515" y="206" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="dc828d55d4b34c0892e6c17ec79d9faa" iid="73ec2ac835ec4f91b619d622847a2a29" show-fields="true" creation-date="06/15/2025 20:03:47" order-index="1" type="entity">
+            <layout ax="426.5" ay="373" awidth="140" aheight="96" x="426.5" y="373" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="7f08b6957f8242e3ac0c2c360a960057" iid="1b3dc0d83f984b06ab37e8a70730a499" show-fields="true" creation-date="06/15/2025 20:04:15" order-index="2" type="entity">
+            <layout ax="603.5" ay="373" awidth="140" aheight="96" x="603.5" y="373" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="30b85a640d014cf98692395f69334e02" iid="8c3d148037e244318f2132d790f10626" creation-date="06/15/2025 20:06:13" order-index="3" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="523" y1="373" x2="553" y2="321" start-border-pos="0.17269679478236608" end-border-pos="0.6827002389090402" name-position="0,20">
+              <points>
+                <point x="523" y="373" />
+                <point x="553" y="321" />
+              </points>
+            </layout>
+            <relation from="dc828d55d4b34c0892e6c17ec79d9faa" from-iid="73ec2ac835ec4f91b619d622847a2a29" to="a797c1c42d0540d186361ded3335064e" to-iid="83c9072d21114c3c8fcc3459f2ffcf24" />
+          </item>
+          <item id="d173a234e1dc4aef9d8d1c2aeb1a0cc2" iid="8ecc13b256124581966386db06a25c16" creation-date="06/15/2025 20:06:15" order-index="4" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="647" y1="373" x2="617" y2="321" start-border-pos="0.07730320521763392" end-border-pos="0.5672997610909598" name-position="0,20">
+              <points>
+                <point x="647" y="373" />
+                <point x="617" y="321" />
+              </points>
+            </layout>
+            <relation from="7f08b6957f8242e3ac0c2c360a960057" from-iid="1b3dc0d83f984b06ab37e8a70730a499" to="a797c1c42d0540d186361ded3335064e" to-iid="83c9072d21114c3c8fcc3459f2ffcf24" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>

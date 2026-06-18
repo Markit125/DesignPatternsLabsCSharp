@@ -1,0 +1,14 @@
+C:\Labs\CSharp\Strategy\FirstInterface\FirstInterface\bin\Debug\net8.0\FirstInterface.exe
+C:\Labs\CSharp\Strategy\FirstInterface\FirstInterface\bin\Debug\net8.0\FirstInterface.deps.json
+C:\Labs\CSharp\Strategy\FirstInterface\FirstInterface\bin\Debug\net8.0\FirstInterface.runtimeconfig.json
+C:\Labs\CSharp\Strategy\FirstInterface\FirstInterface\bin\Debug\net8.0\FirstInterface.dll
+C:\Labs\CSharp\Strategy\FirstInterface\FirstInterface\bin\Debug\net8.0\FirstInterface.pdb
+C:\Labs\CSharp\Strategy\FirstInterface\FirstInterface\obj\Debug\net8.0\FirstInterface.GeneratedMSBuildEditorConfig.editorconfig
+C:\Labs\CSharp\Strategy\FirstInterface\FirstInterface\obj\Debug\net8.0\FirstInterface.AssemblyInfoInputs.cache
+C:\Labs\CSharp\Strategy\FirstInterface\FirstInterface\obj\Debug\net8.0\FirstInterface.AssemblyInfo.cs
+C:\Labs\CSharp\Strategy\FirstInterface\FirstInterface\obj\Debug\net8.0\FirstInterface.csproj.CoreCompileInputs.cache
+C:\Labs\CSharp\Strategy\FirstInterface\FirstInterface\obj\Debug\net8.0\FirstInterface.dll
+C:\Labs\CSharp\Strategy\FirstInterface\FirstInterface\obj\Debug\net8.0\refint\FirstInterface.dll
+C:\Labs\CSharp\Strategy\FirstInterface\FirstInterface\obj\Debug\net8.0\FirstInterface.pdb
+C:\Labs\CSharp\Strategy\FirstInterface\FirstInterface\obj\Debug\net8.0\FirstInterface.genruntimeconfig.cache
+C:\Labs\CSharp\Strategy\FirstInterface\FirstInterface\obj\Debug\net8.0\ref\FirstInterface.dll

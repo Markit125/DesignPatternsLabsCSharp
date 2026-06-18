@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Labs\\CSharp\\TemplateMethodAndIteratorAndComponent\\Iterator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09EFEC75-3008-46BF-A878-CFAD908BF7EC}|Iterator\\Iterator.csproj|c:\\labs\\csharp\\templatemethodanditeratorandcomponent\\iterator\\iterator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EFEC75-3008-46BF-A878-CFAD908BF7EC}|Iterator\\Iterator.csproj|solutionrelative:iterator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EFEC75-3008-46BF-A878-CFAD908BF7EC}|Iterator\\Iterator.csproj|c:\\labs\\csharp\\templatemethodanditeratorandcomponent\\iterator\\iterator\\iterator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EFEC75-3008-46BF-A878-CFAD908BF7EC}|Iterator\\Iterator.csproj|solutionrelative:iterator\\iterator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EFEC75-3008-46BF-A878-CFAD908BF7EC}|Iterator\\Iterator.csproj|c:\\labs\\csharp\\templatemethodanditeratorandcomponent\\iterator\\iterator\\aggregate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EFEC75-3008-46BF-A878-CFAD908BF7EC}|Iterator\\Iterator.csproj|solutionrelative:iterator\\aggregate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Aggregate.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\TemplateMethodAndIteratorAndComponent\\Iterator\\Iterator\\Aggregate.cs",
+              "RelativeDocumentMoniker": "Iterator\\Aggregate.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\TemplateMethodAndIteratorAndComponent\\Iterator\\Iterator\\Aggregate.cs",
+              "RelativeToolTip": "Iterator\\Aggregate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T21:47:49.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Iterator.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\TemplateMethodAndIteratorAndComponent\\Iterator\\Iterator\\Iterator.cs",
+              "RelativeDocumentMoniker": "Iterator\\Iterator.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\TemplateMethodAndIteratorAndComponent\\Iterator\\Iterator\\Iterator.cs",
+              "RelativeToolTip": "Iterator\\Iterator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T21:46:30.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\TemplateMethodAndIteratorAndComponent\\Iterator\\Iterator\\Program.cs",
+              "RelativeDocumentMoniker": "Iterator\\Program.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\TemplateMethodAndIteratorAndComponent\\Iterator\\Iterator\\Program.cs",
+              "RelativeToolTip": "Iterator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T21:38:36.15Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

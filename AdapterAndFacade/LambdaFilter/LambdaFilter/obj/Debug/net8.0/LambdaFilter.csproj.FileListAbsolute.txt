@@ -1,0 +1,14 @@
+C:\Labs\CSharp\AdapterAndFacade\LambdaFilter\LambdaFilter\bin\Debug\net8.0\LambdaFilter.exe
+C:\Labs\CSharp\AdapterAndFacade\LambdaFilter\LambdaFilter\bin\Debug\net8.0\LambdaFilter.deps.json
+C:\Labs\CSharp\AdapterAndFacade\LambdaFilter\LambdaFilter\bin\Debug\net8.0\LambdaFilter.runtimeconfig.json
+C:\Labs\CSharp\AdapterAndFacade\LambdaFilter\LambdaFilter\bin\Debug\net8.0\LambdaFilter.dll
+C:\Labs\CSharp\AdapterAndFacade\LambdaFilter\LambdaFilter\bin\Debug\net8.0\LambdaFilter.pdb
+C:\Labs\CSharp\AdapterAndFacade\LambdaFilter\LambdaFilter\obj\Debug\net8.0\LambdaFilter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Labs\CSharp\AdapterAndFacade\LambdaFilter\LambdaFilter\obj\Debug\net8.0\LambdaFilter.AssemblyInfoInputs.cache
+C:\Labs\CSharp\AdapterAndFacade\LambdaFilter\LambdaFilter\obj\Debug\net8.0\LambdaFilter.AssemblyInfo.cs
+C:\Labs\CSharp\AdapterAndFacade\LambdaFilter\LambdaFilter\obj\Debug\net8.0\LambdaFilter.csproj.CoreCompileInputs.cache
+C:\Labs\CSharp\AdapterAndFacade\LambdaFilter\LambdaFilter\obj\Debug\net8.0\LambdaFilter.dll
+C:\Labs\CSharp\AdapterAndFacade\LambdaFilter\LambdaFilter\obj\Debug\net8.0\refint\LambdaFilter.dll
+C:\Labs\CSharp\AdapterAndFacade\LambdaFilter\LambdaFilter\obj\Debug\net8.0\LambdaFilter.pdb
+C:\Labs\CSharp\AdapterAndFacade\LambdaFilter\LambdaFilter\obj\Debug\net8.0\LambdaFilter.genruntimeconfig.cache
+C:\Labs\CSharp\AdapterAndFacade\LambdaFilter\LambdaFilter\obj\Debug\net8.0\ref\LambdaFilter.dll

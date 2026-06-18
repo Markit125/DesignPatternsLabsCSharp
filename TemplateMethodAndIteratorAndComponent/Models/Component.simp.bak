@@ -1,0 +1,346 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="14.82" multi-file="no" uid="simp67a868fff7ca407c824df167cdaeb327" creation-date="06/16/2025 02:11:13">
+  <meta>
+    <name>Component</name>
+    <authors> </authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type stereotype="interface" type-id="uml-interface-classifier" type="Interface" />
+        <value>2</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>11</value>
+      </counter>
+      <counter>
+        <item-type type-id="uml-interface-classifier" type="Interface" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="comment" type="Comment" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="comment-connector" type="Comment Connector" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="realization" type="Realization" />
+        <value>5</value>
+      </counter>
+      <counter>
+        <item-type type-id="relationship" type="Association" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="generalization" type="Generalization" />
+        <value>5</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlClassDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.OperationField</type>
+        <value>18</value>
+      </counter>
+    </fields>
+  </counters>
+  <alias-groups />
+  <management uid="md-921d773baabc49ec9157749946e429f4" name="" task-id-sequence="0">
+    <working-schedule uid="ws-63942a9f101d41a1b80ca5b97b3bd05a" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+    <persons>
+      <person id="">
+        <first-name />
+        <last-name />
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+        <working-schedule uid="ws-8a16098264ed4411b1453a73a59904f8" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-dc72c78ed17841e2bffca2fe348d03c3" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types>
+        <type id="List&lt;IInventory&gt;" name="List&lt;IInventory&gt;" />
+        <type id="Class:0205b5a57c4747548ea86247b04f11e6" name="Inventory" class-ref="0205b5a57c4747548ea86247b04f11e6" />
+        <type id="Invernory" name="Invernory" />
+        <type id="Inventory" name="Inventory" />
+        <type id="void" name="void" />
+        <type id="IEnumerator" name="IEnumerator" />
+        <type id="IEnumerator_Class:0205b5a57c4747548ea86247b04f11e6" name="IEnumerator&lt;IInventory&gt;" base-ref="IEnumerator">
+          <template-parameter ref="Class:0205b5a57c4747548ea86247b04f11e6" />
+        </type>
+        <type id="Iinventory" name="Iinventory" />
+        <type id="IEnumerator_Inventory" name="IEnumerator&lt;Inventory&gt;" base-ref="IEnumerator">
+          <template-parameter ref="Inventory" />
+        </type>
+        <type id="IInvernory" name="IInvernory" />
+        <type id="Class:c43112f07d52482d990684b50895a470" name="Program" class-ref="c43112f07d52482d990684b50895a470" />
+        <type id="List&lt;Inventory&gt;" name="List&lt;Inventory&gt;" />
+        <type id="Class:821ca07e37ee417088856886c21bab53" name="Backpack" class-ref="821ca07e37ee417088856886c21bab53" />
+      </types>
+    </custom-types>
+  </types>
+  <items>
+    <item id="25b1a0e80a894d0da702b70d491dc1a6" cid="PROP005" type="property" owner="ce9b367a9d4f4189b4284c5f5e90038d" creator="" creation-date="06/16/2025 02:20:09" visibility="private">
+      <structural-feature type="Program" type-id="Class:c43112f07d52482d990684b50895a470" />
+    </item>
+    <item id="e08e0e6356744931bba9f9b1e41abc90" cid="PROP010" type="property" owner="4d6b8397181f4cfbb8b7575155cab6b0" creator="" creation-date="06/16/2025 02:21:21" visibility="private" />
+    <item id="e8530a555863482099848cd6016a0e53" cid="PROP006" type="property" owner="ce9b367a9d4f4189b4284c5f5e90038d" creator="" creation-date="06/16/2025 02:20:09" visibility="private" />
+    <item id="6cc2ad86b89c4de88d7fb104c162586b" cid="PROP009" type="property" owner="4d6b8397181f4cfbb8b7575155cab6b0" creator="" creation-date="06/16/2025 02:21:21" visibility="private">
+      <structural-feature type="Backpack" type-id="Class:821ca07e37ee417088856886c21bab53" />
+      <property aggregation="composite" />
+    </item>
+    <item id="0a34ddf88f7f45378e18a851e7ee5833" cid="CMT001" type="comment" name="Comment" creator="" creation-date="06/16/2025 02:16:45">
+      <comment />
+    </item>
+  </items>
+  <models>
+    <model id="p33d018e0cab94f7198b56c130c52d5e7_996179638" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>06/16/2025 02:11:22</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-class" id="pcd7d55e079424df1aaa79480876d191b_463881950" name="ClassDiagram1" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="20,0">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>06/16/2025 02:11:22</creation-date>
+          <change-date>06/17/2025 01:53:57</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="b97dd231833648da9d6622e278195b84" cid="REA004" type="realization" creation-date="06/17/2025 01:51:22" from="0205b5a57c4747548ea86247b04f11e6" to="e6a178e5d31b493fa4d3a9e500afa0a9" visibility="package" />
+          <item id="0205b5a57c4747548ea86247b04f11e6" cid="I002" type="uml-interface-classifier" name="Inventory" creator="" creation-date="06/16/2025 02:12:33" visibility="undefined">
+            <owned-items />
+            <attributes>
+              <attribute id="a0adaffde7d244dfa8a8746d7febb17c9908" cid="PROP002" name="Name" creation-date="06/16/2025 02:12:37" property-ref="cb1941993f524da7b7f405513705089d" />
+            </attributes>
+            <operations>
+              <operation id="o03d6c1d00b144e928babf1877cd98cb8979" cid="OP009" name="PrintName" creation-date="06/16/2025 03:45:40" type="void" type-id="void" visibility="public" />
+              <operation id="od98c2bac374849dcaa60d6ac239626d1366" cid="OP011" name="AddSubordinate" creation-date="06/17/2025 01:51:48" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="p831304107751488f997757ee16c5d715" name="subordinate" type="Inventory" type-id="Inventory" creation-date="06/17/2025 01:51:51" />
+                </parameters>
+              </operation>
+              <operation id="od677deb75768422d9371fa070b1efbf4617" cid="OP012" name="RemoveSubordinate" creation-date="06/17/2025 01:51:56" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="p660fd1fcc8dc45bb9ffe6f4153b7ef62" name="subordinate" type="Inventory" type-id="Inventory" creation-date="06/17/2025 01:51:58" />
+                </parameters>
+              </operation>
+              <operation id="odce4e153ccc24239aca4e4274fbdd99b791" cid="OP013" name="GetSubordinate" creation-date="06/17/2025 01:52:02" type="Invernory" type-id="Invernory" visibility="public">
+                <parameters>
+                  <parameter id="pd9dbc7a8d3b8485d9ce703f82d9ef3e7" name="index" type="Integer" type-id="Uml.Integer" creation-date="06/17/2025 01:52:04" />
+                </parameters>
+              </operation>
+              <operation id="o4ad38f2187a8465798f27a51a20eb4e2678" cid="OP014" name="GetEnumerator" creation-date="06/17/2025 01:52:10" type="IEnumerator&lt;Inventory&gt;" type-id="IEnumerator_Inventory" visibility="public" />
+              <operation id="o43cbae4052064a26bfdab3fb15a1457b923" cid="OP015" name="PrintContent" creation-date="06/17/2025 01:55:02" type="void" type-id="void" visibility="public" />
+              <operation id="of33dfb0b38594106a0548c71c024b98e810" cid="OP016" name="PrintContent" creation-date="06/17/2025 01:55:12" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="p3b418483a85742aebab51d63f9d30a21" name="countTabs" type="Integer" type-id="Uml.Integer" creation-date="06/17/2025 01:55:26" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+          <item id="08456a437fdd4351abc2a2b01426d21f" cid="PROP004" type="property" name="list" owner="821ca07e37ee417088856886c21bab53" creator="" creation-date="06/16/2025 02:13:12" visibility="private">
+            <structural-feature type="List&lt;Inventory&gt;" type-id="List&lt;Inventory&gt;" />
+          </item>
+          <item id="cb1941993f524da7b7f405513705089d" cid="PROP002" type="property" name="Name" owner="0205b5a57c4747548ea86247b04f11e6" creator="" creation-date="06/16/2025 02:12:37" visibility="public">
+            <structural-feature type="String" type-id="Uml.String" />
+          </item>
+          <item id="821ca07e37ee417088856886c21bab53" cid="C003" type="class" name="Backpack" creator="" creation-date="06/16/2025 02:12:57" visibility="undefined">
+            <owned-items />
+            <attributes>
+              <attribute id="a724d1bb80eb449839a0bdba032a3eab4561" cid="PROP004" name="list" creation-date="06/16/2025 02:13:12" property-ref="08456a437fdd4351abc2a2b01426d21f" />
+            </attributes>
+            <operations>
+              <operation id="o3e5a3084cc2f4d929272ac37e265e1f9472" cid="OP005" name="AddSubordinate" creation-date="06/16/2025 02:13:35" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="p164d2401f7084eeb9190aaa5c11b9020" name="subordinate" type="Inventory" type-id="Inventory" creation-date="06/16/2025 02:14:02" />
+                </parameters>
+              </operation>
+              <operation id="oe658c37d71d24529b79696e55f1e830f835" cid="OP006" name="RemoveSubordinate" creation-date="06/16/2025 02:14:43" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="p3e588748c5654bbc98e6d7627b726028" name="subordinate" type="Inventory" type-id="Inventory" creation-date="06/16/2025 02:14:58" />
+                </parameters>
+              </operation>
+              <operation id="o4185cc80830343528dbc60060078bdf0347" cid="OP007" name="GetSubordinate" creation-date="06/16/2025 02:14:59" type="Invernory" type-id="Invernory" visibility="public">
+                <parameters>
+                  <parameter id="p67d7a51f07ab4a21a5594c01392309be" name="index" type="Integer" type-id="Uml.Integer" creation-date="06/16/2025 02:16:06" />
+                </parameters>
+              </operation>
+              <operation id="o545f4f65043a44a182a922882dcb8e5b574" cid="OP008" name="GetEnumerator" creation-date="06/16/2025 02:15:40" type="IEnumerator&lt;Inventory&gt;" type-id="IEnumerator_Inventory" visibility="public" />
+              <operation id="o116f6da30c6546a3ad6e6285f3daacf9613" cid="OP017" name="PrintContent" creation-date="06/17/2025 01:56:35" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="p952908cec97a4767a5e2b3ca403f7a2f" name="tabsCount" type="Integer" type-id="Uml.Integer" creation-date="06/17/2025 01:56:58" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+          <item id="d362c89b2f244a31b567f1894d0db325" cid="GNR003" type="generalization" creation-date="06/17/2025 01:53:54" from="1e45a3e38b244919868246ffeb91d9c4" to="0205b5a57c4747548ea86247b04f11e6" visibility="package" />
+          <item id="ce9b367a9d4f4189b4284c5f5e90038d" cid="REL001" type="relationship" creator="" creation-date="06/16/2025 02:20:09" from="c43112f07d52482d990684b50895a470" to="0205b5a57c4747548ea86247b04f11e6" visibility="package">
+            <owned-items />
+            <relation from="c43112f07d52482d990684b50895a470" to="0205b5a57c4747548ea86247b04f11e6" derived="false">
+              <start-role id="umlar-907a295e-064e-4f74-a9e4-6d47f46a44f1" name="" navigability="" association-type="association" visibility="private" property-ref="25b1a0e80a894d0da702b70d491dc1a6" />
+              <end-role id="umlar-59507648-6fcb-4860-a6f7-035c3a44ef25" name="" navigability="yes" association-type="association" visibility="private" property-ref="e8530a555863482099848cd6016a0e53" />
+            </relation>
+          </item>
+          <item id="1e45a3e38b244919868246ffeb91d9c4" cid="C001" type="class" name="Item" creator="" creation-date="06/16/2025 02:11:25" visibility="undefined">
+            <operations>
+              <operation id="oe143310efc184028bb9f9766660c16bb207" cid="OP001" name="PrintContent" creation-date="06/16/2025 02:11:35" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="pd4ec5f02a6db4b9a95d68ad03a9ccf0c" name="tabsCount" type="Integer" type-id="Uml.Integer" creation-date="06/17/2025 01:56:32" />
+                </parameters>
+              </operation>
+              <operation id="oc5565c3333df47a1807e0d4aaa02ff45407" cid="OP010" name="GetEnumerator" creation-date="06/17/2025 01:50:11" type="IEnumerator&lt;Inventory&gt;" type-id="IEnumerator_Inventory" visibility="public" />
+            </operations>
+          </item>
+          <item id="c43112f07d52482d990684b50895a470" cid="C002" type="class" name="Program" creator="" creation-date="06/16/2025 02:11:48" visibility="undefined">
+            <operations>
+              <operation id="odabc3169e21a489196f4873af0c52bcc395" cid="OP002" name="Main" creation-date="06/16/2025 02:11:57" type="void" type-id="void" visibility="public" />
+            </operations>
+          </item>
+          <item id="e6a178e5d31b493fa4d3a9e500afa0a9" cid="I001" type="uml-interface-classifier" name="IEnumerable" creator="" creation-date="06/16/2025 02:12:08" visibility="undefined">
+            <stereotypes>
+              <stereotype name="interface" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="e6a178e5d31b493fa4d3a9e500afa0a9_interface_c" type="interface" creation-date="06/16/2025 02:12:08" ref="" />
+            </stereotype-instances>
+            <operations>
+              <operation id="o6d230ffe79444b268ce24a472cc06464809" cid="OP003" name="GetEnumeration" creation-date="06/16/2025 02:12:14" type="IEnumerator" type-id="IEnumerator" visibility="undefined" />
+            </operations>
+          </item>
+          <item id="4d6b8397181f4cfbb8b7575155cab6b0" cid="REL003" type="relationship" creator="" creation-date="06/16/2025 02:21:21" from="821ca07e37ee417088856886c21bab53" to="0205b5a57c4747548ea86247b04f11e6" visibility="package">
+            <owned-items />
+            <relation from="821ca07e37ee417088856886c21bab53" to="0205b5a57c4747548ea86247b04f11e6" derived="false">
+              <start-role id="umlar-e26d9776-95eb-4d65-b87d-40e1c5308d24" name="" navigability="" association-type="composition" visibility="private" property-ref="6cc2ad86b89c4de88d7fb104c162586b" />
+              <end-role id="umlar-775dbaea-adc8-4ab9-85ce-8b6b6d8c8d7b" name="" navigability="" association-type="association" visibility="private" property-ref="e08e0e6356744931bba9f9b1e41abc90" />
+            </relation>
+          </item>
+          <item id="06e4689eb6874658b2400c9cd1e2a970" cid="GNR004" type="generalization" creation-date="06/17/2025 01:53:57" from="821ca07e37ee417088856886c21bab53" to="0205b5a57c4747548ea86247b04f11e6" visibility="package" />
+        </abstract-items>
+        <layer id="91100fe2df584ee0b5a70126567b26af" name="Default" visible="true" enabled="true" locked="false">
+          <item id="1e45a3e38b244919868246ffeb91d9c4" iid="8ead8eaef2d84a39a8af60f67a9678fb" show-fields="true" creation-date="06/16/2025 02:11:25" order-index="0" type="entity">
+            <layout ax="183" ay="637" awidth="278" aheight="77" x="183" y="637" width="140" height="98" />
+            <classifier />
+            <class />
+          </item>
+          <item id="c43112f07d52482d990684b50895a470" iid="0de75a1910764705bed21ff1a4b7f725" show-fields="true" creation-date="06/16/2025 02:11:48" order-index="1" type="entity">
+            <layout ax="453.5" ay="217" awidth="140" aheight="58" x="453.5" y="217" width="140" height="58" />
+            <classifier />
+            <class />
+          </item>
+          <item id="e6a178e5d31b493fa4d3a9e500afa0a9" iid="b2759f1c0e64447ca2ee89a7c0ed0740" creation-date="06/16/2025 02:12:08" order-index="2" type="entity">
+            <layout ax="772" ay="399.5" awidth="213" aheight="78" x="772" y="399.5" width="213" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="821ca07e37ee417088856886c21bab53" iid="cf91084ab66a46019b92664454ac0a70" show-fields="true" creation-date="06/16/2025 02:12:57" order-index="4" type="entity">
+            <layout ax="537" ay="637" awidth="327" aheight="153" x="537" y="637" width="307" height="134" />
+            <classifier />
+            <class />
+          </item>
+          <item id="0205b5a57c4747548ea86247b04f11e6" iid="325d19b613c8497dab1534f9df92b4ce" creation-date="06/16/2025 02:12:33" order-index="3" type="entity">
+            <layout ax="362" ay="341.5" awidth="323" aheight="194" x="362" y="341.5" width="140" height="97" />
+            <classifier />
+            <class />
+          </item>
+          <item id="ce9b367a9d4f4189b4284c5f5e90038d" iid="5f3c4a8023524127897911ae9e58d4a7" creation-date="06/16/2025 02:20:09" order-index="8" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="524" y1="275" x2="524" y2="342" start-border-pos="0.6241071428571429" end-border-pos="0.12538699690402477" name-position="0,20">
+              <points>
+                <point x="524" y="275" />
+                <point x="524" y="342" />
+              </points>
+            </layout>
+            <relation from="c43112f07d52482d990684b50895a470" from-iid="0de75a1910764705bed21ff1a4b7f725" to="0205b5a57c4747548ea86247b04f11e6" to-iid="325d19b613c8497dab1534f9df92b4ce" />
+          </item>
+          <item id="4d6b8397181f4cfbb8b7575155cab6b0" iid="2db205fde0fc42f09479396fc2b809eb" creation-date="06/16/2025 02:21:21" order-index="9" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="37.476658,-14.849242" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="678" y1="637" x2="614" y2="536" start-border-pos="0.10779816657304764" end-border-pos="0.5549535602331161" start-local-pos="141" end-local-pos="252" name-position="0,20">
+              <points>
+                <point x="678" y="637" />
+                <point x="614" y="536" />
+              </points>
+            </layout>
+            <relation from="821ca07e37ee417088856886c21bab53" from-iid="cf91084ab66a46019b92664454ac0a70" to="0205b5a57c4747548ea86247b04f11e6" to-iid="325d19b613c8497dab1534f9df92b4ce" />
+          </item>
+          <item id="b97dd231833648da9d6622e278195b84" iid="abb68f30543c4a3ea76f9ee8cdb2c529" creation-date="06/17/2025 01:51:22" order-index="10" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="685" y1="438" x2="772" y2="438" start-border-pos="0.3743556701030928" end-border-pos="0.8766025641025641" name-position="0,20">
+              <points>
+                <point x="685" y="438" />
+                <point x="772" y="438" />
+              </points>
+            </layout>
+            <relation from="0205b5a57c4747548ea86247b04f11e6" from-iid="325d19b613c8497dab1534f9df92b4ce" to="e6a178e5d31b493fa4d3a9e500afa0a9" to-iid="b2759f1c0e64447ca2ee89a7c0ed0740" />
+          </item>
+          <item id="d362c89b2f244a31b567f1894d0db325" iid="a0dc6184ea0842f68d144819515aa417" creation-date="06/17/2025 01:53:54" order-index="11" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="355" y1="637" x2="442" y2="536" start-border-pos="0.15476693352349372" end-border-pos="0.6883341550088888" name-position="0,20">
+              <points>
+                <point x="355" y="637" />
+                <point x="442" y="536" />
+              </points>
+            </layout>
+            <relation from="1e45a3e38b244919868246ffeb91d9c4" from-iid="8ead8eaef2d84a39a8af60f67a9678fb" to="0205b5a57c4747548ea86247b04f11e6" to-iid="325d19b613c8497dab1534f9df92b4ce" />
+          </item>
+          <item id="06e4689eb6874658b2400c9cd1e2a970" iid="06434206d6314f7fb2fb3190b7240090" creation-date="06/17/2025 01:53:57" order-index="12" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-to-fields="false" auto-path="" x1="651" y1="637" x2="586" y2="536" start-border-pos="0.08715596050024033" end-border-pos="0.576699271659733" start-local-pos="114" name-position="0,20">
+              <points>
+                <point x="651" y="637" />
+                <point x="586" y="536" />
+              </points>
+            </layout>
+            <relation from="821ca07e37ee417088856886c21bab53" from-iid="cf91084ab66a46019b92664454ac0a70" to="0205b5a57c4747548ea86247b04f11e6" to-iid="325d19b613c8497dab1534f9df92b4ce" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>

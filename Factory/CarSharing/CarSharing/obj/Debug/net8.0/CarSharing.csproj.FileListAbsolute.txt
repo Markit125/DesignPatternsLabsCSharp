@@ -1,0 +1,14 @@
+C:\Labs\CSharp\ObserverAndDecorator\CarSharing\CarSharing\bin\Debug\net8.0\CarSharing.exe
+C:\Labs\CSharp\ObserverAndDecorator\CarSharing\CarSharing\bin\Debug\net8.0\CarSharing.deps.json
+C:\Labs\CSharp\ObserverAndDecorator\CarSharing\CarSharing\bin\Debug\net8.0\CarSharing.runtimeconfig.json
+C:\Labs\CSharp\ObserverAndDecorator\CarSharing\CarSharing\bin\Debug\net8.0\CarSharing.dll
+C:\Labs\CSharp\ObserverAndDecorator\CarSharing\CarSharing\bin\Debug\net8.0\CarSharing.pdb
+C:\Labs\CSharp\ObserverAndDecorator\CarSharing\CarSharing\obj\Debug\net8.0\CarSharing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Labs\CSharp\ObserverAndDecorator\CarSharing\CarSharing\obj\Debug\net8.0\CarSharing.AssemblyInfoInputs.cache
+C:\Labs\CSharp\ObserverAndDecorator\CarSharing\CarSharing\obj\Debug\net8.0\CarSharing.AssemblyInfo.cs
+C:\Labs\CSharp\ObserverAndDecorator\CarSharing\CarSharing\obj\Debug\net8.0\CarSharing.csproj.CoreCompileInputs.cache
+C:\Labs\CSharp\ObserverAndDecorator\CarSharing\CarSharing\obj\Debug\net8.0\CarSharing.dll
+C:\Labs\CSharp\ObserverAndDecorator\CarSharing\CarSharing\obj\Debug\net8.0\refint\CarSharing.dll
+C:\Labs\CSharp\ObserverAndDecorator\CarSharing\CarSharing\obj\Debug\net8.0\CarSharing.pdb
+C:\Labs\CSharp\ObserverAndDecorator\CarSharing\CarSharing\obj\Debug\net8.0\CarSharing.genruntimeconfig.cache
+C:\Labs\CSharp\ObserverAndDecorator\CarSharing\CarSharing\obj\Debug\net8.0\ref\CarSharing.dll

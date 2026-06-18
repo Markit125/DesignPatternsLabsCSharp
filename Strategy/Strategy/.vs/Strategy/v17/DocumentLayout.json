@@ -1,0 +1,116 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Labs\\CSharp\\Strategy\\Strategy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD17316D-164E-43E7-9FCC-669620C98A3C}|Strategy\\Strategy.csproj|c:\\labs\\csharp\\strategy\\strategy\\strategy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD17316D-164E-43E7-9FCC-669620C98A3C}|Strategy\\Strategy.csproj|solutionrelative:strategy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD17316D-164E-43E7-9FCC-669620C98A3C}|Strategy\\Strategy.csproj|c:\\labs\\csharp\\strategy\\strategy\\strategy\\weaponbehaviors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD17316D-164E-43E7-9FCC-669620C98A3C}|Strategy\\Strategy.csproj|solutionrelative:strategy\\weaponbehaviors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD17316D-164E-43E7-9FCC-669620C98A3C}|Strategy\\Strategy.csproj|c:\\labs\\csharp\\strategy\\strategy\\strategy\\iweaponbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD17316D-164E-43E7-9FCC-669620C98A3C}|Strategy\\Strategy.csproj|solutionrelative:strategy\\iweaponbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD17316D-164E-43E7-9FCC-669620C98A3C}|Strategy\\Strategy.csproj|c:\\labs\\csharp\\strategy\\strategy\\strategy\\characters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD17316D-164E-43E7-9FCC-669620C98A3C}|Strategy\\Strategy.csproj|solutionrelative:strategy\\characters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD17316D-164E-43E7-9FCC-669620C98A3C}|Strategy\\Strategy.csproj|c:\\labs\\csharp\\strategy\\strategy\\strategy\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD17316D-164E-43E7-9FCC-669620C98A3C}|Strategy\\Strategy.csproj|solutionrelative:strategy\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Character.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\Strategy\\Strategy\\Strategy\\Character.cs",
+              "RelativeDocumentMoniker": "Strategy\\Character.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\Strategy\\Strategy\\Strategy\\Character.cs",
+              "RelativeToolTip": "Strategy\\Character.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T16:04:56.506Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IWeaponBehavior.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\Strategy\\Strategy\\Strategy\\IWeaponBehavior.cs",
+              "RelativeDocumentMoniker": "Strategy\\IWeaponBehavior.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\Strategy\\Strategy\\Strategy\\IWeaponBehavior.cs",
+              "RelativeToolTip": "Strategy\\IWeaponBehavior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T15:59:19.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeaponBehaviors.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\Strategy\\Strategy\\Strategy\\WeaponBehaviors.cs",
+              "RelativeDocumentMoniker": "Strategy\\WeaponBehaviors.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\Strategy\\Strategy\\Strategy\\WeaponBehaviors.cs",
+              "RelativeToolTip": "Strategy\\WeaponBehaviors.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T16:02:39.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\Strategy\\Strategy\\Strategy\\Program.cs",
+              "RelativeDocumentMoniker": "Strategy\\Program.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\Strategy\\Strategy\\Strategy\\Program.cs",
+              "RelativeToolTip": "Strategy\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T15:57:51.423Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Characters.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\Strategy\\Strategy\\Strategy\\Characters.cs",
+              "RelativeDocumentMoniker": "Strategy\\Characters.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\Strategy\\Strategy\\Strategy\\Characters.cs",
+              "RelativeToolTip": "Strategy\\Characters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T18:51:02.014Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

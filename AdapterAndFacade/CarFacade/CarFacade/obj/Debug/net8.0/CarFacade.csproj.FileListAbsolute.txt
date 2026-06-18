@@ -1,0 +1,14 @@
+C:\Labs\CSharp\AdapterAndFacade\CarFacade\CarFacade\bin\Debug\net8.0\CarFacade.exe
+C:\Labs\CSharp\AdapterAndFacade\CarFacade\CarFacade\bin\Debug\net8.0\CarFacade.deps.json
+C:\Labs\CSharp\AdapterAndFacade\CarFacade\CarFacade\bin\Debug\net8.0\CarFacade.runtimeconfig.json
+C:\Labs\CSharp\AdapterAndFacade\CarFacade\CarFacade\bin\Debug\net8.0\CarFacade.dll
+C:\Labs\CSharp\AdapterAndFacade\CarFacade\CarFacade\bin\Debug\net8.0\CarFacade.pdb
+C:\Labs\CSharp\AdapterAndFacade\CarFacade\CarFacade\obj\Debug\net8.0\CarFacade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Labs\CSharp\AdapterAndFacade\CarFacade\CarFacade\obj\Debug\net8.0\CarFacade.AssemblyInfoInputs.cache
+C:\Labs\CSharp\AdapterAndFacade\CarFacade\CarFacade\obj\Debug\net8.0\CarFacade.AssemblyInfo.cs
+C:\Labs\CSharp\AdapterAndFacade\CarFacade\CarFacade\obj\Debug\net8.0\CarFacade.csproj.CoreCompileInputs.cache
+C:\Labs\CSharp\AdapterAndFacade\CarFacade\CarFacade\obj\Debug\net8.0\CarFacade.dll
+C:\Labs\CSharp\AdapterAndFacade\CarFacade\CarFacade\obj\Debug\net8.0\refint\CarFacade.dll
+C:\Labs\CSharp\AdapterAndFacade\CarFacade\CarFacade\obj\Debug\net8.0\CarFacade.pdb
+C:\Labs\CSharp\AdapterAndFacade\CarFacade\CarFacade\obj\Debug\net8.0\CarFacade.genruntimeconfig.cache
+C:\Labs\CSharp\AdapterAndFacade\CarFacade\CarFacade\obj\Debug\net8.0\ref\CarFacade.dll

@@ -1,0 +1,362 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="14.82" multi-file="no" uid="simp143ab8d464aa43e08567b34d82b880d6" creation-date="06/09/2025 11:23:28">
+  <meta>
+    <name>Pizza</name>
+    <authors> </authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>6</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>7</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>15</value>
+      </counter>
+      <counter>
+        <item-type type-id="generalization" type="Generalization" />
+        <value>7</value>
+      </counter>
+      <counter>
+        <item-type type-id="realization" type="Realization" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="relationship" type="Association" />
+        <value>5</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlClassDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.OperationField</type>
+        <value>8</value>
+      </counter>
+    </fields>
+  </counters>
+  <alias-groups />
+  <management uid="md-c665d1be53ce4d9d8173d86b33eca89f" name="" task-id-sequence="0">
+    <working-schedule uid="ws-3158b5a2e8f54f859f8b1128bd9a906a" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+    <persons>
+      <person id="">
+        <first-name />
+        <last-name />
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+        <working-schedule uid="ws-654405e890ec4201a8c96934117933b2" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-422ff6ec84d84334a75f8dcb6db7bb45" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types>
+        <type id="Class:9d32dbbb5f774ff6b231d30be050250a" name="PizzaDecorator" class-ref="9d32dbbb5f774ff6b231d30be050250a" />
+        <type id="Class:9266a99e710a4be5977e6df67602faa9" name="Pizza" class-ref="9266a99e710a4be5977e6df67602faa9" />
+      </types>
+    </custom-types>
+  </types>
+  <items>
+    <item id="e31575542bd5436d8e7df83571ae9e53" cid="PROP011" type="property" owner="32682aab7e8b492f8b341c57a2db60eb" creator="" creation-date="06/09/2025 11:37:33" visibility="private">
+      <structural-feature type="PizzaDecorator" type-id="Class:9d32dbbb5f774ff6b231d30be050250a" />
+      <property aggregation="shared" />
+    </item>
+    <item id="0f2ce014fa6845bd9079b343048d3423" cid="PROP001" type="property" name="name" owner="9266a99e710a4be5977e6df67602faa9" creator="" creation-date="06/09/2025 11:26:43" visibility="public">
+      <style style-name="Custom Style" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+        <text-style type="name" color="#555555" font="Segoe UI;11.25;B" />
+        <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+        <text-style type="text" color="#555555" font="Segoe UI;9.75;" horizontal-alignment="left" />
+        <text-style type="tagged-value" color="#555555" font="Segoe UI;9.75;" />
+        <text-style type="stereotype" color="#555555" font="Segoe UI;9;I" />
+        <background type="solid" colors="#F2F2F2,#F2F2F2" />
+        <border color="#555555" width="2" />
+        <label-connector color="#80000000" dash-style="Dash" />
+        <alternate-styles>
+          <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="3" glow-color="#FFFFFF" accuracy="0.9">
+            <text-style type="name" color="#E9E9E9" font="Segoe UI;11.25;B" />
+            <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+            <text-style type="text" color="#E9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" />
+            <text-style type="tagged-value" color="#E9E9E9" font="Segoe UI;9.75;" />
+            <text-style type="stereotype" color="#E9E9E9" font="Segoe UI;9;I" />
+            <background type="solid" colors="#203D85,#203D85" />
+            <border color="#203D85" width="2" />
+            <label-connector color="#80000000" dash-style="Dash" />
+          </alternate-style>
+        </alternate-styles>
+      </style>
+      <structural-feature type="String" type-id="Uml.String" />
+    </item>
+    <item id="cbe81f2cd6db49d6aa97fe199fb3c9c6" cid="PROP012" type="property" owner="32682aab7e8b492f8b341c57a2db60eb" creator="" creation-date="06/09/2025 11:37:33" visibility="private">
+      <structural-feature type="Pizza" type-id="Class:9266a99e710a4be5977e6df67602faa9" />
+    </item>
+    <item id="0bb40cb6c76e413c8ae7f723b64ddafe" cid="PROP002" type="property" name="pizza" owner="9d32dbbb5f774ff6b231d30be050250a" creator="" creation-date="06/09/2025 11:31:37" visibility="protected">
+      <style style-name="Custom Style" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+        <text-style type="name" color="#555555" font="Segoe UI;11.25;B" />
+        <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+        <text-style type="text" color="#555555" font="Segoe UI;9.75;" horizontal-alignment="left" />
+        <text-style type="tagged-value" color="#555555" font="Segoe UI;9.75;" />
+        <text-style type="stereotype" color="#555555" font="Segoe UI;9;I" />
+        <background type="solid" colors="#F2F2F2,#F2F2F2" />
+        <border color="#555555" width="2" />
+        <label-connector color="#80000000" dash-style="Dash" />
+        <alternate-styles>
+          <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="3" glow-color="#FFFFFF" accuracy="0.9">
+            <text-style type="name" color="#E9E9E9" font="Segoe UI;11.25;B" />
+            <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+            <text-style type="text" color="#E9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" />
+            <text-style type="tagged-value" color="#E9E9E9" font="Segoe UI;9.75;" />
+            <text-style type="stereotype" color="#E9E9E9" font="Segoe UI;9;I" />
+            <background type="solid" colors="#203D85,#203D85" />
+            <border color="#203D85" width="2" />
+            <label-connector color="#80000000" dash-style="Dash" />
+          </alternate-style>
+        </alternate-styles>
+      </style>
+      <structural-feature type="Pizza" type-id="Class:9266a99e710a4be5977e6df67602faa9" />
+    </item>
+  </items>
+  <models>
+    <model id="p0ab9222e664d4462ba41c35598707a06_235283837" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>06/09/2025 11:23:56</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-class" id="pee85637c5adb4241bf0d272ec404744d_999261221" name="ClassDiagram1" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="-90,0">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>06/09/2025 11:23:56</creation-date>
+          <change-date>06/09/2025 11:37:33</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="9266a99e710a4be5977e6df67602faa9" cid="C001" type="class" name="Pizza" creator="" creation-date="06/09/2025 11:25:50" visibility="undefined">
+            <stereotypes>
+              <stereotype name="abstract" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="9266a99e710a4be5977e6df67602faa9_abstract_c" type="abstract" creation-date="06/09/2025 11:26:06" ref="" />
+            </stereotype-instances>
+            <owned-items />
+            <attributes>
+              <attribute id="a4e45508a8fef4c529db6fe37fddc2f6d773" cid="PROP001" name="name" creation-date="06/09/2025 11:26:43" property-ref="0f2ce014fa6845bd9079b343048d3423" />
+            </attributes>
+            <operations>
+              <operation id="off6b0ff3b2124b9d9205b5b40a42fe7f424" cid="OP001" name="GetName" creation-date="06/09/2025 11:27:44" type="String" type-id="Uml.String" visibility="public" />
+              <operation id="o6c8ff8c9c5864eb1b2faf640c461fa1e100" cid="OP002" name="SetName" creation-date="06/09/2025 11:28:04" type="" type-id="" visibility="protected">
+                <parameters>
+                  <parameter id="pd1d79f3aabee4153bcd5f451acc3e8a7" name="name" type="String" type-id="Uml.String" creation-date="06/09/2025 11:28:07" />
+                </parameters>
+              </operation>
+              <operation id="o9af2daa478ab425ebcddc3a50089706b837" cid="OP004" name="GetCost" creation-date="06/09/2025 11:29:58" type="Integer" type-id="Uml.Integer" visibility="undefined" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="59e2ef03eee047e387302e9ab61354a1" cid="GNR002" type="generalization" creator="" creation-date="06/09/2025 11:30:43" from="32592a6170fb456f9480ec744ab339b9" to="9266a99e710a4be5977e6df67602faa9" visibility="package" />
+          <item id="32592a6170fb456f9480ec744ab339b9" cid="C003" type="class" name="BulgerianPizza" creator="" creation-date="06/09/2025 11:28:34" visibility="undefined">
+            <operations>
+              <operation id="o75798db7632c499ba8de3051daccb836178" cid="OP005" name="GetCost" creation-date="06/09/2025 11:30:19" type="Integer" type-id="Uml.Integer" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="46c5e26323e64f1d8cd1f2c9132c62d2" cid="C002" type="class" name="ItalianPizza" creator="" creation-date="06/09/2025 11:28:21" visibility="undefined">
+            <operations>
+              <operation id="o91879c827a1e427ea6fa96afaef29391982" cid="OP003" name="GetCost" creation-date="06/09/2025 11:29:14" type="Integer" type-id="Uml.Integer" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="d8cc6ef026a5403f9675e447c5cd8c10" cid="C005" type="class" name="TomatoPizza" creator="" creation-date="06/09/2025 11:32:28" visibility="undefined">
+            <owned-items />
+            <attributes>
+              <attribute id="ab744370b84004ad0b0ea63e7aefd429e526" cid="PROP013" name="pizza" creation-date="06/09/2025 11:39:37" property-ref="00b6469f7e374f9badc59e355c39a374" />
+            </attributes>
+            <operations>
+              <operation id="o275feb4260834641a8a104ead5ef3437385" cid="OP006" name="GetCost" creation-date="06/09/2025 11:33:31" type="Integer" type-id="Uml.Integer" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="9d32dbbb5f774ff6b231d30be050250a" cid="C004" type="class" name="PizzaDecorator" creator="" creation-date="06/09/2025 11:31:13" visibility="undefined">
+            <stereotypes>
+              <stereotype name="abstract" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="9d32dbbb5f774ff6b231d30be050250a_abstract_c" type="abstract" creation-date="06/09/2025 11:32:09" ref="" />
+            </stereotype-instances>
+            <owned-items />
+            <attributes>
+              <attribute id="a3bceb92b2cc446099aed8b80d3d54766106" cid="PROP002" name="pizza" creation-date="06/09/2025 11:31:37" property-ref="0bb40cb6c76e413c8ae7f723b64ddafe" />
+            </attributes>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="4087573ffe4f4742af1f3b3b4c25e6d1" cid="GNR001" type="generalization" creator="" creation-date="06/09/2025 11:30:12" from="46c5e26323e64f1d8cd1f2c9132c62d2" to="9266a99e710a4be5977e6df67602faa9" visibility="package" />
+          <item id="030c67faab094b5bb38aba1b147353a8" cid="GNR004" type="generalization" creator="" creation-date="06/09/2025 11:32:55" from="d8cc6ef026a5403f9675e447c5cd8c10" to="9d32dbbb5f774ff6b231d30be050250a" visibility="package" />
+          <item id="5a49cc3bdcb34b1fb2f5c7671ec9bb56" cid="GNR006" type="generalization" creator="" creation-date="06/09/2025 11:33:03" from="31f21c6a5ced4c159431ceca4f4c32d8" to="9d32dbbb5f774ff6b231d30be050250a" visibility="package" />
+          <item id="31f21c6a5ced4c159431ceca4f4c32d8" cid="C006" type="class" name="CheesePizza" creator="" creation-date="06/09/2025 11:32:38" visibility="undefined">
+            <owned-items />
+            <attributes>
+              <attribute id="ad185af26ac46475ba321b3b773d0a198925" cid="PROP014" name="pizza" creation-date="06/09/2025 11:40:23" property-ref="8d6f00582f394066b8a369c5c55ede57" />
+            </attributes>
+            <operations>
+              <operation id="ob36e213189fa4ef39ade5cbd55333480369" cid="OP007" name="GetCost" creation-date="06/09/2025 11:33:46" type="Integer" type-id="Uml.Integer" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="0e547b1b7047450dad3bb64d05e2eece" cid="GNR003" type="generalization" creator="" creation-date="06/09/2025 11:32:16" from="9d32dbbb5f774ff6b231d30be050250a" to="9266a99e710a4be5977e6df67602faa9" visibility="package" />
+          <item id="32682aab7e8b492f8b341c57a2db60eb" cid="REL004" type="relationship" creator="" creation-date="06/09/2025 11:37:33" from="9d32dbbb5f774ff6b231d30be050250a" to="9266a99e710a4be5977e6df67602faa9" visibility="package">
+            <owned-items />
+            <relation from="9d32dbbb5f774ff6b231d30be050250a" to="9266a99e710a4be5977e6df67602faa9" derived="false">
+              <start-role id="umlar-a4102285-7676-4b25-b5ee-1dfc5984890d" name="" navigability="" association-type="aggregation" visibility="private" property-ref="e31575542bd5436d8e7df83571ae9e53" />
+              <end-role id="umlar-e05cdf7c-eda5-4d1e-8969-7728a024c7b3" name="" navigability="" association-type="association" visibility="private" property-ref="cbe81f2cd6db49d6aa97fe199fb3c9c6" />
+            </relation>
+          </item>
+          <item id="00b6469f7e374f9badc59e355c39a374" cid="PROP013" type="property" name="pizza" owner="d8cc6ef026a5403f9675e447c5cd8c10" creator="" creation-date="06/09/2025 11:39:37" visibility="private">
+            <structural-feature type="Pizza" type-id="Class:9266a99e710a4be5977e6df67602faa9" />
+          </item>
+          <item id="8d6f00582f394066b8a369c5c55ede57" cid="PROP014" type="property" name="pizza" owner="31f21c6a5ced4c159431ceca4f4c32d8" creator="" creation-date="06/09/2025 11:40:23" visibility="private">
+            <structural-feature type="Pizza" type-id="Class:9266a99e710a4be5977e6df67602faa9" />
+          </item>
+        </abstract-items>
+        <layer id="923b81a5ad8a48d791b3fa7d22bf57f9" name="Default" visible="true" enabled="true" locked="false">
+          <item id="9266a99e710a4be5977e6df67602faa9" iid="e3b47fb800bb44229761918ba498b79a" show-fields="true" creation-date="06/09/2025 11:25:50" order-index="0" type="entity">
+            <layout ax="523" ay="232" awidth="174" aheight="132" x="523" y="232" width="174" height="132" />
+            <classifier />
+            <class />
+          </item>
+          <item id="46c5e26323e64f1d8cd1f2c9132c62d2" iid="e98c16ffb483492c81dd48ec1a2d3960" show-fields="true" creation-date="06/09/2025 11:28:21" order-index="1" type="entity">
+            <layout ax="234.5" ay="432" awidth="140" aheight="58" x="234.5" y="432" width="140" height="93" />
+            <classifier />
+            <class />
+          </item>
+          <item id="32592a6170fb456f9480ec744ab339b9" iid="bc86403d928440df8b345a085520ead1" show-fields="true" creation-date="06/09/2025 11:28:34" order-index="2" type="entity">
+            <layout ax="402.5" ay="432" awidth="140" aheight="58" x="402.5" y="432" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="4087573ffe4f4742af1f3b3b4c25e6d1" iid="f8f11af26da54c7db506e5d16759b895" creation-date="06/09/2025 11:30:12" order-index="3" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="358" y1="432" x2="523" y2="344" start-border-pos="0.2213244846888951" end-border-pos="0.7872289021809896" name-position="0,20">
+              <points>
+                <point x="358" y="432" />
+                <point x="523" y="344" />
+              </points>
+            </layout>
+            <relation from="46c5e26323e64f1d8cd1f2c9132c62d2" from-iid="e98c16ffb483492c81dd48ec1a2d3960" to="9266a99e710a4be5977e6df67602faa9" to-iid="e3b47fb800bb44229761918ba498b79a" />
+          </item>
+          <item id="59e2ef03eee047e387302e9ab61354a1" iid="3decc6b9c341480fa29ada1b79f89052" creation-date="06/09/2025 11:30:43" order-index="4" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="497" y1="432" x2="554" y2="364" start-border-pos="0.16795027596609932" end-border-pos="0.7052835047930137" name-position="0,20">
+              <points>
+                <point x="497" y="432" />
+                <point x="554" y="364" />
+              </points>
+            </layout>
+            <relation from="32592a6170fb456f9480ec744ab339b9" from-iid="bc86403d928440df8b345a085520ead1" to="9266a99e710a4be5977e6df67602faa9" to-iid="e3b47fb800bb44229761918ba498b79a" />
+          </item>
+          <item id="9d32dbbb5f774ff6b231d30be050250a" iid="df273d2beb0440c8abc8512ce920ba19" show-fields="true" creation-date="06/09/2025 11:31:13" order-index="5" type="entity">
+            <layout ax="747.5" ay="432" awidth="174" aheight="75" x="747.5" y="432" width="174" height="74" />
+            <classifier />
+            <class />
+          </item>
+          <item id="0e547b1b7047450dad3bb64d05e2eece" iid="47402f2eedc04f6c90188f6e955fe506" creation-date="06/09/2025 11:32:16" order-index="6" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="785" y1="432" x2="696" y2="364" start-border-pos="0.05317758143633262" end-border-pos="0.5015036045819864" name-position="0,20">
+              <points>
+                <point x="785" y="432" />
+                <point x="696" y="364" />
+              </points>
+            </layout>
+            <relation from="9d32dbbb5f774ff6b231d30be050250a" from-iid="df273d2beb0440c8abc8512ce920ba19" to="9266a99e710a4be5977e6df67602faa9" to-iid="e3b47fb800bb44229761918ba498b79a" />
+          </item>
+          <item id="d8cc6ef026a5403f9675e447c5cd8c10" iid="525eb673e64044cd9ddbfccfcd678c25" show-fields="true" creation-date="06/09/2025 11:32:28" order-index="7" type="entity">
+            <layout ax="649.5" ay="558" awidth="140" aheight="77" x="649.5" y="558" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="31f21c6a5ced4c159431ceca4f4c32d8" iid="242c73917d5a4a6f9f8d4d5990c8de4a" show-fields="true" creation-date="06/09/2025 11:32:38" order-index="8" type="entity">
+            <layout ax="879.5" ay="558" awidth="140" aheight="77" x="879.5" y="558" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="030c67faab094b5bb38aba1b147353a8" iid="846ffe23fbef48f8b7ee0f573af1acd4" creation-date="06/09/2025 11:32:55" order-index="9" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="754" y1="558" x2="801" y2="507" start-border-pos="0.18728746686662948" end-border-pos="0.6738163739785381" name-position="0,20">
+              <points>
+                <point x="754" y="558" />
+                <point x="801" y="507" />
+              </points>
+            </layout>
+            <relation from="d8cc6ef026a5403f9675e447c5cd8c10" from-iid="525eb673e64044cd9ddbfccfcd678c25" to="9d32dbbb5f774ff6b231d30be050250a" to-iid="df273d2beb0440c8abc8512ce920ba19" />
+          </item>
+          <item id="5a49cc3bdcb34b1fb2f5c7671ec9bb56" iid="5a9fcf66ba024160a30be73fbceb9140" creation-date="06/09/2025 11:33:03" order-index="10" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="915" y1="558" x2="868" y2="507" start-border-pos="0.06342119489397322" end-border-pos="0.5767766141343391" name-position="0,20">
+              <points>
+                <point x="915" y="558" />
+                <point x="868" y="507" />
+              </points>
+            </layout>
+            <relation from="31f21c6a5ced4c159431ceca4f4c32d8" from-iid="242c73917d5a4a6f9f8d4d5990c8de4a" to="9d32dbbb5f774ff6b231d30be050250a" to-iid="df273d2beb0440c8abc8512ce920ba19" />
+          </item>
+          <item id="32682aab7e8b492f8b341c57a2db60eb" iid="115a4f2404ab46ae9dbcef4dbd3b5d32" creation-date="06/09/2025 11:37:33" order-index="11" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="748" y1="432" x2="654" y2="364" start-border-pos="0" end-border-pos="0.561781607568264" start-local-pos="0" end-local-pos="131" name-position="0,20">
+              <points>
+                <point x="748" y="432" />
+                <point x="654" y="364" />
+              </points>
+            </layout>
+            <relation from="9d32dbbb5f774ff6b231d30be050250a" from-iid="df273d2beb0440c8abc8512ce920ba19" to="9266a99e710a4be5977e6df67602faa9" to-iid="e3b47fb800bb44229761918ba498b79a" to-field="o9af2daa478ab425ebcddc3a50089706b837" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>

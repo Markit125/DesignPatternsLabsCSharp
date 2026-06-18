@@ -1,0 +1,14 @@
+C:\Labs\CSharp\ObserverAndDecorator\Observer\Observer\obj\Debug\net8.0\Observer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Labs\CSharp\ObserverAndDecorator\Observer\Observer\obj\Debug\net8.0\Observer.AssemblyInfoInputs.cache
+C:\Labs\CSharp\ObserverAndDecorator\Observer\Observer\obj\Debug\net8.0\Observer.AssemblyInfo.cs
+C:\Labs\CSharp\ObserverAndDecorator\Observer\Observer\obj\Debug\net8.0\Observer.csproj.CoreCompileInputs.cache
+C:\Labs\CSharp\ObserverAndDecorator\Observer\Observer\bin\Debug\net8.0\Observer.exe
+C:\Labs\CSharp\ObserverAndDecorator\Observer\Observer\bin\Debug\net8.0\Observer.deps.json
+C:\Labs\CSharp\ObserverAndDecorator\Observer\Observer\bin\Debug\net8.0\Observer.runtimeconfig.json
+C:\Labs\CSharp\ObserverAndDecorator\Observer\Observer\bin\Debug\net8.0\Observer.dll
+C:\Labs\CSharp\ObserverAndDecorator\Observer\Observer\bin\Debug\net8.0\Observer.pdb
+C:\Labs\CSharp\ObserverAndDecorator\Observer\Observer\obj\Debug\net8.0\Observer.dll
+C:\Labs\CSharp\ObserverAndDecorator\Observer\Observer\obj\Debug\net8.0\refint\Observer.dll
+C:\Labs\CSharp\ObserverAndDecorator\Observer\Observer\obj\Debug\net8.0\Observer.pdb
+C:\Labs\CSharp\ObserverAndDecorator\Observer\Observer\obj\Debug\net8.0\Observer.genruntimeconfig.cache
+C:\Labs\CSharp\ObserverAndDecorator\Observer\Observer\obj\Debug\net8.0\ref\Observer.dll

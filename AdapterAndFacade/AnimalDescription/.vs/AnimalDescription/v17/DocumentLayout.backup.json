@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Labs\\CSharp\\AdapterAndFacade\\AnimalDescription\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1C92F3-9245-4075-A2A3-1741B31A2205}|AnimalDescription\\AnimalDescription.csproj|c:\\labs\\csharp\\adapterandfacade\\animaldescription\\animaldescription\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1C92F3-9245-4075-A2A3-1741B31A2205}|AnimalDescription\\AnimalDescription.csproj|solutionrelative:animaldescription\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\AdapterAndFacade\\AnimalDescription\\AnimalDescription\\Program.cs",
+              "RelativeDocumentMoniker": "AnimalDescription\\Program.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\AdapterAndFacade\\AnimalDescription\\AnimalDescription\\Program.cs*",
+              "RelativeToolTip": "AnimalDescription\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T19:01:53.679Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

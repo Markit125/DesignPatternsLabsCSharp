@@ -1,0 +1,316 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="14.82" multi-file="no" uid="simp639e319656014ae691407f46adaffd48" creation-date="06/17/2025 20:38:34">
+  <meta>
+    <name>WaterPolymorphism</name>
+    <authors> </authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>5</value>
+      </counter>
+      <counter>
+        <item-type stereotype="interface" type-id="uml-interface-classifier" type="Interface" />
+        <value>1</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>6</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>10</value>
+      </counter>
+      <counter>
+        <item-type type-id="uml-interface-classifier" type="Interface" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="relationship" type="Association" />
+        <value>5</value>
+      </counter>
+      <counter>
+        <item-type type-id="realization" type="Realization" />
+        <value>4</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlClassDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.OperationField</type>
+        <value>13</value>
+      </counter>
+    </fields>
+  </counters>
+  <alias-groups />
+  <management uid="md-101c4c624c1f4f3ba7bad32cca95db99" name="" task-id-sequence="0">
+    <persons>
+      <person id="">
+        <first-name />
+        <last-name />
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-292c6bd178d3477bab00c2a8a0504f21" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types>
+        <type id="void" name="void" />
+        <type id="Class:f674ddee1fa840999d4cda27a1ec1b83" name="Program" class-ref="f674ddee1fa840999d4cda27a1ec1b83" />
+        <type id="IWaterState" name="IWaterState" />
+        <type id="Class:9123354f65c143ad8856ce3f403a0738" name="Water" class-ref="9123354f65c143ad8856ce3f403a0738" />
+      </types>
+    </custom-types>
+  </types>
+  <items>
+    <item id="5516fe582c9e469ab59a871598140a08" cid="PROP009" type="property" owner="78fb6dcd9b5f4ab19f5e739aef8b93ce" creator="" creation-date="06/17/2025 20:45:36" visibility="private" />
+    <item id="8a74ee09d3f64a05877e0bfb926d2d88" cid="PROP008" type="property" owner="78fb6dcd9b5f4ab19f5e739aef8b93ce" creator="" creation-date="06/17/2025 20:45:36" visibility="private">
+      <structural-feature type="Water" type-id="Class:9123354f65c143ad8856ce3f403a0738" />
+      <property aggregation="composite" />
+    </item>
+    <item id="45a8027bf91b4d4d9cff74f9aa045ad1" cid="PROP003" type="property" owner="14df754227c04a27866470c16a9e6e76" creator="" creation-date="06/17/2025 20:41:58" visibility="private">
+      <structural-feature type="Water" type-id="Class:9123354f65c143ad8856ce3f403a0738" />
+    </item>
+    <item id="8d32818ade274493be359d56ec216b04" cid="PROP002" type="property" owner="14df754227c04a27866470c16a9e6e76" creator="" creation-date="06/17/2025 20:41:58" visibility="private">
+      <structural-feature type="Program" type-id="Class:f674ddee1fa840999d4cda27a1ec1b83" />
+    </item>
+  </items>
+  <models>
+    <model id="p64a7417de24e43fa8cfcdee8ab2ce300_331244053" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>06/17/2025 20:39:32</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-class" id="p6c6303535ea64d7c97a62fd88069ebb7_284130351" name="ClassDiagram1" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>06/17/2025 20:39:32</creation-date>
+          <change-date>06/17/2025 20:45:36</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="c25fd42fac684c17a1924b7c3e99d559" cid="C004" type="class" name="LiquidWaterState" creator="" creation-date="06/17/2025 20:42:47">
+            <operations>
+              <operation id="o41b93072f86749aeb378ed863dee5f54422" cid="OP008" name="Heat" creation-date="06/17/2025 20:42:58" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="p356b16c0e2324338951d61f654edfbe1" name="water" type="Water" type-id="Class:9123354f65c143ad8856ce3f403a0738" creation-date="06/17/2025 20:43:01" />
+                </parameters>
+              </operation>
+              <operation id="ob596e540c4624639892b0f3c0aa68fdf573" cid="OP011" name="Frost" creation-date="06/17/2025 20:43:47" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="p2af7f921d13840b8a3f27bbfe8d4117b" name="water" type="Water" type-id="Class:9123354f65c143ad8856ce3f403a0738" creation-date="06/17/2025 20:43:49" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+          <item id="ec5681d6c5b54136b11f382659a8e38b" cid="C005" type="class" name="GasWaterState" creator="" creation-date="06/17/2025 20:43:04">
+            <operations>
+              <operation id="oc8fad39ba0a043a2a4debf096f343bb7135" cid="OP009" name="Heat" creation-date="06/17/2025 20:43:10" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="p090e84b5d70e479c9af2aa8dbb666928" name="water" type="Water" type-id="Class:9123354f65c143ad8856ce3f403a0738" creation-date="06/17/2025 20:43:24" />
+                </parameters>
+              </operation>
+              <operation id="od16b4efea318470b8ee332d94198e7c374" cid="OP012" name="Frost" creation-date="06/17/2025 20:43:52" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="pb09d4fa2f3bc4d3185b836acb947a97f" name="water" type="Water" type-id="Class:9123354f65c143ad8856ce3f403a0738" creation-date="06/17/2025 20:43:54" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+          <item id="45afec6e84674de5b4d5308f2d099c06" cid="REA003" type="realization" creator="" creation-date="06/17/2025 20:44:51" from="ec5681d6c5b54136b11f382659a8e38b" to="58e660b9059641048684af666895a055" visibility="package" />
+          <item id="828e93b27e194e4790e2cafb0a6dd059" cid="C003" type="class" name="SolidWaterState" creator="" creation-date="06/17/2025 20:42:05">
+            <operations>
+              <operation id="o2b4285b84f0c4cb8b5fd0a39e5640566546" cid="OP007" name="Heat" creation-date="06/17/2025 20:42:12" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="pefb72960e1254cf1805a3bc959e345d7" name="water" type="Water" type-id="Class:9123354f65c143ad8856ce3f403a0738" creation-date="06/17/2025 20:42:23" />
+                </parameters>
+              </operation>
+              <operation id="o2204b7366f5844c4980ab8f4784eb0b1343" cid="OP010" name="Frost" creation-date="06/17/2025 20:43:42" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="pc533f66cf9ab478c81f49a31b70df5e5" name="water" type="Water" type-id="Class:9123354f65c143ad8856ce3f403a0738" creation-date="06/17/2025 20:43:45" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+          <item id="14df754227c04a27866470c16a9e6e76" cid="REL001" type="relationship" creator="" creation-date="06/17/2025 20:41:58" from="f674ddee1fa840999d4cda27a1ec1b83" to="9123354f65c143ad8856ce3f403a0738" visibility="package">
+            <owned-items />
+            <relation from="f674ddee1fa840999d4cda27a1ec1b83" to="9123354f65c143ad8856ce3f403a0738" derived="false">
+              <start-role id="umlar-859d35f6-d9db-414b-8211-4babf7e6e48d" name="" navigability="" association-type="association" visibility="private" property-ref="8d32818ade274493be359d56ec216b04" />
+              <end-role id="umlar-3a03e7aa-6a82-44db-8b39-7c7829168e9b" name="" navigability="yes" association-type="association" visibility="private" property-ref="45a8027bf91b4d4d9cff74f9aa045ad1" />
+            </relation>
+          </item>
+          <item id="78fb6dcd9b5f4ab19f5e739aef8b93ce" cid="REL004" type="relationship" creator="" creation-date="06/17/2025 20:45:36" from="9123354f65c143ad8856ce3f403a0738" to="58e660b9059641048684af666895a055" visibility="package">
+            <owned-items />
+            <relation from="9123354f65c143ad8856ce3f403a0738" to="58e660b9059641048684af666895a055" derived="false">
+              <start-role id="umlar-2be51f18-11cb-49c5-8ba1-28a406393015" name="" navigability="" association-type="composition" visibility="private" property-ref="8a74ee09d3f64a05877e0bfb926d2d88" />
+              <end-role id="umlar-efd3805b-c51f-41a3-9efd-60a7448eacc9" name="" navigability="" association-type="association" visibility="private" property-ref="5516fe582c9e469ab59a871598140a08" />
+            </relation>
+          </item>
+          <item id="9123354f65c143ad8856ce3f403a0738" cid="C002" type="class" name="Water" creator="" creation-date="06/17/2025 20:40:00">
+            <owned-items />
+            <attributes>
+              <attribute id="a2921152f182440f5b510ae8d7f102e1556" cid="PROP001" name="State" creation-date="06/17/2025 20:40:06" property-ref="c2e0cf2588444474aca7c51a0b1f0aca" />
+            </attributes>
+            <operations>
+              <operation id="o6007488f3bc7437eb951b44ffc66d4d031" cid="OP002" name="Water" creation-date="06/17/2025 20:40:23" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pf7be59cff3ce44a7afaeb2980e7ffdb9" name="ws" type="IWaterState" type-id="IWaterState" creation-date="06/17/2025 20:40:41" />
+                </parameters>
+              </operation>
+              <operation id="o7d138c5a552f4f0b9f12e884c574b784481" cid="OP003" name="Heat" creation-date="06/17/2025 20:40:48" type="void" type-id="void" visibility="public" />
+              <operation id="of8ee0ba8eb114e89abdb60f043fce770719" cid="OP004" name="Frost" creation-date="06/17/2025 20:40:56" type="void" type-id="void" visibility="public" />
+            </operations>
+          </item>
+          <item id="ebeb32841857451ba9905a86d4342482" cid="REA001" type="realization" creator="" creation-date="06/17/2025 20:44:48" from="828e93b27e194e4790e2cafb0a6dd059" to="58e660b9059641048684af666895a055" visibility="package" />
+          <item id="c2e0cf2588444474aca7c51a0b1f0aca" cid="PROP001" type="property" name="State" owner="9123354f65c143ad8856ce3f403a0738" creator="" creation-date="06/17/2025 20:40:06" visibility="public">
+            <structural-feature type="IWaterState" type-id="IWaterState" />
+          </item>
+          <item id="58e660b9059641048684af666895a055" cid="I001" type="uml-interface-classifier" name="IWaterState" creator="" creation-date="06/17/2025 20:41:13">
+            <stereotypes>
+              <stereotype name="interface" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="58e660b9059641048684af666895a055_interface_c" type="interface" creation-date="06/17/2025 20:41:13" ref="" />
+            </stereotype-instances>
+            <operations>
+              <operation id="o798f98de20394da3bf5c1e08c6af7066295" cid="OP005" name="Heat" creation-date="06/17/2025 20:41:19" type="void" type-id="void" visibility="undefined">
+                <parameters>
+                  <parameter id="p6f03d3117be94c0aa0eb2262b4f15f28" name="water" type="Water" type-id="Class:9123354f65c143ad8856ce3f403a0738" creation-date="06/17/2025 20:42:35" />
+                </parameters>
+              </operation>
+              <operation id="o827776cdcd634ac7bb494363191a8b6f869" cid="OP006" name="Frost" creation-date="06/17/2025 20:41:22" type="void" type-id="void" visibility="undefined">
+                <parameters>
+                  <parameter id="p4eeebe93b2884ecb89239400d0fb1f0a" name="water" type="Water" type-id="Class:9123354f65c143ad8856ce3f403a0738" creation-date="06/17/2025 20:42:37" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+          <item id="f674ddee1fa840999d4cda27a1ec1b83" cid="C001" type="class" name="Program" creator="" creation-date="06/17/2025 20:39:42">
+            <operations>
+              <operation id="o1d208ec03d394c81a2aad77cf9649d26730" cid="OP001" name="Main" creation-date="06/17/2025 20:39:47" type="void" type-id="void" visibility="public" />
+            </operations>
+          </item>
+          <item id="757a5262de1e4d85a72a8a59e6aef71e" cid="REA002" type="realization" creator="" creation-date="06/17/2025 20:44:50" from="c25fd42fac684c17a1924b7c3e99d559" to="58e660b9059641048684af666895a055" visibility="package" />
+        </abstract-items>
+        <layer id="d46182d1da9c4e9c9967d9ddc5c2e8c8" name="Default" visible="true" enabled="true" locked="false">
+          <item id="f674ddee1fa840999d4cda27a1ec1b83" iid="1580c9decf264bcbbf7fa10762d7f03e" show-fields="true" creation-date="06/17/2025 20:39:42" order-index="0" type="entity">
+            <layout ax="635" ay="222" awidth="140" aheight="58" x="635" y="222" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="9123354f65c143ad8856ce3f403a0738" iid="9ce58f79b98a4d5bbd38bed5576dcdad" show-fields="true" creation-date="06/17/2025 20:40:00" order-index="1" type="entity">
+            <layout ax="622.5" ay="340" awidth="165" aheight="115" x="622.5" y="340" width="165" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="58e660b9059641048684af666895a055" iid="b40357d563644ae380811392492138bd" creation-date="06/17/2025 20:41:13" order-index="2" type="entity">
+            <layout ax="618.5" ay="515" awidth="173" aheight="97" x="618.5" y="515" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="14df754227c04a27866470c16a9e6e76" iid="7ebd00f4ccdc46679a4d221e55bfcc05" creation-date="06/17/2025 20:41:58" order-index="3" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="705" y1="280" x2="705" y2="340" start-border-pos="0.625" end-border-pos="0.125" name-position="0,20">
+              <points>
+                <point x="705" y="280" />
+                <point x="705" y="340" />
+              </points>
+            </layout>
+            <relation from="f674ddee1fa840999d4cda27a1ec1b83" from-iid="1580c9decf264bcbbf7fa10762d7f03e" to="9123354f65c143ad8856ce3f403a0738" to-iid="9ce58f79b98a4d5bbd38bed5576dcdad" />
+          </item>
+          <item id="828e93b27e194e4790e2cafb0a6dd059" iid="95473147fd4142bf969f8ce66549b7a7" show-fields="true" creation-date="06/17/2025 20:42:05" order-index="5" type="entity">
+            <layout ax="414.5" ay="696" awidth="173" aheight="77" x="414.5" y="696" width="173" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="c25fd42fac684c17a1924b7c3e99d559" iid="12ea2d815bc74ae282d0ecf53731afcd" show-fields="true" creation-date="06/17/2025 20:42:47" order-index="6" type="entity">
+            <layout ax="618.5" ay="696" awidth="173" aheight="77" x="618.5" y="696" width="173" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="ec5681d6c5b54136b11f382659a8e38b" iid="7353b318cc5f4622a2b33e34418af458" show-fields="true" creation-date="06/17/2025 20:43:04" order-index="7" type="entity">
+            <layout ax="822.5" ay="696" awidth="173" aheight="77" x="822.5" y="696" width="173" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="ebeb32841857451ba9905a86d4342482" iid="421080f892b84aee9ab58f647a7f4b60" creation-date="06/17/2025 20:44:48" order-index="8" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="547" y1="696" x2="647" y2="612" start-border-pos="0.1908959184767883" end-border-pos="0.708236958939216" name-position="0,20">
+              <points>
+                <point x="547" y="696" />
+                <point x="647" y="612" />
+              </points>
+            </layout>
+            <relation from="828e93b27e194e4790e2cafb0a6dd059" from-iid="95473147fd4142bf969f8ce66549b7a7" to="58e660b9059641048684af666895a055" to-iid="b40357d563644ae380811392492138bd" />
+          </item>
+          <item id="757a5262de1e4d85a72a8a59e6aef71e" iid="7b183a04e3574078bb130f3b1faede6d" creation-date="06/17/2025 20:44:50" order-index="9" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="705" y1="696" x2="705" y2="612" start-border-pos="0.125" end-border-pos="0.625" name-position="0,20">
+              <points>
+                <point x="705" y="696" />
+                <point x="705" y="612" />
+              </points>
+            </layout>
+            <relation from="c25fd42fac684c17a1924b7c3e99d559" from-iid="12ea2d815bc74ae282d0ecf53731afcd" to="58e660b9059641048684af666895a055" to-iid="b40357d563644ae380811392492138bd" />
+          </item>
+          <item id="45afec6e84674de5b4d5308f2d099c06" iid="90e72de5cb94414fb74d8c7a2bdbed79" creation-date="06/17/2025 20:44:51" order-index="10" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="863" y1="696" x2="763" y2="612" start-border-pos="0.059104081523211706" end-border-pos="0.541763041060784" name-position="0,20">
+              <points>
+                <point x="863" y="696" />
+                <point x="763" y="612" />
+              </points>
+            </layout>
+            <relation from="ec5681d6c5b54136b11f382659a8e38b" from-iid="7353b318cc5f4622a2b33e34418af458" to="58e660b9059641048684af666895a055" to-iid="b40357d563644ae380811392492138bd" />
+          </item>
+          <item id="78fb6dcd9b5f4ab19f5e739aef8b93ce" iid="cdd6a30d7eca4ca8855d5960fd3451b9" creation-date="06/17/2025 20:45:36" order-index="11" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="705" y1="455" x2="705" y2="515" start-border-pos="0.625" end-border-pos="0.125" name-position="0,20">
+              <points>
+                <point x="705" y="455" />
+                <point x="705" y="515" />
+              </points>
+            </layout>
+            <relation from="9123354f65c143ad8856ce3f403a0738" from-iid="9ce58f79b98a4d5bbd38bed5576dcdad" to="58e660b9059641048684af666895a055" to-iid="b40357d563644ae380811392492138bd" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>

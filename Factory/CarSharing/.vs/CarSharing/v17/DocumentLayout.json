@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Labs\\CSharp\\ObserverAndDecorator\\CarSharing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5CBDB715-EABF-45BF-A368-7E70FE4D5A21}|CarSharing\\CarSharing.csproj|c:\\labs\\csharp\\observeranddecorator\\carsharing\\carsharing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CBDB715-EABF-45BF-A368-7E70FE4D5A21}|CarSharing\\CarSharing.csproj|solutionrelative:carsharing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CBDB715-EABF-45BF-A368-7E70FE4D5A21}|CarSharing\\CarSharing.csproj|c:\\labs\\csharp\\observeranddecorator\\carsharing\\carsharing\\vehiclefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CBDB715-EABF-45BF-A368-7E70FE4D5A21}|CarSharing\\CarSharing.csproj|solutionrelative:carsharing\\vehiclefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CBDB715-EABF-45BF-A368-7E70FE4D5A21}|CarSharing\\CarSharing.csproj|c:\\labs\\csharp\\observeranddecorator\\carsharing\\carsharing\\ifactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CBDB715-EABF-45BF-A368-7E70FE4D5A21}|CarSharing\\CarSharing.csproj|solutionrelative:carsharing\\ifactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IFactory.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\ObserverAndDecorator\\CarSharing\\CarSharing\\IFactory.cs",
+              "RelativeDocumentMoniker": "CarSharing\\IFactory.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\ObserverAndDecorator\\CarSharing\\CarSharing\\IFactory.cs",
+              "RelativeToolTip": "CarSharing\\IFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T22:25:54.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VehicleFactory.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\ObserverAndDecorator\\CarSharing\\CarSharing\\VehicleFactory.cs",
+              "RelativeDocumentMoniker": "CarSharing\\VehicleFactory.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\ObserverAndDecorator\\CarSharing\\CarSharing\\VehicleFactory.cs",
+              "RelativeToolTip": "CarSharing\\VehicleFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T22:17:10.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\ObserverAndDecorator\\CarSharing\\CarSharing\\Program.cs",
+              "RelativeDocumentMoniker": "CarSharing\\Program.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\ObserverAndDecorator\\CarSharing\\CarSharing\\Program.cs",
+              "RelativeToolTip": "CarSharing\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T22:04:11.037Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

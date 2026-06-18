@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Labs\\CSharp\\Strategy\\StudentAndTeacherTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{690EC81B-F753-4999-AA44-5BB82F31EE60}|StudentAndTeacherTest\\StudentAndTeacherTest.csproj|c:\\labs\\csharp\\strategy\\studentandteachertest\\studentandteachertest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690EC81B-F753-4999-AA44-5BB82F31EE60}|StudentAndTeacherTest\\StudentAndTeacherTest.csproj|solutionrelative:studentandteachertest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690EC81B-F753-4999-AA44-5BB82F31EE60}|StudentAndTeacherTest\\StudentAndTeacherTest.csproj|c:\\labs\\csharp\\strategy\\studentandteachertest\\studentandteachertest\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690EC81B-F753-4999-AA44-5BB82F31EE60}|StudentAndTeacherTest\\StudentAndTeacherTest.csproj|solutionrelative:studentandteachertest\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690EC81B-F753-4999-AA44-5BB82F31EE60}|StudentAndTeacherTest\\StudentAndTeacherTest.csproj|c:\\labs\\csharp\\strategy\\studentandteachertest\\studentandteachertest\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690EC81B-F753-4999-AA44-5BB82F31EE60}|StudentAndTeacherTest\\StudentAndTeacherTest.csproj|solutionrelative:studentandteachertest\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690EC81B-F753-4999-AA44-5BB82F31EE60}|StudentAndTeacherTest\\StudentAndTeacherTest.csproj|c:\\labs\\csharp\\strategy\\studentandteachertest\\studentandteachertest\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690EC81B-F753-4999-AA44-5BB82F31EE60}|StudentAndTeacherTest\\StudentAndTeacherTest.csproj|solutionrelative:studentandteachertest\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\Strategy\\StudentAndTeacherTest\\StudentAndTeacherTest\\Person.cs",
+              "RelativeDocumentMoniker": "StudentAndTeacherTest\\Person.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\Strategy\\StudentAndTeacherTest\\StudentAndTeacherTest\\Person.cs",
+              "RelativeToolTip": "StudentAndTeacherTest\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T18:24:02.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\Strategy\\StudentAndTeacherTest\\StudentAndTeacherTest\\Student.cs",
+              "RelativeDocumentMoniker": "StudentAndTeacherTest\\Student.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\Strategy\\StudentAndTeacherTest\\StudentAndTeacherTest\\Student.cs",
+              "RelativeToolTip": "StudentAndTeacherTest\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T18:23:37.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\Strategy\\StudentAndTeacherTest\\StudentAndTeacherTest\\Teacher.cs",
+              "RelativeDocumentMoniker": "StudentAndTeacherTest\\Teacher.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\Strategy\\StudentAndTeacherTest\\StudentAndTeacherTest\\Teacher.cs",
+              "RelativeToolTip": "StudentAndTeacherTest\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T18:23:10.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\Strategy\\StudentAndTeacherTest\\StudentAndTeacherTest\\Program.cs",
+              "RelativeDocumentMoniker": "StudentAndTeacherTest\\Program.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\Strategy\\StudentAndTeacherTest\\StudentAndTeacherTest\\Program.cs",
+              "RelativeToolTip": "StudentAndTeacherTest\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T18:22:19.973Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

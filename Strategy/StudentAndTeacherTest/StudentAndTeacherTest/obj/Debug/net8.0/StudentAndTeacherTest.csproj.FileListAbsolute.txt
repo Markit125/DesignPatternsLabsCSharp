@@ -1,0 +1,14 @@
+C:\Labs\CSharp\Strategy\StudentAndTeacherTest\StudentAndTeacherTest\bin\Debug\net8.0\StudentAndTeacherTest.exe
+C:\Labs\CSharp\Strategy\StudentAndTeacherTest\StudentAndTeacherTest\bin\Debug\net8.0\StudentAndTeacherTest.deps.json
+C:\Labs\CSharp\Strategy\StudentAndTeacherTest\StudentAndTeacherTest\bin\Debug\net8.0\StudentAndTeacherTest.runtimeconfig.json
+C:\Labs\CSharp\Strategy\StudentAndTeacherTest\StudentAndTeacherTest\bin\Debug\net8.0\StudentAndTeacherTest.dll
+C:\Labs\CSharp\Strategy\StudentAndTeacherTest\StudentAndTeacherTest\bin\Debug\net8.0\StudentAndTeacherTest.pdb
+C:\Labs\CSharp\Strategy\StudentAndTeacherTest\StudentAndTeacherTest\obj\Debug\net8.0\StudentAndTeacherTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Labs\CSharp\Strategy\StudentAndTeacherTest\StudentAndTeacherTest\obj\Debug\net8.0\StudentAndTeacherTest.AssemblyInfoInputs.cache
+C:\Labs\CSharp\Strategy\StudentAndTeacherTest\StudentAndTeacherTest\obj\Debug\net8.0\StudentAndTeacherTest.AssemblyInfo.cs
+C:\Labs\CSharp\Strategy\StudentAndTeacherTest\StudentAndTeacherTest\obj\Debug\net8.0\StudentAndTeacherTest.csproj.CoreCompileInputs.cache
+C:\Labs\CSharp\Strategy\StudentAndTeacherTest\StudentAndTeacherTest\obj\Debug\net8.0\StudentAndTeacherTest.dll
+C:\Labs\CSharp\Strategy\StudentAndTeacherTest\StudentAndTeacherTest\obj\Debug\net8.0\refint\StudentAndTeacherTest.dll
+C:\Labs\CSharp\Strategy\StudentAndTeacherTest\StudentAndTeacherTest\obj\Debug\net8.0\StudentAndTeacherTest.pdb
+C:\Labs\CSharp\Strategy\StudentAndTeacherTest\StudentAndTeacherTest\obj\Debug\net8.0\StudentAndTeacherTest.genruntimeconfig.cache
+C:\Labs\CSharp\Strategy\StudentAndTeacherTest\StudentAndTeacherTest\obj\Debug\net8.0\ref\StudentAndTeacherTest.dll

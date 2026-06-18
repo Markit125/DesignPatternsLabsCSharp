@@ -1,0 +1,14 @@
+C:\Labs\CSharp\ObserverAndDecorator\EatingDog\EatingDog\obj\Debug\net8.0\EatingDog.GeneratedMSBuildEditorConfig.editorconfig
+C:\Labs\CSharp\ObserverAndDecorator\EatingDog\EatingDog\obj\Debug\net8.0\EatingDog.AssemblyInfoInputs.cache
+C:\Labs\CSharp\ObserverAndDecorator\EatingDog\EatingDog\obj\Debug\net8.0\EatingDog.AssemblyInfo.cs
+C:\Labs\CSharp\ObserverAndDecorator\EatingDog\EatingDog\obj\Debug\net8.0\EatingDog.csproj.CoreCompileInputs.cache
+C:\Labs\CSharp\ObserverAndDecorator\EatingDog\EatingDog\bin\Debug\net8.0\EatingDog.exe
+C:\Labs\CSharp\ObserverAndDecorator\EatingDog\EatingDog\bin\Debug\net8.0\EatingDog.deps.json
+C:\Labs\CSharp\ObserverAndDecorator\EatingDog\EatingDog\bin\Debug\net8.0\EatingDog.runtimeconfig.json
+C:\Labs\CSharp\ObserverAndDecorator\EatingDog\EatingDog\bin\Debug\net8.0\EatingDog.dll
+C:\Labs\CSharp\ObserverAndDecorator\EatingDog\EatingDog\bin\Debug\net8.0\EatingDog.pdb
+C:\Labs\CSharp\ObserverAndDecorator\EatingDog\EatingDog\obj\Debug\net8.0\EatingDog.dll
+C:\Labs\CSharp\ObserverAndDecorator\EatingDog\EatingDog\obj\Debug\net8.0\refint\EatingDog.dll
+C:\Labs\CSharp\ObserverAndDecorator\EatingDog\EatingDog\obj\Debug\net8.0\EatingDog.pdb
+C:\Labs\CSharp\ObserverAndDecorator\EatingDog\EatingDog\obj\Debug\net8.0\EatingDog.genruntimeconfig.cache
+C:\Labs\CSharp\ObserverAndDecorator\EatingDog\EatingDog\obj\Debug\net8.0\ref\EatingDog.dll

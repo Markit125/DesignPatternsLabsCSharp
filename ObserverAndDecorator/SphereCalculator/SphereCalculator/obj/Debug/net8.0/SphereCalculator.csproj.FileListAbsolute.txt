@@ -1,0 +1,14 @@
+C:\Labs\CSharp\ObserverAndDecorator\SphereCalculator\SphereCalculator\bin\Debug\net8.0\SphereCalculator.exe
+C:\Labs\CSharp\ObserverAndDecorator\SphereCalculator\SphereCalculator\bin\Debug\net8.0\SphereCalculator.deps.json
+C:\Labs\CSharp\ObserverAndDecorator\SphereCalculator\SphereCalculator\bin\Debug\net8.0\SphereCalculator.runtimeconfig.json
+C:\Labs\CSharp\ObserverAndDecorator\SphereCalculator\SphereCalculator\bin\Debug\net8.0\SphereCalculator.dll
+C:\Labs\CSharp\ObserverAndDecorator\SphereCalculator\SphereCalculator\bin\Debug\net8.0\SphereCalculator.pdb
+C:\Labs\CSharp\ObserverAndDecorator\SphereCalculator\SphereCalculator\obj\Debug\net8.0\SphereCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Labs\CSharp\ObserverAndDecorator\SphereCalculator\SphereCalculator\obj\Debug\net8.0\SphereCalculator.AssemblyInfoInputs.cache
+C:\Labs\CSharp\ObserverAndDecorator\SphereCalculator\SphereCalculator\obj\Debug\net8.0\SphereCalculator.AssemblyInfo.cs
+C:\Labs\CSharp\ObserverAndDecorator\SphereCalculator\SphereCalculator\obj\Debug\net8.0\SphereCalculator.csproj.CoreCompileInputs.cache
+C:\Labs\CSharp\ObserverAndDecorator\SphereCalculator\SphereCalculator\obj\Debug\net8.0\SphereCalculator.dll
+C:\Labs\CSharp\ObserverAndDecorator\SphereCalculator\SphereCalculator\obj\Debug\net8.0\refint\SphereCalculator.dll
+C:\Labs\CSharp\ObserverAndDecorator\SphereCalculator\SphereCalculator\obj\Debug\net8.0\SphereCalculator.pdb
+C:\Labs\CSharp\ObserverAndDecorator\SphereCalculator\SphereCalculator\obj\Debug\net8.0\SphereCalculator.genruntimeconfig.cache
+C:\Labs\CSharp\ObserverAndDecorator\SphereCalculator\SphereCalculator\obj\Debug\net8.0\ref\SphereCalculator.dll

@@ -1,0 +1,14 @@
+C:\Labs\CSharp\State\SideScroller\SideScroller\bin\Debug\net8.0\SideScroller.exe
+C:\Labs\CSharp\State\SideScroller\SideScroller\bin\Debug\net8.0\SideScroller.deps.json
+C:\Labs\CSharp\State\SideScroller\SideScroller\bin\Debug\net8.0\SideScroller.runtimeconfig.json
+C:\Labs\CSharp\State\SideScroller\SideScroller\bin\Debug\net8.0\SideScroller.dll
+C:\Labs\CSharp\State\SideScroller\SideScroller\bin\Debug\net8.0\SideScroller.pdb
+C:\Labs\CSharp\State\SideScroller\SideScroller\obj\Debug\net8.0\SideScroller.GeneratedMSBuildEditorConfig.editorconfig
+C:\Labs\CSharp\State\SideScroller\SideScroller\obj\Debug\net8.0\SideScroller.AssemblyInfoInputs.cache
+C:\Labs\CSharp\State\SideScroller\SideScroller\obj\Debug\net8.0\SideScroller.AssemblyInfo.cs
+C:\Labs\CSharp\State\SideScroller\SideScroller\obj\Debug\net8.0\SideScroller.csproj.CoreCompileInputs.cache
+C:\Labs\CSharp\State\SideScroller\SideScroller\obj\Debug\net8.0\SideScroller.dll
+C:\Labs\CSharp\State\SideScroller\SideScroller\obj\Debug\net8.0\refint\SideScroller.dll
+C:\Labs\CSharp\State\SideScroller\SideScroller\obj\Debug\net8.0\SideScroller.pdb
+C:\Labs\CSharp\State\SideScroller\SideScroller\obj\Debug\net8.0\SideScroller.genruntimeconfig.cache
+C:\Labs\CSharp\State\SideScroller\SideScroller\obj\Debug\net8.0\ref\SideScroller.dll

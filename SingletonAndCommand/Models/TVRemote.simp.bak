@@ -1,0 +1,331 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="14.82" multi-file="no" uid="simp2c98333a1bad410f81845d8872f0dcad" creation-date="06/12/2025 19:28:21">
+  <meta>
+    <name>TVRemote</name>
+    <authors> </authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type stereotype="interface" type-id="uml-interface-classifier" type="Interface" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>4</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="uml-interface-classifier" type="Interface" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>5</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>15</value>
+      </counter>
+      <counter>
+        <item-type type-id="realization" type="Realization" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="relationship" type="Association" />
+        <value>7</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlClassDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.OperationField</type>
+        <value>13</value>
+      </counter>
+    </fields>
+  </counters>
+  <alias-groups />
+  <management uid="md-30a1d77e75504937822f1799b1687033" name="" task-id-sequence="0">
+    <persons>
+      <person id="">
+        <first-name />
+        <last-name />
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-f6f917966ee246a0855d38a410d70027" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types>
+        <type id="Class:8fe28a8cbfc047cf8cd9911b63ceb017" name="ICommand" class-ref="8fe28a8cbfc047cf8cd9911b63ceb017" />
+        <type id="Class:38bb6a7dce98402d9b679a9e83b3b15e" name="Program" class-ref="38bb6a7dce98402d9b679a9e83b3b15e" />
+        <type id="void" name="void" />
+        <type id="ICommand ()" name="ICommand ()" />
+        <type id="Class:142cf7832975499bb393c18ed2349dd5" name="TV" class-ref="142cf7832975499bb393c18ed2349dd5" />
+        <type id="Class:6d7c4f1b224f46c8a8dc1509ac602c23" name="Pult" class-ref="6d7c4f1b224f46c8a8dc1509ac602c23" />
+      </types>
+    </custom-types>
+  </types>
+  <items>
+    <item id="9513323eb4854dd18c4a882d3bff3873" cid="PROP005" type="property" owner="34b90399f4bf44a4a31adb438345dd85" creator="" creation-date="06/12/2025 19:33:52" visibility="private">
+      <structural-feature type="TV" type-id="Class:142cf7832975499bb393c18ed2349dd5" />
+    </item>
+    <item id="718b7c269fc04d85916c5c3d1e2df9aa" cid="PROP007" type="property" owner="cc26581936e9445489276c5499988d04" creator="" creation-date="06/12/2025 19:33:54" visibility="private" />
+    <item id="8aa1c4c4576c4537834413d010988f78" cid="PROP010" type="property" owner="71a258fd31a44395b9877517e2831cd1" creator="" creation-date="06/12/2025 19:36:29" visibility="private">
+      <structural-feature type="Pult" type-id="Class:6d7c4f1b224f46c8a8dc1509ac602c23" />
+    </item>
+    <item id="0a84a0b63a254f5685c53aebb0e751f4" cid="PROP013" type="property" owner="5393da7d89664bbaafbdaf038b79d62c" creator="" creation-date="06/12/2025 19:39:08" visibility="private">
+      <structural-feature type="Pult" type-id="Class:6d7c4f1b224f46c8a8dc1509ac602c23" />
+      <property aggregation="shared" />
+    </item>
+    <item id="7329d93bcd054e46a4a8efbf2b791bb9" cid="PROP004" type="property" owner="34b90399f4bf44a4a31adb438345dd85" creator="" creation-date="06/12/2025 19:33:52" visibility="private">
+      <structural-feature type="Program" type-id="Class:38bb6a7dce98402d9b679a9e83b3b15e" />
+    </item>
+    <item id="7c67dc989f5842cb8369438339f6824f" cid="PROP006" type="property" owner="cc26581936e9445489276c5499988d04" creator="" creation-date="06/12/2025 19:33:54" visibility="private">
+      <structural-feature type="Program" type-id="Class:38bb6a7dce98402d9b679a9e83b3b15e" />
+    </item>
+    <item id="41f166da45c54161a9454d88808be820" cid="PROP012" type="property" owner="3d30469041004ca2aeed877a4c095508" creator="" creation-date="06/12/2025 19:38:51" visibility="private">
+      <structural-feature type="TV" type-id="Class:142cf7832975499bb393c18ed2349dd5" />
+    </item>
+    <item id="464761ccc7ea45cd84f61a462b032642" cid="PROP014" type="property" owner="5393da7d89664bbaafbdaf038b79d62c" creator="" creation-date="06/12/2025 19:39:08" visibility="private" />
+    <item id="105f1b61d5dc437d84f86582a342692c" cid="PROP011" type="property" owner="3d30469041004ca2aeed877a4c095508" creator="" creation-date="06/12/2025 19:38:51" visibility="private">
+      <property aggregation="shared" />
+    </item>
+    <item id="b145db203c9f42c0b573d9984816bcce" cid="PROP009" type="property" owner="71a258fd31a44395b9877517e2831cd1" creator="" creation-date="06/12/2025 19:36:29" visibility="private">
+      <structural-feature type="Program" type-id="Class:38bb6a7dce98402d9b679a9e83b3b15e" />
+    </item>
+  </items>
+  <models>
+    <model id="pae29ad23a6374c81afc22fa1bbef294e_767840984" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>06/12/2025 19:28:51</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-class" id="pd296aa76b4e14b0db3dfce0efece5cc4_463258428" name="ClassDiagram1" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>06/12/2025 19:28:51</creation-date>
+          <change-date>06/12/2025 19:39:08</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="4d80c1ddcfb2425f956bab343ff305ae" cid="REA001" type="realization" creator="" creation-date="06/12/2025 19:33:00" from="c03e8c34944945d98fac1436ce8a1cc3" to="8fe28a8cbfc047cf8cd9911b63ceb017" visibility="package" />
+          <item id="c03e8c34944945d98fac1436ce8a1cc3" cid="C002" type="class" name="TVOnCommand" creator="" creation-date="06/12/2025 19:31:34">
+            <owned-items />
+            <attributes>
+              <attribute id="a4bdc83f4bfb14cc8917494e8dc5fd02e448" cid="PROP001" name="tv" creation-date="06/12/2025 19:31:45" property-ref="61d893921bc247b3ad58e44b56b86f82" />
+            </attributes>
+            <operations>
+              <operation id="o8cdc9a66efc840b0b530951bbe89e88b236" cid="OP005" name="TVOnCommand" creation-date="06/12/2025 19:32:07" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p5487d99b93fc46838607bab9cab9bddb" name="tvSet" type="TV" type-id="Class:142cf7832975499bb393c18ed2349dd5" creation-date="06/12/2025 19:32:21" />
+                </parameters>
+              </operation>
+              <operation id="o1ad5a16e8aa84c70a317a86f8ef2bb19412" cid="OP006" name="Execute" creation-date="06/12/2025 19:32:27" type="void" type-id="void" visibility="public" />
+              <operation id="o1e2ce8a820b54b2199a6c7c810032a6e974" cid="OP007" name="Undo" creation-date="06/12/2025 19:32:34" type="void" type-id="void" visibility="public" />
+            </operations>
+          </item>
+          <item id="fa13c77c114b48a2b4eb529351ce9221" cid="PROP008" type="property" name="command" owner="6d7c4f1b224f46c8a8dc1509ac602c23" creator="" creation-date="06/12/2025 19:35:38" visibility="private">
+            <structural-feature type="ICommand" type-id="Class:8fe28a8cbfc047cf8cd9911b63ceb017" />
+          </item>
+          <item id="3d30469041004ca2aeed877a4c095508" cid="REL005" type="relationship" creator="" creation-date="06/12/2025 19:38:51" from="8fe28a8cbfc047cf8cd9911b63ceb017" to="142cf7832975499bb393c18ed2349dd5" visibility="package">
+            <owned-items />
+            <relation from="8fe28a8cbfc047cf8cd9911b63ceb017" to="142cf7832975499bb393c18ed2349dd5" derived="false">
+              <start-role id="umlar-2339f50a-1d11-427f-b497-c8a553b6e897" name="" navigability="" association-type="aggregation" visibility="private" property-ref="105f1b61d5dc437d84f86582a342692c" />
+              <end-role id="umlar-7e01153d-0f77-4578-9931-816d33f257fb" name="" navigability="" association-type="association" visibility="private" property-ref="41f166da45c54161a9454d88808be820" />
+            </relation>
+          </item>
+          <item id="61d893921bc247b3ad58e44b56b86f82" cid="PROP001" type="property" name="tv" owner="c03e8c34944945d98fac1436ce8a1cc3" creator="" creation-date="06/12/2025 19:31:45" visibility="private">
+            <structural-feature type="TV" type-id="Class:142cf7832975499bb393c18ed2349dd5" />
+          </item>
+          <item id="71a258fd31a44395b9877517e2831cd1" cid="REL004" type="relationship" creator="" creation-date="06/12/2025 19:36:29" from="38bb6a7dce98402d9b679a9e83b3b15e" to="6d7c4f1b224f46c8a8dc1509ac602c23" visibility="package">
+            <owned-items />
+            <relation from="38bb6a7dce98402d9b679a9e83b3b15e" to="6d7c4f1b224f46c8a8dc1509ac602c23" derived="false">
+              <start-role id="umlar-1ed0f9d0-b939-4318-bff1-3e47f8b772b0" name="" navigability="" association-type="association" visibility="private" property-ref="b145db203c9f42c0b573d9984816bcce" />
+              <end-role id="umlar-56e46ed8-e851-4536-867a-6cfe52fae41d" name="" navigability="yes" association-type="association" visibility="private" property-ref="8aa1c4c4576c4537834413d010988f78" />
+            </relation>
+          </item>
+          <item id="38bb6a7dce98402d9b679a9e83b3b15e" cid="C003" type="class" name="Program" creator="" creation-date="06/12/2025 19:33:27">
+            <operations>
+              <operation id="ofae2f492a10b4b37bbc78992bc02d2bc89" cid="OP008" name="Main" creation-date="06/12/2025 19:33:35" type="void" type-id="void" visibility="public" />
+            </operations>
+          </item>
+          <item id="142cf7832975499bb393c18ed2349dd5" cid="C001" type="class" name="TV" creator="" creation-date="06/12/2025 19:30:59">
+            <operations>
+              <operation id="o6c9483d99ee843f886aac5e29b0623c0747" cid="OP003" name="On" creation-date="06/12/2025 19:31:05" type="void" type-id="void" visibility="public" />
+              <operation id="ocecdcdc526b64ed9bf1ab2eb30a5e747635" cid="OP004" name="Off" creation-date="06/12/2025 19:31:16" type="void" type-id="void" visibility="public" />
+            </operations>
+          </item>
+          <item id="8fe28a8cbfc047cf8cd9911b63ceb017" cid="I001" type="uml-interface-classifier" name="ICommand" creator="" creation-date="06/12/2025 19:29:13">
+            <stereotypes>
+              <stereotype name="interface" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="8fe28a8cbfc047cf8cd9911b63ceb017_interface_c" type="interface" creation-date="06/12/2025 19:29:13" ref="" />
+            </stereotype-instances>
+            <operations>
+              <operation id="obf49c5c9d7894044b76d3035bc4e311f355" cid="OP001" name="Execute" creation-date="06/12/2025 19:29:19" type="void" type-id="void" visibility="undefined" />
+              <operation id="o7267bb449dcf44f785fc156ccb362848882" cid="OP002" name="Undo" creation-date="06/12/2025 19:29:25" type="void" type-id="void" visibility="undefined" />
+            </operations>
+          </item>
+          <item id="cc26581936e9445489276c5499988d04" cid="REL003" type="relationship" creator="" creation-date="06/12/2025 19:33:54" from="38bb6a7dce98402d9b679a9e83b3b15e" to="8fe28a8cbfc047cf8cd9911b63ceb017" visibility="package">
+            <owned-items />
+            <relation from="38bb6a7dce98402d9b679a9e83b3b15e" to="8fe28a8cbfc047cf8cd9911b63ceb017" derived="false">
+              <start-role id="umlar-d06e012b-5c28-4a83-88bc-19565b3f10f6" name="" navigability="" association-type="association" visibility="private" property-ref="7c67dc989f5842cb8369438339f6824f" />
+              <end-role id="umlar-adfa6b4b-faa5-4a2d-9046-7da462971e86" name="" navigability="yes" association-type="association" visibility="private" property-ref="718b7c269fc04d85916c5c3d1e2df9aa" />
+            </relation>
+          </item>
+          <item id="34b90399f4bf44a4a31adb438345dd85" cid="REL002" type="relationship" creator="" creation-date="06/12/2025 19:33:52" from="38bb6a7dce98402d9b679a9e83b3b15e" to="142cf7832975499bb393c18ed2349dd5" visibility="package">
+            <owned-items />
+            <relation from="38bb6a7dce98402d9b679a9e83b3b15e" to="142cf7832975499bb393c18ed2349dd5" derived="false">
+              <start-role id="umlar-e9179e9b-483c-4b4d-b2fe-3ba9c27cf3cb" name="" navigability="" association-type="association" visibility="private" property-ref="7329d93bcd054e46a4a8efbf2b791bb9" />
+              <end-role id="umlar-953c9048-4d68-4715-80cc-35c8df2d00c3" name="" navigability="yes" association-type="association" visibility="private" property-ref="9513323eb4854dd18c4a882d3bff3873" />
+            </relation>
+          </item>
+          <item id="6d7c4f1b224f46c8a8dc1509ac602c23" cid="C004" type="class" name="Pult" creator="" creation-date="06/12/2025 19:34:25">
+            <owned-items />
+            <attributes>
+              <attribute id="a0afd3ee0d8bf4bda90ffe80774307190504" cid="PROP008" name="command" creation-date="06/12/2025 19:35:38" property-ref="fa13c77c114b48a2b4eb529351ce9221" />
+            </attributes>
+            <operations>
+              <operation id="o54e1aa78edfc4766a81dcb2213ef395d42" cid="OP010" name="SetCommand" creation-date="06/12/2025 19:35:04" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="p521d5442ed004541ba882854741ac5c7" name="com ICommand" type="" type-id="" creation-date="06/12/2025 19:35:32" />
+                </parameters>
+              </operation>
+              <operation id="o9963e9c57c984030a0976ec527e3da52667" cid="OP011" name="PressButton" creation-date="06/12/2025 19:35:52" type="void" type-id="void" visibility="public" />
+              <operation id="od508e4870b2a48b6ba697819954cdea9717" cid="OP012" name="PressUndo" creation-date="06/12/2025 19:36:04" type="void" type-id="void" visibility="public" />
+            </operations>
+          </item>
+          <item id="5393da7d89664bbaafbdaf038b79d62c" cid="REL006" type="relationship" creator="" creation-date="06/12/2025 19:39:08" from="6d7c4f1b224f46c8a8dc1509ac602c23" to="8fe28a8cbfc047cf8cd9911b63ceb017" visibility="package">
+            <owned-items />
+            <relation from="6d7c4f1b224f46c8a8dc1509ac602c23" to="8fe28a8cbfc047cf8cd9911b63ceb017" derived="false">
+              <start-role id="umlar-f5b7cfa9-6011-4e48-abed-71b0f2fe3190" name="" navigability="" association-type="aggregation" visibility="private" property-ref="0a84a0b63a254f5685c53aebb0e751f4" />
+              <end-role id="umlar-90f49b76-39f3-4eff-8199-6bce2db0c4a7" name="" navigability="" association-type="association" visibility="private" property-ref="464761ccc7ea45cd84f61a462b032642" />
+            </relation>
+          </item>
+        </abstract-items>
+        <layer id="cc649099b94f4947a67c5fd4e01461e5" name="Default" visible="true" enabled="true" locked="false">
+          <item id="8fe28a8cbfc047cf8cd9911b63ceb017" iid="0780744b9a1f401ca32028ba50205970" creation-date="06/12/2025 19:29:13" order-index="0" type="entity">
+            <layout ax="236" ay="450" awidth="140" aheight="97" x="236" y="450" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="142cf7832975499bb393c18ed2349dd5" iid="391842be139240afa1b0cd2e76f34658" show-fields="true" creation-date="06/12/2025 19:30:59" order-index="1" type="entity">
+            <layout ax="236" ay="302" awidth="140" aheight="77" x="236" y="302" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="c03e8c34944945d98fac1436ce8a1cc3" iid="1b3e6aa83f5344c696c8d4f79325f448" show-fields="true" creation-date="06/12/2025 19:31:34" order-index="2" type="entity">
+            <layout ax="210.5" ay="618" awidth="191" aheight="115" x="210.5" y="618" width="191" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="4d80c1ddcfb2425f956bab343ff305ae" iid="080b91adb7cd4d08a1055466bda3ed29" creation-date="06/12/2025 19:33:00" order-index="3" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="306" y1="618" x2="306" y2="547" start-border-pos="0.125" end-border-pos="0.625" name-position="0,20">
+              <points>
+                <point x="306" y="618" />
+                <point x="306" y="547" />
+              </points>
+            </layout>
+            <relation from="c03e8c34944945d98fac1436ce8a1cc3" from-iid="1b3e6aa83f5344c696c8d4f79325f448" to="8fe28a8cbfc047cf8cd9911b63ceb017" to-iid="0780744b9a1f401ca32028ba50205970" />
+          </item>
+          <item id="38bb6a7dce98402d9b679a9e83b3b15e" iid="a4a7520d3c844bab8fd720682389d6e6" show-fields="true" creation-date="06/12/2025 19:33:27" order-index="5" type="entity">
+            <layout ax="556" ay="311.5" awidth="140" aheight="58" x="556" y="311.5" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="34b90399f4bf44a4a31adb438345dd85" iid="9815ea80acd045489ed4dca74892636d" creation-date="06/12/2025 19:33:52" order-index="6" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="556" y1="340" x2="376" y2="340" start-border-pos="0.8771551724137931" end-border-pos="0.37337662337662336" name-position="0,20">
+              <points>
+                <point x="556" y="340" />
+                <point x="376" y="340" />
+              </points>
+            </layout>
+            <relation from="38bb6a7dce98402d9b679a9e83b3b15e" from-iid="a4a7520d3c844bab8fd720682389d6e6" to="142cf7832975499bb393c18ed2349dd5" to-iid="391842be139240afa1b0cd2e76f34658" />
+          </item>
+          <item id="cc26581936e9445489276c5499988d04" iid="69acdac8c152414497409e843d64611a" creation-date="06/12/2025 19:33:54" order-index="7" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="567" y1="370" x2="376" y2="463" start-border-pos="0.7298824855259487" end-border-pos="0.2846327319587629" name-position="0,20">
+              <points>
+                <point x="567" y="370" />
+                <point x="376" y="463" />
+              </points>
+            </layout>
+            <relation from="38bb6a7dce98402d9b679a9e83b3b15e" from-iid="a4a7520d3c844bab8fd720682389d6e6" to="8fe28a8cbfc047cf8cd9911b63ceb017" to-iid="0780744b9a1f401ca32028ba50205970" />
+          </item>
+          <item id="6d7c4f1b224f46c8a8dc1509ac602c23" iid="483e914b4d6848d0bea4abcf80c69d63" show-fields="true" creation-date="06/12/2025 19:34:25" order-index="8" type="entity">
+            <layout ax="497.5" ay="441" awidth="257" aheight="115" x="497.5" y="441" width="257" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="71a258fd31a44395b9877517e2831cd1" iid="7716eec02e0c443089be0aed7986a923" creation-date="06/12/2025 19:36:29" order-index="9" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="626" y1="370" x2="626" y2="441" start-border-pos="0.625" end-border-pos="0.125" name-position="0,20">
+              <points>
+                <point x="626" y="370" />
+                <point x="626" y="441" />
+              </points>
+            </layout>
+            <relation from="38bb6a7dce98402d9b679a9e83b3b15e" from-iid="a4a7520d3c844bab8fd720682389d6e6" to="6d7c4f1b224f46c8a8dc1509ac602c23" to-iid="483e914b4d6848d0bea4abcf80c69d63" />
+          </item>
+          <item id="3d30469041004ca2aeed877a4c095508" iid="1a7eec7949e64c72b137f79f3933d24e" creation-date="06/12/2025 19:38:51" order-index="10" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="306" y1="450" x2="306" y2="379" start-border-pos="0.125" end-border-pos="0.625" name-position="0,20">
+              <points>
+                <point x="306" y="450" />
+                <point x="306" y="379" />
+              </points>
+            </layout>
+            <relation from="8fe28a8cbfc047cf8cd9911b63ceb017" from-iid="0780744b9a1f401ca32028ba50205970" to="142cf7832975499bb393c18ed2349dd5" to-iid="391842be139240afa1b0cd2e76f34658" />
+          </item>
+          <item id="5393da7d89664bbaafbdaf038b79d62c" iid="fbd756b1afba424f952743035eb8284e" creation-date="06/12/2025 19:39:08" order-index="11" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="498" y1="498" x2="376" y2="498" start-border-pos="0.8760869565217391" end-border-pos="0.37371134020618557" name-position="0,20">
+              <points>
+                <point x="498" y="498" />
+                <point x="376" y="498" />
+              </points>
+            </layout>
+            <relation from="6d7c4f1b224f46c8a8dc1509ac602c23" from-iid="483e914b4d6848d0bea4abcf80c69d63" to="8fe28a8cbfc047cf8cd9911b63ceb017" to-iid="0780744b9a1f401ca32028ba50205970" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>

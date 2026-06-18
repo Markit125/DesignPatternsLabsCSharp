@@ -1,0 +1,183 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="14.82" multi-file="no" uid="simp38bab014941648dfa92aac8bb05c51eb" creation-date="06/12/2025 02:23:40">
+  <meta>
+    <name>OperationSystem</name>
+    <authors> </authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>2</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>6</value>
+      </counter>
+      <counter>
+        <item-type type-id="relationship" type="Association" />
+        <value>2</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlClassDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.OperationField</type>
+        <value>4</value>
+      </counter>
+    </fields>
+  </counters>
+  <alias-groups />
+  <management uid="md-045da24d59ea47d99d965bb4d03aa4ac" name="" task-id-sequence="0">
+    <persons>
+      <person id="">
+        <first-name />
+        <last-name />
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-b0754f4fcae04b4689298c495dd5d157" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types>
+        <type id="Class:54f2f0a0948140e59a1aa8c18d9a8806" name="OS" class-ref="54f2f0a0948140e59a1aa8c18d9a8806" />
+        <type id="Class:20a31cb975c84effb357cd96e592d3c0" name="Computer" class-ref="20a31cb975c84effb357cd96e592d3c0" />
+      </types>
+    </custom-types>
+  </types>
+  <items>
+    <item id="0d3445f9a6474a6384839ec9909ca854" cid="PROP004" type="property" owner="e35c3ba6ae1747b183bc8e88cfe30d47" creator="" creation-date="06/12/2025 02:29:22" visibility="private">
+      <structural-feature type="Computer" type-id="Class:20a31cb975c84effb357cd96e592d3c0" />
+    </item>
+    <item id="5b03e91018314c579b592df7285942fe" cid="PROP005" type="property" owner="e35c3ba6ae1747b183bc8e88cfe30d47" creator="" creation-date="06/12/2025 02:29:22" visibility="private">
+      <structural-feature type="OS" type-id="Class:54f2f0a0948140e59a1aa8c18d9a8806" />
+    </item>
+  </items>
+  <models>
+    <model id="p9cbb054590914bd0be0c911178f488cd_900959162" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>06/12/2025 02:23:56</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-class" id="p0f29ae73847d433cae232f74ec1a5765_841299682" name="ClassDiagram1" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>06/12/2025 02:23:56</creation-date>
+          <change-date>06/12/2025 02:29:22</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="20a31cb975c84effb357cd96e592d3c0" cid="C002" type="class" name="Computer" creator="" creation-date="06/12/2025 02:24:28">
+            <owned-items />
+            <attributes>
+              <attribute id="a824264739fe745b583c11ebad5e6011c220" cid="PROP002" name="OS" creation-date="06/12/2025 02:26:48" property-ref="08c25ba824e94640bced99e6b617519b" />
+            </attributes>
+            <operations>
+              <operation id="o3f9029d0b6d04e88920d159d3294cfc1883" cid="OP002" name="Launch" creation-date="06/12/2025 02:26:12" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p3c1b7626688a41edb7f8058248ff4d74" name="osName" type="String" type-id="Uml.String" creation-date="06/12/2025 02:26:34" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+          <item id="08c25ba824e94640bced99e6b617519b" cid="PROP002" type="property" name="OS" owner="20a31cb975c84effb357cd96e592d3c0" creator="" creation-date="06/12/2025 02:26:48" visibility="public">
+            <structural-feature type="OS" type-id="Class:54f2f0a0948140e59a1aa8c18d9a8806" />
+          </item>
+          <item id="0d6a6002e43e45f392843cbc12b7d1b6" cid="PROP001" type="property" name="instance" owner="54f2f0a0948140e59a1aa8c18d9a8806" creator="" creation-date="06/12/2025 02:25:30" visibility="private">
+            <structural-feature type="OS" type-id="Class:54f2f0a0948140e59a1aa8c18d9a8806" />
+          </item>
+          <item id="e35c3ba6ae1747b183bc8e88cfe30d47" cid="REL001" type="relationship" creator="" creation-date="06/12/2025 02:29:22" from="20a31cb975c84effb357cd96e592d3c0" to="54f2f0a0948140e59a1aa8c18d9a8806" visibility="package">
+            <owned-items />
+            <relation from="20a31cb975c84effb357cd96e592d3c0" to="54f2f0a0948140e59a1aa8c18d9a8806" derived="false">
+              <start-role id="umlar-58a2ff91-f4dc-47c7-85cc-8eb713c6c8e5" name="" navigability="" association-type="association" visibility="private" property-ref="0d3445f9a6474a6384839ec9909ca854" />
+              <end-role id="umlar-7930722a-49ca-409c-bca1-ef4e2aedb872" name="" navigability="yes" association-type="association" visibility="private" property-ref="5b03e91018314c579b592df7285942fe" />
+            </relation>
+          </item>
+          <item id="54f2f0a0948140e59a1aa8c18d9a8806" cid="C001" type="class" name="OS" creator="" creation-date="06/12/2025 02:24:19">
+            <owned-items />
+            <attributes>
+              <attribute id="aa22a5b61e24346cca33199d2cea904ed71" cid="PROP001" name="instance" creation-date="06/12/2025 02:25:30" property-ref="0d6a6002e43e45f392843cbc12b7d1b6" />
+              <attribute id="a1a4fd01fceea45c7b134d156025d9c35559" cid="PROP003" name="Name" creation-date="06/12/2025 02:26:57" property-ref="3e65e257c85f4431a82263c0833b855c" />
+            </attributes>
+            <operations>
+              <operation id="ob9b250069ba647079d058ee08240d340806" cid="OP001" name="getInstance" creation-date="06/12/2025 02:25:07" type="OS" type-id="Class:54f2f0a0948140e59a1aa8c18d9a8806" visibility="public" />
+              <operation id="o823e62ef301c48ad88890d77b4556dfc286" cid="OP003" name="OS" creation-date="06/12/2025 02:28:24" type="" type-id="" visibility="protected">
+                <parameters>
+                  <parameter id="p6e135439c58c4f1690145ec83439d102" name="name" type="String" type-id="Uml.String" creation-date="06/12/2025 02:28:47" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+          <item id="3e65e257c85f4431a82263c0833b855c" cid="PROP003" type="property" name="Name" owner="54f2f0a0948140e59a1aa8c18d9a8806" creator="" creation-date="06/12/2025 02:26:57" visibility="public">
+            <structural-feature type="String" type-id="Uml.String" />
+          </item>
+        </abstract-items>
+        <layer id="6e5d64d712ca49e28f689707d4b3a355" name="Default" visible="true" enabled="true" locked="false">
+          <item id="54f2f0a0948140e59a1aa8c18d9a8806" iid="06db429682da44f4901bf079afb21032" show-fields="true" creation-date="06/12/2025 02:24:19" order-index="0" type="entity">
+            <layout ax="443" ay="468" awidth="134" aheight="115" x="443" y="468" width="134" height="110" />
+            <classifier />
+            <class />
+          </item>
+          <item id="20a31cb975c84effb357cd96e592d3c0" iid="7138fd581dfb4d9d87cdcf192f52cb8c" show-fields="true" creation-date="06/12/2025 02:24:28" order-index="1" type="entity">
+            <layout ax="689" ay="487" awidth="177" aheight="77" x="689" y="487" width="177" height="115" />
+            <classifier />
+            <class />
+          </item>
+          <item id="e35c3ba6ae1747b183bc8e88cfe30d47" iid="130f771c708e460a8e6d91b3e0e3b365" creation-date="06/12/2025 02:29:22" order-index="2" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="689" y1="526" x2="577" y2="526" start-border-pos="0.8733766233766234" end-border-pos="0.3760869565217391" name-position="0,20">
+              <points>
+                <point x="689" y="526" />
+                <point x="577" y="526" />
+              </points>
+            </layout>
+            <relation from="20a31cb975c84effb357cd96e592d3c0" from-iid="7138fd581dfb4d9d87cdcf192f52cb8c" to="54f2f0a0948140e59a1aa8c18d9a8806" to-iid="06db429682da44f4901bf079afb21032" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>

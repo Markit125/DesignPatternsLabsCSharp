@@ -1,0 +1,433 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="14.82" multi-file="no" uid="simp4f560d6785914beea8d72db68e232f00" creation-date="06/08/2025 17:58:44">
+  <meta>
+    <name>Strategy</name>
+    <authors> </authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>10</value>
+      </counter>
+      <counter>
+        <item-type stereotype="interface" type-id="uml-interface-classifier" type="Interface" />
+        <value>1</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>11</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>18</value>
+      </counter>
+      <counter>
+        <item-type type-id="universal-connector" type="Universal Connector" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="uml-interface-classifier" type="Interface" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="realization" type="Realization" />
+        <value>8</value>
+      </counter>
+      <counter>
+        <item-type type-id="uml-provided-interface-connector" type="Provided Interface Connector" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="uml-interface" type="Provided Interface End" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="generalization" type="Generalization" />
+        <value>6</value>
+      </counter>
+      <counter>
+        <item-type type-id="relationship" type="Association" />
+        <value>5</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlClassDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.OperationField</type>
+        <value>16</value>
+      </counter>
+    </fields>
+  </counters>
+  <alias-groups />
+  <management uid="md-2980de4d552a46b5ab46a622eaee0b52" name="" task-id-sequence="0">
+    <working-schedule uid="ws-1e343c5e28194661bd3019155b568bdb" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+    <persons>
+      <person id="">
+        <first-name />
+        <last-name />
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+        <working-schedule uid="ws-1d25379a418d460f9daba9c532be1692" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-5d3ce189baa14158a5972d0f9839488b" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types>
+        <type id="Class:af18d0466a464884a489a4b08ea3d2ab" name="Character" class-ref="af18d0466a464884a489a4b08ea3d2ab" />
+        <type id="void" name="void" />
+        <type id="weaponn" name="weaponn" />
+        <type id="weapon" name="weapon" />
+      </types>
+    </custom-types>
+  </types>
+  <items>
+    <item id="d740ac87f3ea4ffda599150dd20fa42d" cid="PROP012" type="property" owner="163afc364aef43d790aeeea78fbec2c4" creator="" creation-date="06/08/2025 18:35:03" visibility="private">
+      <structural-feature type="Character" type-id="Class:af18d0466a464884a489a4b08ea3d2ab" />
+    </item>
+    <item id="d59d96c27385498e902eee834fdbddab" cid="PROP013" type="property" owner="163afc364aef43d790aeeea78fbec2c4" creator="" creation-date="06/08/2025 18:35:03" visibility="private">
+      <property aggregation="composite" />
+    </item>
+    <item id="5f2b7dbf00f9490e9d21cad5c9d53904" cid="PROP009" type="property" name="WeaponBehavior" owner="af18d0466a464884a489a4b08ea3d2ab" creator="" creation-date="06/08/2025 18:29:48" visibility="private">
+      <style style-name="Custom Style" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+        <text-style type="name" color="#555555" font="Segoe UI;11.25;B" />
+        <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+        <text-style type="text" color="#555555" font="Segoe UI;9.75;" horizontal-alignment="left" />
+        <text-style type="tagged-value" color="#555555" font="Segoe UI;9.75;" />
+        <text-style type="stereotype" color="#555555" font="Segoe UI;9;I" />
+        <background type="solid" colors="#F2F2F2,#F2F2F2" />
+        <border color="#555555" width="2" />
+        <label-connector color="#80000000" dash-style="Dash" />
+        <alternate-styles>
+          <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="3" glow-color="#FFFFFF" accuracy="0.9">
+            <text-style type="name" color="#E9E9E9" font="Segoe UI;11.25;B" />
+            <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+            <text-style type="text" color="#E9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" />
+            <text-style type="tagged-value" color="#E9E9E9" font="Segoe UI;9.75;" />
+            <text-style type="stereotype" color="#E9E9E9" font="Segoe UI;9;I" />
+            <background type="solid" colors="#203D85,#203D85" />
+            <border color="#203D85" width="2" />
+            <label-connector color="#80000000" dash-style="Dash" />
+          </alternate-style>
+        </alternate-styles>
+      </style>
+      <structural-feature type="weapon" type-id="weapon" />
+    </item>
+  </items>
+  <models>
+    <model id="pd2338dfdb80f48428f5e2e27ff885d76_488528724" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>06/08/2025 17:59:30</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-class" id="p7ced26a4933141dd95fae7d7e8c8613e_490817010" name="ClassDiagram1" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="-141,-100">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>06/08/2025 17:59:30</creation-date>
+          <change-date>06/08/2025 18:36:30</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="3d8ac8ae580f483186eda87c5f3dcc70" cid="REA001" type="realization" creator="" creation-date="06/08/2025 18:19:57" from="a5f66de3b16448da9aa95648a8e079d8" to="00f788bfa74944d59241cf06509769d0" visibility="package" />
+          <item id="e162939818164e3caec6a062d8aaac46" cid="C006" type="class" name="AxeBehavior" creator="" creation-date="06/08/2025 18:08:00" visibility="undefined">
+            <operations>
+              <operation id="o243f9eb6c1ab4b1db4bf0e301118b13a739" cid="OP008" name="useWeapon" creation-date="06/08/2025 18:29:11" type="" type-id="" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="603dddf82e3b4b4da264aac708de12fb" cid="C007" type="class" name="Queen" creator="" creation-date="06/08/2025 18:08:20" visibility="undefined">
+            <operations>
+              <operation id="o2ed17a00a7d54ec1bb3abc269625ec26953" cid="OP013" name="fight" creation-date="06/08/2025 18:30:47" type="" type-id="" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="ce941791ebe046229d8bb834b919192d" cid="REA005" type="realization" creator="" creation-date="06/08/2025 18:20:51" from="e162939818164e3caec6a062d8aaac46" to="00f788bfa74944d59241cf06509769d0" visibility="package" />
+          <item id="9fbce71bce954ecb978b703fc91b9db4" cid="GNR002" type="generalization" creator="" creation-date="06/08/2025 18:23:19" from="603dddf82e3b4b4da264aac708de12fb" to="af18d0466a464884a489a4b08ea3d2ab" visibility="package" />
+          <item id="af18d0466a464884a489a4b08ea3d2ab" cid="C002" type="class" name="Character" creator="" creation-date="06/08/2025 18:06:41" visibility="undefined">
+            <owned-items />
+            <attributes>
+              <attribute id="a29a22b2f53884025985d9965c933450f123" cid="PROP009" name="WeaponBehavior" creation-date="06/08/2025 18:29:48" property-ref="5f2b7dbf00f9490e9d21cad5c9d53904" />
+            </attributes>
+            <operations>
+              <operation id="o6b54bdbb2a524ec7ad9f9e427d165ecd823" cid="OP010" name="fight" creation-date="06/08/2025 18:30:05" type="" type-id="" visibility="public" />
+              <operation id="od813cbacccd247baadad4d39c27cb237227" cid="OP015" name="setWeapon" creation-date="06/08/2025 19:00:37" type="" type-id="" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="e8d2eba453c34caba7f76671abafa638" cid="GNR005" type="generalization" creator="" creation-date="06/08/2025 18:23:47" from="8da5ac907a3c4d1abdef9f29b8383a70" to="af18d0466a464884a489a4b08ea3d2ab" visibility="package" />
+          <item id="6b81220a5417489c9790f701fd2cc06c" cid="C010" type="class" name="Knight" creator="" creation-date="06/08/2025 18:08:39" visibility="undefined">
+            <operations>
+              <operation id="o28a0d6b681734d1d87cb07e5b39f6bce240" cid="OP011" name="fight" creation-date="06/08/2025 18:30:38" type="" type-id="" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="09121785496940d1a4306af4251daa70" cid="C008" type="class" name="Troll" creator="" creation-date="06/08/2025 18:08:27" visibility="undefined">
+            <operations>
+              <operation id="o3d2d968eba574fe1b8466cdf3be09dfe228" cid="OP012" name="fight" creation-date="06/08/2025 18:30:43" type="" type-id="" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="8537f5baaff14fe590390881b2ddf570" cid="GNR001" type="generalization" creator="" creation-date="06/08/2025 18:23:14" from="6b81220a5417489c9790f701fd2cc06c" to="af18d0466a464884a489a4b08ea3d2ab" visibility="package" />
+          <item id="a5f66de3b16448da9aa95648a8e079d8" cid="C005" type="class" name="SwordBehavior" creator="" creation-date="06/08/2025 18:07:47" visibility="undefined">
+            <operations>
+              <operation id="o7c2afeb5c0f242b38c03c7e29e066140986" cid="OP007" name="useWeapon" creation-date="06/08/2025 18:29:02" type="" type-id="" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="163afc364aef43d790aeeea78fbec2c4" cid="REL002" type="relationship" creator="" creation-date="06/08/2025 18:35:02" from="af18d0466a464884a489a4b08ea3d2ab" to="00f788bfa74944d59241cf06509769d0" visibility="package">
+            <owned-items />
+            <relation from="af18d0466a464884a489a4b08ea3d2ab" to="00f788bfa74944d59241cf06509769d0" derived="false">
+              <start-role id="umlar-d72784e2-abc7-43c9-a967-d36267d6ed8d" name="" navigability="yes" association-type="association" visibility="private" property-ref="d740ac87f3ea4ffda599150dd20fa42d" />
+              <end-role id="umlar-da7c313e-514b-4872-ad80-ec18b3641b95" name="" navigability="" association-type="association" visibility="private" property-ref="d59d96c27385498e902eee834fdbddab" />
+            </relation>
+          </item>
+          <item id="39ec2544c8c94047b94768d303e8888e" cid="REA007" type="realization" creator="" creation-date="06/08/2025 18:21:15" from="4fc30fc852e244bf954ce09a216165f5" to="00f788bfa74944d59241cf06509769d0" visibility="package" />
+          <item id="76f4f6a127764d339fc339b9b2aba234" cid="REA002" type="realization" creator="" creation-date="06/08/2025 18:20:07" from="cd91b92224614c3cac5caa3d9d5aa79e" to="00f788bfa74944d59241cf06509769d0" visibility="package" />
+          <item id="ab789d134cb44285be89d79c4291ed15" cid="GNR004" type="generalization" creator="" creation-date="06/08/2025 18:23:46" from="09121785496940d1a4306af4251daa70" to="af18d0466a464884a489a4b08ea3d2ab" visibility="package" />
+          <item id="cd91b92224614c3cac5caa3d9d5aa79e" cid="C004" type="class" name="BowAndArrowBehavior" creator="" creation-date="06/08/2025 18:07:14" visibility="undefined">
+            <operations>
+              <operation id="o7338b963b4b7492f825995736ff2d61d206" cid="OP009" name="useWeapon" creation-date="06/08/2025 18:29:17" type="" type-id="" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="8da5ac907a3c4d1abdef9f29b8383a70" cid="C009" type="class" name="King" creator="" creation-date="06/08/2025 18:08:34" visibility="undefined">
+            <operations>
+              <operation id="o17b496966b314ef0add8af95f264e48f734" cid="OP014" name="fight" creation-date="06/08/2025 18:30:53" type="" type-id="" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="4fc30fc852e244bf954ce09a216165f5" cid="C003" type="class" name="KnifeBehavior" creator="" creation-date="06/08/2025 18:06:56" visibility="undefined">
+            <style style-name="Custom Style" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+              <text-style type="name" color="#555555" font="Segoe UI;11.25;B" />
+              <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+              <text-style type="text" color="#555555" font="Segoe UI;9.75;" horizontal-alignment="left" />
+              <text-style type="tagged-value" color="#555555" font="Segoe UI;9.75;" />
+              <text-style type="stereotype" color="#555555" font="Segoe UI;9;I" />
+              <background type="solid" colors="#F2F2F2,#F2F2F2" />
+              <border color="#555555" width="2" />
+              <label-connector color="#80000000" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="3" glow-color="#FFFFFF" accuracy="0.9">
+                  <text-style type="name" color="#E9E9E9" font="Segoe UI;11.25;B" />
+                  <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+                  <text-style type="text" color="#E9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" />
+                  <text-style type="tagged-value" color="#E9E9E9" font="Segoe UI;9.75;" />
+                  <text-style type="stereotype" color="#E9E9E9" font="Segoe UI;9;I" />
+                  <background type="solid" colors="#203D85,#203D85" />
+                  <border color="#203D85" width="2" />
+                  <label-connector color="#80000000" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <operations>
+              <operation id="oc3e8547eec97425998f07ec29e9b2d9e129" cid="OP006" name="useWeapon" creation-date="06/08/2025 18:28:25" type="" type-id="" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="00f788bfa74944d59241cf06509769d0" cid="I001" type="uml-interface-classifier" name="WeaponBehavior" creator="" creation-date="06/08/2025 18:07:35" visibility="undefined">
+            <stereotypes>
+              <stereotype name="interface" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="00f788bfa74944d59241cf06509769d0_interface_c" type="interface" creation-date="06/08/2025 18:07:35" ref="" />
+            </stereotype-instances>
+            <operations>
+              <operation id="o853195623a1c43cd9dfd5b0ad8b5be5d619" cid="OP004" name="useWeapon" creation-date="06/08/2025 18:17:07" type="" type-id="" visibility="undefined" />
+            </operations>
+          </item>
+        </abstract-items>
+        <layer id="c1b51ec92250492c8eadbcea09248c2d" name="Default" visible="true" enabled="true" locked="false">
+          <item id="af18d0466a464884a489a4b08ea3d2ab" iid="5566ce2420da4b57bf0cf83911bb28bc" show-fields="true" creation-date="06/08/2025 18:06:41" order-index="0" type="entity">
+            <layout ax="152" ay="330" awidth="271" aheight="96" x="152" y="330" width="271" height="184" />
+            <classifier />
+            <class />
+          </item>
+          <item id="4fc30fc852e244bf954ce09a216165f5" iid="c3a6156cc45c4b569e9d1aab46c21f64" show-fields="true" creation-date="06/08/2025 18:06:56" order-index="1" type="entity">
+            <layout ax="517" ay="354" awidth="140" aheight="58" x="517" y="354" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="cd91b92224614c3cac5caa3d9d5aa79e" iid="7fba8ecdb9604e28a1562a492291e554" show-fields="true" creation-date="06/08/2025 18:07:14" order-index="2" type="entity">
+            <layout ax="1012" ay="354" awidth="197" aheight="58" x="1012" y="354" width="197" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="00f788bfa74944d59241cf06509769d0" iid="b1f6d2626a65455086585d0a4b39bc06" creation-date="06/08/2025 18:07:35" order-index="3" type="entity">
+            <layout ax="772" ay="147" awidth="140" aheight="78" x="772" y="147" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="a5f66de3b16448da9aa95648a8e079d8" iid="fe26d8ef174d4c3ab836bea65f6ebb6f" show-fields="true" creation-date="06/08/2025 18:07:47" order-index="4" type="entity">
+            <layout ax="682" ay="354" awidth="140" aheight="58" x="682" y="354" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="e162939818164e3caec6a062d8aaac46" iid="f148af1d22a24de1be8c37badf215dcd" show-fields="true" creation-date="06/08/2025 18:08:00" order-index="5" type="entity">
+            <layout ax="847" ay="354" awidth="140" aheight="58" x="847" y="354" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="603dddf82e3b4b4da264aac708de12fb" iid="dbf38b1eacb44a3abcd334699878603d" show-fields="true" creation-date="06/08/2025 18:08:20" order-index="6" type="entity">
+            <layout ax="305.5" ay="566" awidth="140" aheight="58" x="305.5" y="566" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="09121785496940d1a4306af4251daa70" iid="9af32d15a6a74b5dbe0ecbdd63468e7a" show-fields="true" creation-date="06/08/2025 18:08:27" order-index="7" type="entity">
+            <layout ax="136" ay="566" awidth="140" aheight="58" x="136" y="566" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="8da5ac907a3c4d1abdef9f29b8383a70" iid="4047b4f634c44c609144952ff06e36f9" show-fields="true" creation-date="06/08/2025 18:08:34" order-index="8" type="entity">
+            <layout ax="486.5" ay="566" awidth="140" aheight="58" x="486.5" y="566" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="6b81220a5417489c9790f701fd2cc06c" iid="b1d142f984294dfda999e60ff4c652e6" show-fields="true" creation-date="06/08/2025 18:08:39" order-index="9" type="entity">
+            <layout ax="-33.5" ay="566" awidth="140" aheight="58" x="-33.5" y="566" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="3d8ac8ae580f483186eda87c5f3dcc70" iid="b8bb65c3661943e39f270085b7672189" creation-date="06/08/2025 18:19:57" order-index="10" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="765" y1="354" x2="824" y2="225" start-border-pos="0.14865842546735492" end-border-pos="0.6568165370396205" name-position="0,20">
+              <points>
+                <point x="765" y="354" />
+                <point x="824" y="225" />
+              </points>
+            </layout>
+            <relation from="a5f66de3b16448da9aa95648a8e079d8" from-iid="fe26d8ef174d4c3ab836bea65f6ebb6f" to="00f788bfa74944d59241cf06509769d0" to-iid="b1f6d2626a65455086585d0a4b39bc06" />
+          </item>
+          <item id="76f4f6a127764d339fc339b9b2aba234" iid="3f3732238d314d2ba8910ffe8049a54c" creation-date="06/08/2025 18:20:07" order-index="11" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="1071" y1="354" x2="895" y2="225" start-border-pos="0.07429976874801714" end-border-pos="0.5302574157714843" name-position="0,20">
+              <points>
+                <point x="1071" y="354" />
+                <point x="895" y="225" />
+              </points>
+            </layout>
+            <relation from="cd91b92224614c3cac5caa3d9d5aa79e" from-iid="7fba8ecdb9604e28a1562a492291e554" to="00f788bfa74944d59241cf06509769d0" to-iid="b1f6d2626a65455086585d0a4b39bc06" />
+          </item>
+          <item id="ce941791ebe046229d8bb834b919192d" iid="89bf72f667d8451890e627d3c361e5be" creation-date="06/08/2025 18:20:51" order-index="13" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="906" y1="354" x2="857" y2="225" start-border-pos="0.10528466360909598" end-border-pos="0.5984862191336495" name-position="0,20">
+              <points>
+                <point x="906" y="354" />
+                <point x="857" y="225" />
+              </points>
+            </layout>
+            <relation from="e162939818164e3caec6a062d8aaac46" from-iid="f148af1d22a24de1be8c37badf215dcd" to="00f788bfa74944d59241cf06509769d0" to-iid="b1f6d2626a65455086585d0a4b39bc06" />
+          </item>
+          <item id="39ec2544c8c94047b94768d303e8888e" iid="52d2989d23a44b6f94358a05b5106fbc" creation-date="06/08/2025 18:21:15" order-index="14" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="625" y1="354" x2="792" y2="225" start-border-pos="0.19203229631696428" end-border-pos="0.7151468549455915" name-position="0,20">
+              <points>
+                <point x="625" y="354" />
+                <point x="792" y="225" />
+              </points>
+            </layout>
+            <relation from="4fc30fc852e244bf954ce09a216165f5" from-iid="c3a6156cc45c4b569e9d1aab46c21f64" to="00f788bfa74944d59241cf06509769d0" to-iid="b1f6d2626a65455086585d0a4b39bc06" />
+          </item>
+          <item id="8537f5baaff14fe590390881b2ddf570" iid="c7c66b2863c84f369a425b1b61e09956" creation-date="06/08/2025 18:23:14" order-index="15" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="70" y1="566" x2="232" y2="426" start-border-pos="0.18424538203648158" end-border-pos="0.6759611882846734" name-position="0,20">
+              <points>
+                <point x="70" y="566" />
+                <point x="232" y="426" />
+              </points>
+            </layout>
+            <relation from="6b81220a5417489c9790f701fd2cc06c" from-iid="b1d142f984294dfda999e60ff4c652e6" to="af18d0466a464884a489a4b08ea3d2ab" to-iid="5566ce2420da4b57bf0cf83911bb28bc" />
+          </item>
+          <item id="9fbce71bce954ecb978b703fc91b9db4" iid="ef99f25048b94819a84b6925f1a758aa" creation-date="06/08/2025 18:23:19" order-index="16" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="364" y1="566" x2="307" y2="426" start-border-pos="0.10489218575613839" end-border-pos="0.6065816844081526" name-position="0,20">
+              <points>
+                <point x="364" y="566" />
+                <point x="307" y="426" />
+              </points>
+            </layout>
+            <relation from="603dddf82e3b4b4da264aac708de12fb" from-iid="dbf38b1eacb44a3abcd334699878603d" to="af18d0466a464884a489a4b08ea3d2ab" to-iid="5566ce2420da4b57bf0cf83911bb28bc" />
+          </item>
+          <item id="ab789d134cb44285be89d79c4291ed15" iid="8b6ae5527b704f3db75b9d302d38a125" creation-date="06/08/2025 18:23:46" order-index="17" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="217" y1="566" x2="270" y2="426" start-border-pos="0.1445687975202288" end-border-pos="0.6412714433845998" name-position="0,20">
+              <points>
+                <point x="217" y="566" />
+                <point x="270" y="426" />
+              </points>
+            </layout>
+            <relation from="09121785496940d1a4306af4251daa70" from-iid="9af32d15a6a74b5dbe0ecbdd63468e7a" to="af18d0466a464884a489a4b08ea3d2ab" to-iid="5566ce2420da4b57bf0cf83911bb28bc" />
+          </item>
+          <item id="e8d2eba453c34caba7f76671abafa638" iid="af056346e03340c2abb3ee7e6a347049" creation-date="06/08/2025 18:23:47" order-index="18" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="520" y1="566" x2="347" y2="426" start-border-pos="0.060150582449776786" end-border-pos="0.5698513579984432" name-position="0,20">
+              <points>
+                <point x="520" y="566" />
+                <point x="347" y="426" />
+              </points>
+            </layout>
+            <relation from="8da5ac907a3c4d1abdef9f29b8383a70" from-iid="4047b4f634c44c609144952ff06e36f9" to="af18d0466a464884a489a4b08ea3d2ab" to-iid="5566ce2420da4b57bf0cf83911bb28bc" />
+          </item>
+          <item id="163afc364aef43d790aeeea78fbec2c4" iid="e30b0552f26340879ba4bd622c38e9c9" creation-date="06/08/2025 18:35:03" order-index="19" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="423" y1="331" x2="772" y2="210" start-border-pos="0.2531588872273763" end-border-pos="0.7972438029753857" name-position="0,20">
+              <points>
+                <point x="423" y="331" />
+                <point x="772" y="210" />
+              </points>
+            </layout>
+            <relation from="af18d0466a464884a489a4b08ea3d2ab" from-iid="5566ce2420da4b57bf0cf83911bb28bc" to="00f788bfa74944d59241cf06509769d0" to-iid="b1f6d2626a65455086585d0a4b39bc06" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>

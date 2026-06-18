@@ -1,0 +1,315 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="14.82" multi-file="no" uid="simp10c182ef3bd74554a0a8ba16cc9bd9c1" creation-date="06/14/2025 01:11:14">
+  <meta>
+    <name>Traveller</name>
+    <authors> </authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>6</value>
+      </counter>
+      <counter>
+        <item-type stereotype="interface" type-id="uml-interface-classifier" type="Interface" />
+        <value>2</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>7</value>
+      </counter>
+      <counter>
+        <item-type type-id="uml-interface-classifier" type="Interface" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>10</value>
+      </counter>
+      <counter>
+        <item-type type-id="realization" type="Realization" />
+        <value>5</value>
+      </counter>
+      <counter>
+        <item-type type-id="relationship" type="Association" />
+        <value>5</value>
+      </counter>
+      <counter>
+        <item-type type-id="usage" type="Usage" />
+        <value>2</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlClassDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.OperationField</type>
+        <value>9</value>
+      </counter>
+    </fields>
+  </counters>
+  <alias-groups />
+  <management uid="md-574ea709a2f348198dccbf489de6b9e0" name="" task-id-sequence="0">
+    <persons>
+      <person id="">
+        <first-name />
+        <last-name />
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-0cee0896e4e749d98db87c3c8104f0c8" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types>
+        <type id="Class:8c8f89ddb8ab4fa6a84dae4037f15bd0" name="Client" class-ref="8c8f89ddb8ab4fa6a84dae4037f15bd0" />
+        <type id="Class:1d408646bd09425b9f0a2d1ae5dfcfdd" name="Driver" class-ref="1d408646bd09425b9f0a2d1ae5dfcfdd" />
+        <type id="void" name="void" />
+        <type id="Class:9a2d0016bb484c45bfdf64c270e2de99" name="CamelToTransportAdapter" class-ref="9a2d0016bb484c45bfdf64c270e2de99" />
+        <type id="Class:31b2486f4f8c41d98edb5dd07de0a45f" name="Camel" class-ref="31b2486f4f8c41d98edb5dd07de0a45f" />
+      </types>
+    </custom-types>
+  </types>
+  <items>
+    <item id="95152a1c1a7f40c295309f31f3ce3e12" cid="PROP008" type="property" owner="0b345aa4ba4e42ae8ad6f2add5e3d7ac" creator="" creation-date="06/14/2025 01:23:33" visibility="private">
+      <structural-feature type="Client" type-id="Class:8c8f89ddb8ab4fa6a84dae4037f15bd0" />
+    </item>
+    <item id="b4b793dbe49f49b0abd67e4cdda4eaa9" cid="PROP003" type="property" owner="a01d08707bf143d4a0d751ea191db5f8" creator="" creation-date="06/14/2025 01:20:09" visibility="private" />
+    <item id="d83371380d6844bcb399688c163eb2f4" cid="PROP002" type="property" owner="a01d08707bf143d4a0d751ea191db5f8" creator="" creation-date="06/14/2025 01:20:09" visibility="private">
+      <structural-feature type="CamelToTransportAdapter" type-id="Class:9a2d0016bb484c45bfdf64c270e2de99" />
+      <property aggregation="composite" />
+    </item>
+    <item id="e6b6145407e54cf4a8c7573a6c898813" cid="PROP009" type="property" owner="0b345aa4ba4e42ae8ad6f2add5e3d7ac" creator="" creation-date="06/14/2025 01:23:33" visibility="private">
+      <structural-feature type="Driver" type-id="Class:1d408646bd09425b9f0a2d1ae5dfcfdd" />
+    </item>
+    <item id="c867ac2930424f46a746284d3d876707" cid="PROP007" type="property" owner="6c2a75fc21374e0f9f4543e9ee430c6e" creator="" creation-date="06/14/2025 01:23:00" visibility="private">
+      <structural-feature type="CamelToTransportAdapter" type-id="Class:9a2d0016bb484c45bfdf64c270e2de99" />
+    </item>
+    <item id="89a691c729a848f4a114a2baf401025b" cid="PROP006" type="property" owner="6c2a75fc21374e0f9f4543e9ee430c6e" creator="" creation-date="06/14/2025 01:23:00" visibility="private">
+      <structural-feature type="Client" type-id="Class:8c8f89ddb8ab4fa6a84dae4037f15bd0" />
+    </item>
+  </items>
+  <models>
+    <model id="p3a5bd85a179a4ef2ad96ffe78af42342_172152732" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>06/14/2025 01:11:43</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-class" id="pd317007a7d714746b5c3444a7f1a7aa9_369715522" name="ClassDiagram1" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>06/14/2025 01:11:43</creation-date>
+          <change-date>06/14/2025 01:23:33</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="9a2d0016bb484c45bfdf64c270e2de99" cid="C006" type="class" name="CamelToTransportAdapter" creator="" creation-date="06/14/2025 01:16:14">
+            <operations>
+              <operation id="o67db5085cd4f4b32b71d3697cf41386f11" cid="OP007" name="CamelToTransportAdapter" creation-date="06/14/2025 01:16:33" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p0703e7ef1cbb40648591d0f035823da9" name="c" type="Camel" type-id="Class:31b2486f4f8c41d98edb5dd07de0a45f" creation-date="06/14/2025 01:16:49" />
+                </parameters>
+              </operation>
+              <operation id="oa3dc817647644063a44378c5a92d8108323" cid="OP008" name="Drive" creation-date="06/14/2025 01:16:53" type="void" type-id="void" visibility="public" />
+            </operations>
+          </item>
+          <item id="7eabb3b114b047c494d58b282d1bb423" cid="REA004" type="realization" creator="" creation-date="06/14/2025 01:20:52" from="9a2d0016bb484c45bfdf64c270e2de99" to="d3c1a04039d3496baaf0572221ac95ce" visibility="package" />
+          <item id="4ad146eddf1049179701896e06272aec" cid="I002" type="uml-interface-classifier" name="IAnimal" creator="" creation-date="06/14/2025 01:13:32">
+            <stereotypes>
+              <stereotype name="interface" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="4ad146eddf1049179701896e06272aec_interface_c" type="interface" creation-date="06/14/2025 01:13:32" ref="" />
+            </stereotype-instances>
+            <operations>
+              <operation id="o3e9db939740b4026990e609d58fbb005644" cid="OP004" name="Move" creation-date="06/14/2025 01:13:36" type="void" type-id="void" visibility="undefined" />
+            </operations>
+          </item>
+          <item id="0b345aa4ba4e42ae8ad6f2add5e3d7ac" cid="REL004" type="relationship" creator="" creation-date="06/14/2025 01:23:33" from="8c8f89ddb8ab4fa6a84dae4037f15bd0" to="1d408646bd09425b9f0a2d1ae5dfcfdd" visibility="package">
+            <owned-items />
+            <relation from="8c8f89ddb8ab4fa6a84dae4037f15bd0" to="1d408646bd09425b9f0a2d1ae5dfcfdd" derived="false">
+              <start-role id="umlar-82dc2aca-7bdb-4f88-a25e-685d1879d020" name="" navigability="" association-type="association" visibility="private" property-ref="95152a1c1a7f40c295309f31f3ce3e12" />
+              <end-role id="umlar-982381f6-e9b6-4b1e-83a7-df6419b7267e" name="" navigability="yes" association-type="association" visibility="private" property-ref="e6b6145407e54cf4a8c7573a6c898813" />
+            </relation>
+          </item>
+          <item id="67fe0621574f46019358c5cde57febaf" cid="REA003" type="realization" creator="" creation-date="06/14/2025 01:15:51" from="3483603b17e74bcfbacd988535c845f4" to="d3c1a04039d3496baaf0572221ac95ce" visibility="package" />
+          <item id="d3c1a04039d3496baaf0572221ac95ce" cid="I001" type="uml-interface-classifier" name="ITransport" creator="" creation-date="06/14/2025 01:12:09">
+            <stereotypes>
+              <stereotype name="interface" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="d3c1a04039d3496baaf0572221ac95ce_interface_c" type="interface" creation-date="06/14/2025 01:12:09" ref="" />
+            </stereotype-instances>
+            <operations>
+              <operation id="o950443f157b746c7a4d77555089d0369115" cid="OP002" name="Drive" creation-date="06/14/2025 01:12:16" type="void" type-id="void" visibility="undefined" />
+            </operations>
+          </item>
+          <item id="6c2a75fc21374e0f9f4543e9ee430c6e" cid="REL003" type="relationship" creator="" creation-date="06/14/2025 01:23:00" from="8c8f89ddb8ab4fa6a84dae4037f15bd0" to="9a2d0016bb484c45bfdf64c270e2de99" visibility="package">
+            <owned-items />
+            <relation from="8c8f89ddb8ab4fa6a84dae4037f15bd0" to="9a2d0016bb484c45bfdf64c270e2de99" derived="false">
+              <start-role id="umlar-f342ed59-9e75-4909-9072-87b7a509133a" name="" navigability="" association-type="association" visibility="private" property-ref="89a691c729a848f4a114a2baf401025b" />
+              <end-role id="umlar-1033d93e-e88a-434d-972f-b6868412cbba" name="" navigability="yes" association-type="association" visibility="private" property-ref="c867ac2930424f46a746284d3d876707" />
+            </relation>
+          </item>
+          <item id="31b2486f4f8c41d98edb5dd07de0a45f" cid="C004" type="class" name="Camel" creator="" creation-date="06/14/2025 01:14:00">
+            <operations>
+              <operation id="o70ed9487c81d453bbff566f859c2824f345" cid="OP005" name="Move" creation-date="06/14/2025 01:14:10" type="void" type-id="void" visibility="undefined" />
+            </operations>
+          </item>
+          <item id="2486b54aff784ca584d7e1187ff7aff3" cid="REA002" type="realization" creator="" creation-date="06/14/2025 01:14:40" from="31b2486f4f8c41d98edb5dd07de0a45f" to="4ad146eddf1049179701896e06272aec" visibility="package" />
+          <item id="8c8f89ddb8ab4fa6a84dae4037f15bd0" cid="C001" type="class" name="Client" creator="" creation-date="06/14/2025 01:11:49">
+            <operations>
+              <operation id="o0ed4b435e20f4df1b0da955a99f82ffb841" cid="OP001" name="Main" creation-date="06/14/2025 01:11:55" type="void" type-id="void" visibility="undefined" />
+            </operations>
+          </item>
+          <item id="a01d08707bf143d4a0d751ea191db5f8" cid="REL001" type="relationship" creator="" creation-date="06/14/2025 01:20:09" from="9a2d0016bb484c45bfdf64c270e2de99" to="4ad146eddf1049179701896e06272aec" visibility="package">
+            <owned-items />
+            <relation from="9a2d0016bb484c45bfdf64c270e2de99" to="4ad146eddf1049179701896e06272aec" derived="false">
+              <start-role id="umlar-5af00c62-2984-49fe-bcb6-aa3623f91752" name="" navigability="" association-type="composition" visibility="private" property-ref="d83371380d6844bcb399688c163eb2f4" />
+              <end-role id="umlar-b62a7eac-4d4c-45d7-a733-99d52bffbf63" name="" navigability="" association-type="association" visibility="private" property-ref="b4b793dbe49f49b0abd67e4cdda4eaa9" />
+            </relation>
+          </item>
+          <item id="3483603b17e74bcfbacd988535c845f4" cid="C005" type="class" name="Auto" creator="" creation-date="06/14/2025 01:14:59">
+            <operations>
+              <operation id="ob3b3314e6b85429f8282d11975361b04746" cid="OP006" name="Drive" creation-date="06/14/2025 01:15:33" type="void" type-id="void" visibility="public" />
+            </operations>
+          </item>
+          <item id="1d408646bd09425b9f0a2d1ae5dfcfdd" cid="C003" type="class" name="Driver" creator="" creation-date="06/14/2025 01:12:48">
+            <operations>
+              <operation id="odbd3ab1f42914510bb9623bd5c861594667" cid="OP003" name="Travel" creation-date="06/14/2025 01:12:52" type="void" type-id="void" visibility="undefined" />
+            </operations>
+          </item>
+        </abstract-items>
+        <layer id="15009544855b4f69bf0ea19547389a35" name="Default" visible="true" enabled="true" locked="false">
+          <item id="8c8f89ddb8ab4fa6a84dae4037f15bd0" iid="8d2dd1ea2f1a4f63a35b88f2d08e2c0f" show-fields="true" creation-date="06/14/2025 01:11:49" order-index="0" type="entity">
+            <layout ax="265" ay="137" awidth="140" aheight="58" x="265" y="137" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="d3c1a04039d3496baaf0572221ac95ce" iid="45f3984e43bd454995b27bc4b405c337" creation-date="06/14/2025 01:12:09" order-index="1" type="entity">
+            <layout ax="492" ay="288" awidth="140" aheight="78" x="492" y="288" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="1d408646bd09425b9f0a2d1ae5dfcfdd" iid="0c067b7a7e3a4fa8ae901a21d986d5b8" show-fields="true" creation-date="06/14/2025 01:12:48" order-index="2" type="entity">
+            <layout ax="265" ay="298" awidth="140" aheight="58" x="265" y="298" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="4ad146eddf1049179701896e06272aec" iid="1078662751814d90a0b7ceb68441453b" creation-date="06/14/2025 01:13:32" order-index="3" type="entity">
+            <layout ax="719" ay="288" awidth="140" aheight="78" x="719" y="288" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="31b2486f4f8c41d98edb5dd07de0a45f" iid="436c4035e8784a579904b480368ac165" show-fields="true" creation-date="06/14/2025 01:14:00" order-index="4" type="entity">
+            <layout ax="719" ay="449.5" awidth="140" aheight="58" x="719" y="449.5" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="2486b54aff784ca584d7e1187ff7aff3" iid="4848f63eb6af4af7952e199c99106d0f" creation-date="06/14/2025 01:14:40" order-index="6" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="789" y1="450" x2="789" y2="366" start-border-pos="0.125" end-border-pos="0.625" name-position="0,20">
+              <points>
+                <point x="789" y="450" />
+                <point x="789" y="366" />
+              </points>
+            </layout>
+            <relation from="31b2486f4f8c41d98edb5dd07de0a45f" from-iid="436c4035e8784a579904b480368ac165" to="4ad146eddf1049179701896e06272aec" to-iid="1078662751814d90a0b7ceb68441453b" />
+          </item>
+          <item id="3483603b17e74bcfbacd988535c845f4" iid="5ca5e6e839ad451aa78e94df8662f153" show-fields="true" creation-date="06/14/2025 01:14:59" order-index="7" type="entity">
+            <layout ax="492" ay="449.5" awidth="140" aheight="58" x="492" y="449.5" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="67fe0621574f46019358c5cde57febaf" iid="5576eec79fba4a199db648bd22218077" creation-date="06/14/2025 01:15:51" order-index="8" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="562" y1="450" x2="562" y2="366" start-border-pos="0.125" end-border-pos="0.625" name-position="0,20">
+              <points>
+                <point x="562" y="450" />
+                <point x="562" y="366" />
+              </points>
+            </layout>
+            <relation from="3483603b17e74bcfbacd988535c845f4" from-iid="5ca5e6e839ad451aa78e94df8662f153" to="d3c1a04039d3496baaf0572221ac95ce" to-iid="45f3984e43bd454995b27bc4b405c337" />
+          </item>
+          <item id="9a2d0016bb484c45bfdf64c270e2de99" iid="20d1611350004342ac092560d38b4a42" show-fields="true" creation-date="06/14/2025 01:16:14" order-index="9" type="entity">
+            <layout ax="556" ay="127.5" awidth="254" aheight="77" x="556" y="127.5" width="254" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="a01d08707bf143d4a0d751ea191db5f8" iid="3d775684779f4b999a36bf4324e32352" creation-date="06/14/2025 01:20:09" order-index="10" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="708" y1="204" x2="763" y2="288" start-border-pos="0.6003753782257321" end-border-pos="0.07914821079799107" name-position="0,20">
+              <points>
+                <point x="708" y="204" />
+                <point x="763" y="288" />
+              </points>
+            </layout>
+            <relation from="9a2d0016bb484c45bfdf64c270e2de99" from-iid="20d1611350004342ac092560d38b4a42" to="4ad146eddf1049179701896e06272aec" to-iid="1078662751814d90a0b7ceb68441453b" />
+          </item>
+          <item id="7eabb3b114b047c494d58b282d1bb423" iid="2bab69bf81304ecb90de2d4aae069e7a" creation-date="06/14/2025 01:20:52" order-index="11" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="654" y1="204" x2="591" y2="288" start-border-pos="0.6531092726339506" end-border-pos="0.1773402622767857" name-position="0,20">
+              <points>
+                <point x="654" y="204" />
+                <point x="591" y="288" />
+              </points>
+            </layout>
+            <relation from="9a2d0016bb484c45bfdf64c270e2de99" from-iid="20d1611350004342ac092560d38b4a42" to="d3c1a04039d3496baaf0572221ac95ce" to-iid="45f3984e43bd454995b27bc4b405c337" />
+          </item>
+          <item id="6c2a75fc21374e0f9f4543e9ee430c6e" iid="983011bb05e84528a076472fcfebd387" creation-date="06/14/2025 01:23:00" order-index="12" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="405" y1="166" x2="556" y2="166" start-border-pos="0.375" end-border-pos="0.875" name-position="0,20">
+              <points>
+                <point x="405" y="166" />
+                <point x="556" y="166" />
+              </points>
+            </layout>
+            <relation from="8c8f89ddb8ab4fa6a84dae4037f15bd0" from-iid="8d2dd1ea2f1a4f63a35b88f2d08e2c0f" to="9a2d0016bb484c45bfdf64c270e2de99" to-iid="20d1611350004342ac092560d38b4a42" />
+          </item>
+          <item id="0b345aa4ba4e42ae8ad6f2add5e3d7ac" iid="5cd1bd2a9a0347f19f98b92eb6e44007" creation-date="06/14/2025 01:23:33" order-index="13" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="335" y1="195" x2="335" y2="298" start-border-pos="0.625" end-border-pos="0.125" name-position="0,20">
+              <points>
+                <point x="335" y="195" />
+                <point x="335" y="298" />
+              </points>
+            </layout>
+            <relation from="8c8f89ddb8ab4fa6a84dae4037f15bd0" from-iid="8d2dd1ea2f1a4f63a35b88f2d08e2c0f" to="1d408646bd09425b9f0a2d1ae5dfcfdd" to-iid="0c067b7a7e3a4fa8ae901a21d986d5b8" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>

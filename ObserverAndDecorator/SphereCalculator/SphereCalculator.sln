@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SphereCalculator", "SphereCalculator\SphereCalculator.csproj", "{C5697A5C-D01E-4532-864A-4B289F8C6779}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C5697A5C-D01E-4532-864A-4B289F8C6779}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5697A5C-D01E-4532-864A-4B289F8C6779}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5697A5C-D01E-4532-864A-4B289F8C6779}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5697A5C-D01E-4532-864A-4B289F8C6779}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E3BB4D0D-EC1B-4E4D-9F42-41153D7E519E}
+	EndGlobalSection
+EndGlobal

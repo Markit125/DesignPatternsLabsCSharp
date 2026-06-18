@@ -1,0 +1,14 @@
+C:\Labs\CSharp\AdapterAndFacade\TurnBasedRPG\TurnBasedRPG\bin\Debug\net8.0\TurnBasedRPG.exe
+C:\Labs\CSharp\AdapterAndFacade\TurnBasedRPG\TurnBasedRPG\bin\Debug\net8.0\TurnBasedRPG.deps.json
+C:\Labs\CSharp\AdapterAndFacade\TurnBasedRPG\TurnBasedRPG\bin\Debug\net8.0\TurnBasedRPG.runtimeconfig.json
+C:\Labs\CSharp\AdapterAndFacade\TurnBasedRPG\TurnBasedRPG\bin\Debug\net8.0\TurnBasedRPG.dll
+C:\Labs\CSharp\AdapterAndFacade\TurnBasedRPG\TurnBasedRPG\bin\Debug\net8.0\TurnBasedRPG.pdb
+C:\Labs\CSharp\AdapterAndFacade\TurnBasedRPG\TurnBasedRPG\obj\Debug\net8.0\TurnBasedRPG.GeneratedMSBuildEditorConfig.editorconfig
+C:\Labs\CSharp\AdapterAndFacade\TurnBasedRPG\TurnBasedRPG\obj\Debug\net8.0\TurnBasedRPG.AssemblyInfoInputs.cache
+C:\Labs\CSharp\AdapterAndFacade\TurnBasedRPG\TurnBasedRPG\obj\Debug\net8.0\TurnBasedRPG.AssemblyInfo.cs
+C:\Labs\CSharp\AdapterAndFacade\TurnBasedRPG\TurnBasedRPG\obj\Debug\net8.0\TurnBasedRPG.csproj.CoreCompileInputs.cache
+C:\Labs\CSharp\AdapterAndFacade\TurnBasedRPG\TurnBasedRPG\obj\Debug\net8.0\TurnBasedRPG.dll
+C:\Labs\CSharp\AdapterAndFacade\TurnBasedRPG\TurnBasedRPG\obj\Debug\net8.0\refint\TurnBasedRPG.dll
+C:\Labs\CSharp\AdapterAndFacade\TurnBasedRPG\TurnBasedRPG\obj\Debug\net8.0\TurnBasedRPG.pdb
+C:\Labs\CSharp\AdapterAndFacade\TurnBasedRPG\TurnBasedRPG\obj\Debug\net8.0\TurnBasedRPG.genruntimeconfig.cache
+C:\Labs\CSharp\AdapterAndFacade\TurnBasedRPG\TurnBasedRPG\obj\Debug\net8.0\ref\TurnBasedRPG.dll

@@ -1,0 +1,14 @@
+C:\Labs\CSharp\ObserverAndDecorator\PersonList\PersonList\bin\Debug\net8.0\PersonList.exe
+C:\Labs\CSharp\ObserverAndDecorator\PersonList\PersonList\bin\Debug\net8.0\PersonList.deps.json
+C:\Labs\CSharp\ObserverAndDecorator\PersonList\PersonList\bin\Debug\net8.0\PersonList.runtimeconfig.json
+C:\Labs\CSharp\ObserverAndDecorator\PersonList\PersonList\bin\Debug\net8.0\PersonList.dll
+C:\Labs\CSharp\ObserverAndDecorator\PersonList\PersonList\bin\Debug\net8.0\PersonList.pdb
+C:\Labs\CSharp\ObserverAndDecorator\PersonList\PersonList\obj\Debug\net8.0\PersonList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Labs\CSharp\ObserverAndDecorator\PersonList\PersonList\obj\Debug\net8.0\PersonList.AssemblyInfoInputs.cache
+C:\Labs\CSharp\ObserverAndDecorator\PersonList\PersonList\obj\Debug\net8.0\PersonList.AssemblyInfo.cs
+C:\Labs\CSharp\ObserverAndDecorator\PersonList\PersonList\obj\Debug\net8.0\PersonList.csproj.CoreCompileInputs.cache
+C:\Labs\CSharp\ObserverAndDecorator\PersonList\PersonList\obj\Debug\net8.0\PersonList.dll
+C:\Labs\CSharp\ObserverAndDecorator\PersonList\PersonList\obj\Debug\net8.0\refint\PersonList.dll
+C:\Labs\CSharp\ObserverAndDecorator\PersonList\PersonList\obj\Debug\net8.0\PersonList.pdb
+C:\Labs\CSharp\ObserverAndDecorator\PersonList\PersonList\obj\Debug\net8.0\PersonList.genruntimeconfig.cache
+C:\Labs\CSharp\ObserverAndDecorator\PersonList\PersonList\obj\Debug\net8.0\ref\PersonList.dll

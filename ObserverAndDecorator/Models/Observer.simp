@@ -1,0 +1,429 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="14.82" multi-file="no" uid="simp368858c6e4bf4358aedb7a7ca8157229" creation-date="06/08/2025 23:51:43">
+  <meta>
+    <name>Observer</name>
+    <authors> </authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type stereotype="interface" type-id="uml-interface-classifier" type="Interface" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>6</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="uml-interface-classifier" type="Interface" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>7</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>35</value>
+      </counter>
+      <counter>
+        <item-type type-id="reception" type="Reception" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="signal" type="Signal" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="realization" type="Realization" />
+        <value>6</value>
+      </counter>
+      <counter>
+        <item-type type-id="relationship" type="Association" />
+        <value>16</value>
+      </counter>
+      <counter>
+        <item-type type-id="universal-connector" type="Universal Connector" />
+        <value>2</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlClassDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.OperationField</type>
+        <value>12</value>
+      </counter>
+    </fields>
+  </counters>
+  <alias-groups />
+  <management uid="md-1753b2256f3f4d6d8be14dbc921bc1eb" name="" task-id-sequence="0">
+    <working-schedule uid="ws-79eb8c639ab94b9ca37ba24029869a4d" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+    <persons>
+      <person id="">
+        <first-name />
+        <last-name />
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+        <working-schedule uid="ws-004316a7af474e23924f802c2b098543" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-88ba75004eef46a59dea617002a4ed25" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types>
+        <type id="Class:21741642bd684e6b8e6ee68c76137cb0" name="Order" class-ref="21741642bd684e6b8e6ee68c76137cb0" />
+        <type id="): void" name="): void" />
+        <type id="void" name="void" />
+        <type id="DateTime (Uml.DateTime)" name="DateTime (Uml.DateTime)" />
+        <type id="IOrderObserver" name="IOrderObserver" />
+        <type id="Order (Order" name="Order (Order" />
+        <type id="Class:b79dd8636ac84e53962d406b9cb37e81" name="OrderService" class-ref="b79dd8636ac84e53962d406b9cb37e81" />
+        <type id="List&lt;IOrderObserver&gt;" name="List&lt;IOrderObserver&gt;" />
+        <type id="Order" name="Order" />
+        <type id="Class:b1de41d8bb02472db5f5acbce2b0a9fd" name="IOrderObserver" class-ref="b1de41d8bb02472db5f5acbce2b0a9fd" />
+        <type id="Decimal" name="Decimal" />
+      </types>
+    </custom-types>
+  </types>
+  <items>
+    <item id="1f82bb8b43fe4c1892b9f36a014b5fae" cid="PROP034" type="property" owner="a7e49583be4542ec86c7f22e42cdd37d" creation-date="06/12/2025 22:37:08" visibility="private">
+      <structural-feature type="Order" type-id="Class:21741642bd684e6b8e6ee68c76137cb0" />
+    </item>
+    <item id="65e71887e1c04fba87a966ee183b2340" cid="PROP033" type="property" owner="a7e49583be4542ec86c7f22e42cdd37d" creation-date="06/12/2025 22:37:08" visibility="private">
+      <structural-feature type="OrderService" type-id="Class:b79dd8636ac84e53962d406b9cb37e81" />
+      <property aggregation="composite" />
+    </item>
+    <item id="059c442cab6d49358ef5004f1f4aed22" cid="SGN001" type="signal" name="Attach" creator="" creation-date="06/08/2025 23:57:21" visibility="undefined" />
+    <item id="2bb50a30daa2444c801f69c2b05717c3" cid="PROP004" type="property" name="Observers" owner="b79dd8636ac84e53962d406b9cb37e81" creator="" creation-date="06/08/2025 23:56:12" visibility="public">
+      <style style-name="Custom Style" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+        <text-style type="name" color="#555555" font="Segoe UI;11.25;B" />
+        <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+        <text-style type="text" color="#555555" font="Segoe UI;9.75;" horizontal-alignment="left" />
+        <text-style type="tagged-value" color="#555555" font="Segoe UI;9.75;" />
+        <text-style type="stereotype" color="#555555" font="Segoe UI;9;I" />
+        <background type="solid" colors="#F2F2F2,#F2F2F2" />
+        <border color="#555555" width="2" />
+        <label-connector color="#80000000" dash-style="Dash" />
+        <alternate-styles>
+          <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="3" glow-color="#FFFFFF" accuracy="0.9">
+            <text-style type="name" color="#E9E9E9" font="Segoe UI;11.25;B" />
+            <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+            <text-style type="text" color="#E9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" />
+            <text-style type="tagged-value" color="#E9E9E9" font="Segoe UI;9.75;" />
+            <text-style type="stereotype" color="#E9E9E9" font="Segoe UI;9;I" />
+            <background type="solid" colors="#203D85,#203D85" />
+            <border color="#203D85" width="2" />
+            <label-connector color="#80000000" dash-style="Dash" />
+          </alternate-style>
+        </alternate-styles>
+      </style>
+      <structural-feature type="List&lt;IOrderObserver&gt;" type-id="List&lt;IOrderObserver&gt;" />
+    </item>
+    <item id="6bf79063d1414c068922c31c94ddb840" cid="PROP008" type="property" owner="924d58491ee04f2bb49e9cbbcf5f7382" creator="" creation-date="06/09/2025 00:05:59" visibility="private">
+      <structural-feature type="IOrderObserver" type-id="Class:b1de41d8bb02472db5f5acbce2b0a9fd" />
+    </item>
+    <item id="39a7165e08d045efb625e92a2e30b980" cid="PROP007" type="property" owner="924d58491ee04f2bb49e9cbbcf5f7382" creator="" creation-date="06/09/2025 00:05:59" visibility="private">
+      <structural-feature type="OrderService" type-id="Class:b79dd8636ac84e53962d406b9cb37e81" />
+      <property aggregation="shared" />
+    </item>
+  </items>
+  <models>
+    <model id="p58608df4b6314d5da87f2fed6758624e_495384311" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>06/08/2025 23:51:52</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-class" id="pb543c1c88d72402c9db71d00061ded69_518950316" name="ClassDiagram1" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="0,-178">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>06/08/2025 23:51:52</creation-date>
+          <change-date>06/12/2025 22:37:08</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="fdd14b4458f64daa838434173e79ea0d" cid="PROP003" type="property" name="TotalAmount" owner="21741642bd684e6b8e6ee68c76137cb0" creator="" creation-date="06/08/2025 23:54:00" visibility="public">
+            <structural-feature type="Decimal" type-id="Decimal" />
+          </item>
+          <item id="75d80fb13b35450dafee6e7ac0a02912" cid="REA001" type="realization" creator="" creation-date="06/09/2025 00:03:02" from="42bdd971a9784c2ea37412b6cc8ed6f9" to="b1de41d8bb02472db5f5acbce2b0a9fd" visibility="package" />
+          <item id="0fbc3282431744998fe88d8c8033fc15" cid="REA003" type="realization" creator="" creation-date="06/09/2025 00:03:28" from="b79dd8636ac84e53962d406b9cb37e81" to="64dc6bed248941bd94cb7e7d874dc127" visibility="package" />
+          <item id="b45723d671e5411bae2b9688b36595de" cid="PROP001" type="property" name="OrderNumber" owner="21741642bd684e6b8e6ee68c76137cb0" creator="" creation-date="06/08/2025 23:53:20" visibility="public">
+            <structural-feature type="String" type-id="Uml.String" />
+          </item>
+          <item id="f898d4fcb4a7450b97b1acce19ce3c99" cid="PROP002" type="property" name="OrderDate" owner="21741642bd684e6b8e6ee68c76137cb0" creator="" creation-date="06/08/2025 23:53:38" visibility="public">
+            <structural-feature type="DateTime (Uml.DateTime)" type-id="DateTime (Uml.DateTime)" />
+          </item>
+          <item id="3ea27dbbade04b68862056f3db96460c" cid="C004" type="class" name="SmsObserver" creator="" creation-date="06/08/2025 23:58:59" visibility="undefined">
+            <operations>
+              <operation id="oa03c53d364a34fd3bb4972c08a58a630860" cid="OP007" name="Update" creation-date="06/08/2025 23:59:11" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="p380d756049d6404cbb02eeacd516c46c" name="order" type="Order" type-id="Order" creation-date="06/08/2025 23:59:23" />
+                </parameters>
+              </operation>
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="b79dd8636ac84e53962d406b9cb37e81" cid="C003" type="class" name="OrderService" creator="" creation-date="06/08/2025 23:55:59" visibility="undefined">
+            <owned-items />
+            <attributes>
+              <attribute id="a9d03b3649b0b47959d90ab2b0e313bb1375" cid="PROP004" name="Observers" creation-date="06/08/2025 23:56:12" property-ref="2bb50a30daa2444c801f69c2b05717c3" />
+            </attributes>
+            <operations>
+              <operation id="o5ec1a24d5f6d47ef821cb0adeb735574901" cid="OP003" name="UpdateOrder" creation-date="06/08/2025 23:56:39" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="pabda9559c92c42358c70b0425d6344f4" name="order" type="Order" type-id="Order" creation-date="06/08/2025 23:56:51" />
+                </parameters>
+              </operation>
+              <operation id="o5b5c3e7e38f643609af39419b6fa215190" cid="OP004" name="Attach" creation-date="06/08/2025 23:57:59" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="pbbcb0fe0f55f461980be95c30e8d7fc7" name="observer" type="IOrderObserver" type-id="IOrderObserver" creation-date="06/08/2025 23:58:32" />
+                </parameters>
+              </operation>
+              <operation id="o9f3316e7306949d298ada0a06077919d101" cid="OP005" name="Detach" creation-date="06/08/2025 23:58:04" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="p4a274b499d6745d3aa9c1ba63548d478" name="observer" type="IOrderObserver" type-id="IOrderObserver" creation-date="06/08/2025 23:58:37" />
+                </parameters>
+              </operation>
+              <operation id="o5bb20719824140cc9774564804826f4d590" cid="OP006" name="Notify" creation-date="06/08/2025 23:58:07" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="p32175ceeb0a142ca9b226015fa02d1a3" name="order" type="Order" type-id="Order" creation-date="06/08/2025 23:58:53" />
+                </parameters>
+              </operation>
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="42bdd971a9784c2ea37412b6cc8ed6f9" cid="C002" type="class" name="EmailObserver" creator="" creation-date="06/08/2025 23:54:50" visibility="undefined">
+            <operations>
+              <operation id="o57ef6aada5674d708ee471e3ecd61791641" cid="OP002" name="Update" creation-date="06/08/2025 23:55:04" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="p3e670eba98ae462491cc41db899a2d72" name="order" type="Order" type-id="Order" creation-date="06/08/2025 23:55:20" />
+                </parameters>
+              </operation>
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="b1de41d8bb02472db5f5acbce2b0a9fd" cid="C005" type="class" name="IOrderObserver" creator="" creation-date="06/08/2025 23:59:31" visibility="undefined">
+            <stereotypes>
+              <stereotype name="interface" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="b1de41d8bb02472db5f5acbce2b0a9fd_interface_c" type="interface" creation-date="06/09/2025 00:00:19" ref="" />
+            </stereotype-instances>
+            <operations>
+              <operation id="oedba8118fa99424084db737f1a9f632269" cid="OP008" name="Update" creation-date="06/09/2025 00:00:33" type="void" type-id="void" visibility="undefined">
+                <parameters>
+                  <parameter id="pc955b63cdb6a41d98ebe43af90157d3d" name="order" type="Order" type-id="Order" creation-date="06/09/2025 00:00:47" />
+                </parameters>
+              </operation>
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="c097755ef2e8432688fbe5c5bb1201ab" cid="REA002" type="realization" creator="" creation-date="06/09/2025 00:03:04" from="3ea27dbbade04b68862056f3db96460c" to="b1de41d8bb02472db5f5acbce2b0a9fd" visibility="package" />
+          <item id="a7e49583be4542ec86c7f22e42cdd37d" cid="REL015" type="relationship" creation-date="06/12/2025 22:37:08" from="b79dd8636ac84e53962d406b9cb37e81" to="21741642bd684e6b8e6ee68c76137cb0" visibility="package">
+            <owned-items />
+            <relation from="b79dd8636ac84e53962d406b9cb37e81" to="21741642bd684e6b8e6ee68c76137cb0" derived="false">
+              <start-role id="umlar-c8e3217a-6746-4333-a1f0-b9148bd30710" name="" navigability="" association-type="composition" visibility="private" property-ref="65e71887e1c04fba87a966ee183b2340" />
+              <end-role id="umlar-62238e51-c1a0-47c9-925a-11ae4a6a86c6" name="" navigability="" association-type="association" visibility="private" property-ref="1f82bb8b43fe4c1892b9f36a014b5fae" />
+            </relation>
+          </item>
+          <item id="b526425b6cf34ae6b4a41adc49f307b7" cid="I002" type="uml-interface-classifier" name="IOrderNotifier" creator="" creation-date="06/09/2025 00:00:56" visibility="undefined">
+            <stereotypes>
+              <stereotype name="interface" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="b526425b6cf34ae6b4a41adc49f307b7_interface_c" type="interface" creation-date="06/09/2025 00:00:56" ref="" />
+            </stereotype-instances>
+            <operations>
+              <operation id="od27c5a2d2076480283d0fae84a0a6b47446" cid="OP009" name="Attach" creation-date="06/09/2025 00:01:10" type="void" type-id="void" visibility="undefined">
+                <parameters>
+                  <parameter id="pc2c6d5aa643041279b1185ac96b6151c" name="observer" type="IOrderObserver" type-id="IOrderObserver" creation-date="06/09/2025 00:01:44" />
+                </parameters>
+              </operation>
+              <operation id="oa5beed85ddf44868a92f77d53fd2b18e110" cid="OP010" name="Detach" creation-date="06/09/2025 00:01:12" type="void" type-id="void" visibility="undefined">
+                <parameters>
+                  <parameter id="peddcd11b18f1422fb3415e10af47b1fe" name="observer" type="IOrderObserver" type-id="IOrderObserver" creation-date="06/09/2025 00:01:50" />
+                </parameters>
+              </operation>
+              <operation id="o301379cf02514977b7c0768816776a39284" cid="OP011" name="Notify" creation-date="06/09/2025 00:01:12" type="void" type-id="void" visibility="undefined">
+                <parameters>
+                  <parameter id="p972e12dfc2714ddab3df51637b7f3496" name="order" type="Order" type-id="Order" creation-date="06/09/2025 00:01:58" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+          <item id="64dc6bed248941bd94cb7e7d874dc127" cid="I001" type="uml-interface-classifier" name="IOrderService" creator="" creation-date="06/08/2025 23:52:01" visibility="undefined">
+            <stereotypes>
+              <stereotype name="interface" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="64dc6bed248941bd94cb7e7d874dc127_interface_c" type="interface" creation-date="06/08/2025 23:52:01" ref="" />
+            </stereotype-instances>
+            <operations>
+              <operation id="o72182517252946a2aa49c4c62c2537ba876" cid="OP001" name="UpdateOrder" creation-date="06/08/2025 23:52:20" type="void" type-id="void" visibility="undefined">
+                <parameters>
+                  <parameter id="p0e07fa61a8f74b49a6e001431f02825a" name="order" type="Order" type-id="Order" creation-date="06/08/2025 23:52:24" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+          <item id="01e54497293f40f2869351a37956dea7" cid="REA005" type="realization" creator="" creation-date="06/09/2025 00:08:30" from="b79dd8636ac84e53962d406b9cb37e81" to="b526425b6cf34ae6b4a41adc49f307b7" visibility="package" />
+          <item id="21741642bd684e6b8e6ee68c76137cb0" cid="C001" type="class" name="Order" creator="" creation-date="06/08/2025 23:53:04" visibility="undefined">
+            <owned-items />
+            <attributes>
+              <attribute id="a8d4c247f35494d84af59fe1d1ae6b88f334" cid="PROP001" name="OrderNumber" creation-date="06/08/2025 23:53:20" property-ref="b45723d671e5411bae2b9688b36595de" />
+              <attribute id="ad06604a2521840a18332c53de48f3afe275" cid="PROP002" name="OrderDate" creation-date="06/08/2025 23:53:38" property-ref="f898d4fcb4a7450b97b1acce19ce3c99" />
+              <attribute id="ac41a52f86b294554b76412d0ef537a35901" cid="PROP003" name="TotalAmount" creation-date="06/08/2025 23:54:00" property-ref="fdd14b4458f64daa838434173e79ea0d" />
+            </attributes>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="924d58491ee04f2bb49e9cbbcf5f7382" cid="REL002" type="relationship" creator="" creation-date="06/09/2025 00:05:59" from="b79dd8636ac84e53962d406b9cb37e81" to="b1de41d8bb02472db5f5acbce2b0a9fd" visibility="package">
+            <owned-items />
+            <relation from="b79dd8636ac84e53962d406b9cb37e81" to="b1de41d8bb02472db5f5acbce2b0a9fd" derived="false">
+              <start-role id="umlar-ee2a336f-80e0-4608-a5cb-6be958e10572" name="" navigability="" association-type="association" visibility="private" property-ref="39a7165e08d045efb625e92a2e30b980" />
+              <end-role id="umlar-174f86c7-7d50-460e-a7e1-12d01488e3ac" name="" navigability="yes" association-type="association" visibility="private" property-ref="6bf79063d1414c068922c31c94ddb840" />
+            </relation>
+          </item>
+        </abstract-items>
+        <layer id="2a8922f19d5a40a3a969e819d2c89fe6" name="Default" visible="true" enabled="true" locked="false">
+          <item id="64dc6bed248941bd94cb7e7d874dc127" iid="9572e9d36e91452491babefb14a7002c" creation-date="06/08/2025 23:52:01" order-index="0" type="entity">
+            <layout ax="435" ay="126" awidth="214" aheight="78" x="435" y="126" width="214" height="107" />
+            <classifier />
+            <class />
+          </item>
+          <item id="21741642bd684e6b8e6ee68c76137cb0" iid="5bab6743d1a74ceda24f7cc84d3b6864" show-fields="true" creation-date="06/08/2025 23:53:04" order-index="1" type="entity">
+            <layout ax="266.5" ay="520" awidth="257" aheight="96" x="266.5" y="520" width="257" height="104" />
+            <classifier />
+            <class />
+          </item>
+          <item id="42bdd971a9784c2ea37412b6cc8ed6f9" iid="0655c0726e9545a0bff869d81fcfe82e" show-fields="true" creation-date="06/08/2025 23:54:50" order-index="2" type="entity">
+            <layout ax="968" ay="240" awidth="214" aheight="58" x="968" y="240" width="214" height="107" />
+            <classifier />
+            <class />
+          </item>
+          <item id="b79dd8636ac84e53962d406b9cb37e81" iid="cb2b1beb508c460e97d2a45c6ccc071e" show-fields="true" creation-date="06/08/2025 23:55:59" order-index="3" type="entity">
+            <layout ax="264.5" ay="288" awidth="261" aheight="134" x="264.5" y="288" width="229" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="3ea27dbbade04b68862056f3db96460c" iid="dd499d150c504641a4ad6e54b70e7824" show-fields="true" creation-date="06/08/2025 23:58:59" order-index="4" type="entity">
+            <layout ax="968" ay="422" awidth="214" aheight="58" x="968" y="422" width="214" height="107" />
+            <classifier />
+            <class />
+          </item>
+          <item id="b1de41d8bb02472db5f5acbce2b0a9fd" iid="095c7d9c0bc447a0a12fff4fdde87c7a" show-fields="true" creation-date="06/08/2025 23:59:31" order-index="5" type="entity">
+            <layout ax="630" ay="317.5" awidth="198" aheight="75" x="630" y="317.5" width="198" height="107" />
+            <classifier />
+            <class />
+          </item>
+          <item id="b526425b6cf34ae6b4a41adc49f307b7" iid="0a983075a64d4d60bc98a55938379d45" creation-date="06/09/2025 00:00:56" order-index="6" type="entity">
+            <layout ax="110.5" ay="88" awidth="261" aheight="116" x="110.5" y="88" width="140" height="139" />
+            <classifier />
+            <class />
+          </item>
+          <item id="75d80fb13b35450dafee6e7ac0a02912" iid="445bad530ef44e3aab069e1b62f1307e" creation-date="06/09/2025 00:03:02" order-index="7" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="968" y1="296" x2="828" y2="330" start-border-pos="0.7603647955532732" end-border-pos="0.2929768880208333" name-position="0,20">
+              <points>
+                <point x="968" y="296" />
+                <point x="828" y="330" />
+              </points>
+            </layout>
+            <relation from="42bdd971a9784c2ea37412b6cc8ed6f9" from-iid="0655c0726e9545a0bff869d81fcfe82e" to="b1de41d8bb02472db5f5acbce2b0a9fd" to-iid="095c7d9c0bc447a0a12fff4fdde87c7a" />
+          </item>
+          <item id="c097755ef2e8432688fbe5c5bb1201ab" iid="86d7d83b7a4d4ce39e3d67ad574ff402" creation-date="06/09/2025 00:03:04" order-index="8" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="970" y1="422" x2="828" y2="382" start-border-pos="0.0028962465090172315" end-border-pos="0.4665606689453125" name-position="0,20">
+              <points>
+                <point x="970" y="422" />
+                <point x="828" y="382" />
+              </points>
+            </layout>
+            <relation from="3ea27dbbade04b68862056f3db96460c" from-iid="dd499d150c504641a4ad6e54b70e7824" to="b1de41d8bb02472db5f5acbce2b0a9fd" to-iid="095c7d9c0bc447a0a12fff4fdde87c7a" />
+          </item>
+          <item id="0fbc3282431744998fe88d8c8033fc15" iid="1c6abd6d247447f7ae3e7f6d756bc67a" creation-date="06/09/2025 00:03:28" order-index="9" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="447" y1="288" x2="512" y2="204" start-border-pos="0.17465215807216836" end-border-pos="0.660249620954567" name-position="0,20">
+              <points>
+                <point x="447" y="288" />
+                <point x="512" y="204" />
+              </points>
+            </layout>
+            <relation from="b79dd8636ac84e53962d406b9cb37e81" from-iid="cb2b1beb508c460e97d2a45c6ccc071e" to="64dc6bed248941bd94cb7e7d874dc127" to-iid="9572e9d36e91452491babefb14a7002c" />
+          </item>
+          <item id="924d58491ee04f2bb49e9cbbcf5f7382" iid="2f9264ccb66e46f59e44afad0643fde7" creation-date="06/09/2025 00:05:59" order-index="11" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="true" auto-path="" x1="526" y1="355" x2="630" y2="355" start-border-pos="0.375" end-border-pos="0.875" end-local-pos="64" name-position="0,20">
+              <points>
+                <point x="526" y="355" />
+                <point x="630" y="355" />
+              </points>
+            </layout>
+            <relation from="b79dd8636ac84e53962d406b9cb37e81" from-iid="cb2b1beb508c460e97d2a45c6ccc071e" to="b1de41d8bb02472db5f5acbce2b0a9fd" to-iid="095c7d9c0bc447a0a12fff4fdde87c7a" />
+          </item>
+          <item id="01e54497293f40f2869351a37956dea7" iid="8c2467d29478400a9ca7375861d9e1a3" creation-date="06/09/2025 00:08:30" order-index="12" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="346" y1="288" x2="284" y2="204" start-border-pos="0.07771225267899905" end-border-pos="0.5840643228698964" name-position="0,20">
+              <points>
+                <point x="346" y="288" />
+                <point x="284" y="204" />
+              </points>
+            </layout>
+            <relation from="b79dd8636ac84e53962d406b9cb37e81" from-iid="cb2b1beb508c460e97d2a45c6ccc071e" to="b526425b6cf34ae6b4a41adc49f307b7" to-iid="0a983075a64d4d60bc98a55938379d45" />
+          </item>
+          <item id="a7e49583be4542ec86c7f22e42cdd37d" iid="b197bce897a243e29768912c49b5c1bc" creation-date="06/12/2025 22:37:08" order-index="13" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="395" y1="422" x2="395" y2="520" start-border-pos="0.625" end-border-pos="0.125" name-position="0,20">
+              <points>
+                <point x="395" y="422" />
+                <point x="395" y="520" />
+              </points>
+            </layout>
+            <relation from="b79dd8636ac84e53962d406b9cb37e81" from-iid="cb2b1beb508c460e97d2a45c6ccc071e" to="21741642bd684e6b8e6ee68c76137cb0" to-iid="5bab6743d1a74ceda24f7cc84d3b6864" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>

@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Labs\\CSharp\\ObserverAndDecorator\\EatingDog\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B312B28-65BC-4215-B5AB-7F4FBE37F323}|EatingDog\\EatingDog.csproj|c:\\labs\\csharp\\observeranddecorator\\eatingdog\\eatingdog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B312B28-65BC-4215-B5AB-7F4FBE37F323}|EatingDog\\EatingDog.csproj|solutionrelative:eatingdog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B312B28-65BC-4215-B5AB-7F4FBE37F323}|EatingDog\\EatingDog.csproj|c:\\labs\\csharp\\observeranddecorator\\eatingdog\\eatingdog\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B312B28-65BC-4215-B5AB-7F4FBE37F323}|EatingDog\\EatingDog.csproj|solutionrelative:eatingdog\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B312B28-65BC-4215-B5AB-7F4FBE37F323}|EatingDog\\EatingDog.csproj|c:\\labs\\csharp\\observeranddecorator\\eatingdog\\eatingdog\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B312B28-65BC-4215-B5AB-7F4FBE37F323}|EatingDog\\EatingDog.csproj|solutionrelative:eatingdog\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dog.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\ObserverAndDecorator\\EatingDog\\EatingDog\\Dog.cs",
+              "RelativeDocumentMoniker": "EatingDog\\Dog.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\ObserverAndDecorator\\EatingDog\\EatingDog\\Dog.cs",
+              "RelativeToolTip": "EatingDog\\Dog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T20:46:57.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Animal.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\ObserverAndDecorator\\EatingDog\\EatingDog\\Animal.cs",
+              "RelativeDocumentMoniker": "EatingDog\\Animal.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\ObserverAndDecorator\\EatingDog\\EatingDog\\Animal.cs",
+              "RelativeToolTip": "EatingDog\\Animal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T20:44:57.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Labs\\CSharp\\ObserverAndDecorator\\EatingDog\\EatingDog\\Program.cs",
+              "RelativeDocumentMoniker": "EatingDog\\Program.cs",
+              "ToolTip": "C:\\Labs\\CSharp\\ObserverAndDecorator\\EatingDog\\EatingDog\\Program.cs",
+              "RelativeToolTip": "EatingDog\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T20:44:22.73Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

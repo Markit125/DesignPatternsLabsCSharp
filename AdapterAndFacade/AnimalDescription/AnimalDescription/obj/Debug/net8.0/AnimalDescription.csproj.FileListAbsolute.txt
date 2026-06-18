@@ -1,0 +1,14 @@
+C:\Labs\CSharp\AdapterAndFacade\AnimalDescription\AnimalDescription\bin\Debug\net8.0\AnimalDescription.exe
+C:\Labs\CSharp\AdapterAndFacade\AnimalDescription\AnimalDescription\bin\Debug\net8.0\AnimalDescription.deps.json
+C:\Labs\CSharp\AdapterAndFacade\AnimalDescription\AnimalDescription\bin\Debug\net8.0\AnimalDescription.runtimeconfig.json
+C:\Labs\CSharp\AdapterAndFacade\AnimalDescription\AnimalDescription\bin\Debug\net8.0\AnimalDescription.dll
+C:\Labs\CSharp\AdapterAndFacade\AnimalDescription\AnimalDescription\bin\Debug\net8.0\AnimalDescription.pdb
+C:\Labs\CSharp\AdapterAndFacade\AnimalDescription\AnimalDescription\obj\Debug\net8.0\AnimalDescription.GeneratedMSBuildEditorConfig.editorconfig
+C:\Labs\CSharp\AdapterAndFacade\AnimalDescription\AnimalDescription\obj\Debug\net8.0\AnimalDescription.AssemblyInfoInputs.cache
+C:\Labs\CSharp\AdapterAndFacade\AnimalDescription\AnimalDescription\obj\Debug\net8.0\AnimalDescription.AssemblyInfo.cs
+C:\Labs\CSharp\AdapterAndFacade\AnimalDescription\AnimalDescription\obj\Debug\net8.0\AnimalDescription.csproj.CoreCompileInputs.cache
+C:\Labs\CSharp\AdapterAndFacade\AnimalDescription\AnimalDescription\obj\Debug\net8.0\AnimalDescription.dll
+C:\Labs\CSharp\AdapterAndFacade\AnimalDescription\AnimalDescription\obj\Debug\net8.0\refint\AnimalDescription.dll
+C:\Labs\CSharp\AdapterAndFacade\AnimalDescription\AnimalDescription\obj\Debug\net8.0\AnimalDescription.pdb
+C:\Labs\CSharp\AdapterAndFacade\AnimalDescription\AnimalDescription\obj\Debug\net8.0\AnimalDescription.genruntimeconfig.cache
+C:\Labs\CSharp\AdapterAndFacade\AnimalDescription\AnimalDescription\obj\Debug\net8.0\ref\AnimalDescription.dll

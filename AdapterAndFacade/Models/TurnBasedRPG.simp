@@ -1,0 +1,230 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="14.82" multi-file="no" uid="simpe1ccbc57f64a4d2fbe35efca5b23aea3" creation-date="06/13/2025 22:23:11">
+  <meta>
+    <name>TurnBasedRPG</name>
+    <authors> </authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type type-id="drawing-star" type="Star" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type stereotype="interface" type-id="uml-interface-classifier" type="Interface" />
+        <value>1</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="drawing-star" type="Star" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="uml-interface-classifier" type="Interface" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="realization" type="Realization" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="relationship" type="Association" />
+        <value>5</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>9</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlClassDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.OperationField</type>
+        <value>4</value>
+      </counter>
+    </fields>
+  </counters>
+  <alias-groups />
+  <management uid="md-a79ec332b6974c2f990b3264f60fb6a4" name="" task-id-sequence="0">
+    <persons>
+      <person id="">
+        <first-name />
+        <last-name />
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-12d87bc0abe1465695b4ce4cd2773f6b" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types>
+        <type id="Class:76ff9f6b6f9a494d9ffe08262acfe462" name="SpecialEnemy" class-ref="76ff9f6b6f9a494d9ffe08262acfe462" />
+        <type id="Class:0b837038cdb448bbae97d1af9ba3262d" name="EnemyAdapter" class-ref="0b837038cdb448bbae97d1af9ba3262d" />
+        <type id="Class:b5064fc2abcf4ac5852cb202c4193ff7" name="Client" class-ref="b5064fc2abcf4ac5852cb202c4193ff7" />
+      </types>
+    </custom-types>
+  </types>
+  <items>
+    <item id="1ceb309c9c344cbb95763f31de5d4a3b" cid="PROP001" type="property" owner="23a7ce8de489486baf4efa42f8d6c2dc" creator="" creation-date="06/13/2025 22:25:47" visibility="private">
+      <structural-feature type="Client" type-id="Class:b5064fc2abcf4ac5852cb202c4193ff7" />
+    </item>
+    <item id="db29c3fbb6c241639723a8ca4714eb36" cid="PROP002" type="property" owner="23a7ce8de489486baf4efa42f8d6c2dc" creator="" creation-date="06/13/2025 22:25:47" visibility="private" />
+    <item id="c583023366624187b012da5b182b825d" cid="PROP008" type="property" owner="b43aaa7eaa5e4a5abacd3f7433d5b25a" creator="" creation-date="06/13/2025 22:26:33" visibility="private">
+      <structural-feature type="SpecialEnemy" type-id="Class:76ff9f6b6f9a494d9ffe08262acfe462" />
+    </item>
+    <item id="3cce89a8a6004cc6a9e9d341973dcb6f" cid="PROP007" type="property" owner="b43aaa7eaa5e4a5abacd3f7433d5b25a" creator="" creation-date="06/13/2025 22:26:33" visibility="private">
+      <structural-feature type="EnemyAdapter" type-id="Class:0b837038cdb448bbae97d1af9ba3262d" />
+      <property aggregation="composite" />
+    </item>
+  </items>
+  <models>
+    <model id="p22d92aa61ee14f96a725e0579f98a5c3_188778487" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>06/13/2025 22:23:35</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-class" id="p94c64ae282f9410da48a80c2eadc98a6_216024094" name="ClassDiagram1" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>06/13/2025 22:23:35</creation-date>
+          <change-date>06/13/2025 22:36:28</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="3a5535679587480ba06f8017dd2da320" cid="REA001" type="realization" creator="" creation-date="06/13/2025 22:25:04" from="0b837038cdb448bbae97d1af9ba3262d" to="0bf518cb967d46fb8dfa2023b80243be" visibility="package" />
+          <item id="b5064fc2abcf4ac5852cb202c4193ff7" cid="C001" type="class" name="Client" creator="" creation-date="06/13/2025 22:23:39" />
+          <item id="0bf518cb967d46fb8dfa2023b80243be" cid="I001" type="uml-interface-classifier" name="IEnemy" creator="" creation-date="06/13/2025 22:24:01">
+            <stereotypes>
+              <stereotype name="interface" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="0bf518cb967d46fb8dfa2023b80243be_interface_c" type="interface" creation-date="06/13/2025 22:24:01" ref="" />
+            </stereotype-instances>
+            <operations>
+              <operation id="o03778f1093c445719edbeff0d1caf2b1983" cid="OP003" name="Attack" creation-date="06/13/2025 22:24:25" type="String" type-id="Uml.String" visibility="public" />
+            </operations>
+          </item>
+          <item id="b43aaa7eaa5e4a5abacd3f7433d5b25a" cid="REL004" type="relationship" creator="" creation-date="06/13/2025 22:26:33" from="0b837038cdb448bbae97d1af9ba3262d" to="76ff9f6b6f9a494d9ffe08262acfe462" visibility="package">
+            <owned-items />
+            <relation from="0b837038cdb448bbae97d1af9ba3262d" to="76ff9f6b6f9a494d9ffe08262acfe462" derived="false">
+              <start-role id="umlar-7dddacaa-c3c8-4920-ac2b-459e06cc35c5" name="" navigability="" association-type="composition" visibility="private" property-ref="3cce89a8a6004cc6a9e9d341973dcb6f" />
+              <end-role id="umlar-275587ad-f523-4520-9b86-9d928c705388" name="" navigability="" association-type="association" visibility="private" property-ref="c583023366624187b012da5b182b825d" />
+            </relation>
+          </item>
+          <item id="23a7ce8de489486baf4efa42f8d6c2dc" cid="REL001" type="relationship" creator="" creation-date="06/13/2025 22:25:47" from="b5064fc2abcf4ac5852cb202c4193ff7" to="0bf518cb967d46fb8dfa2023b80243be" visibility="package">
+            <owned-items />
+            <relation from="b5064fc2abcf4ac5852cb202c4193ff7" to="0bf518cb967d46fb8dfa2023b80243be" derived="false">
+              <start-role id="umlar-a63c4df9-ddc7-4a5b-831c-0f5149c0f625" name="" navigability="" association-type="association" visibility="private" property-ref="1ceb309c9c344cbb95763f31de5d4a3b" />
+              <end-role id="umlar-aa527942-e118-4d21-8e35-f84f1cd10abe" name="" navigability="yes" association-type="association" visibility="private" property-ref="db29c3fbb6c241639723a8ca4714eb36" />
+            </relation>
+          </item>
+          <item id="76ff9f6b6f9a494d9ffe08262acfe462" cid="C003" type="class" name="SpecialEnemy" creator="" creation-date="06/13/2025 22:23:55">
+            <operations>
+              <operation id="oc90519d50f344a859079ee892e3867bc671" cid="OP002" name="CastSpell" creation-date="06/13/2025 22:24:15" type="String" type-id="Uml.String" visibility="public" />
+            </operations>
+          </item>
+          <item id="0b837038cdb448bbae97d1af9ba3262d" cid="C002" type="class" name="EnemyAdapter" creator="" creation-date="06/13/2025 22:23:43">
+            <operations>
+              <operation id="oadfb43b00e2b4b66939cb78d3b60ce18187" cid="OP001" name="Attack" creation-date="06/13/2025 22:24:07" type="String" type-id="Uml.String" visibility="public" />
+            </operations>
+          </item>
+        </abstract-items>
+        <layer id="dde494f3e6a64f28919e7d138753b705" name="Default" visible="true" enabled="true" locked="false">
+          <item id="b5064fc2abcf4ac5852cb202c4193ff7" iid="6892db7777074b118bee86c9145d628e" show-fields="true" creation-date="06/13/2025 22:23:39" order-index="0" type="entity">
+            <layout ax="449" ay="284.5" awidth="140" aheight="39" x="449" y="284.5" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="0b837038cdb448bbae97d1af9ba3262d" iid="a28e7a517c44418c94ceeda906f074aa" show-fields="true" creation-date="06/13/2025 22:23:43" order-index="1" type="entity">
+            <layout ax="674" ay="425" awidth="140" aheight="58" x="674" y="425" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="76ff9f6b6f9a494d9ffe08262acfe462" iid="2db4116d9d7a47489b20eb59baeacdda" show-fields="true" creation-date="06/13/2025 22:23:55" order-index="2" type="entity">
+            <layout ax="449" ay="425" awidth="140" aheight="58" x="449" y="425" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="0bf518cb967d46fb8dfa2023b80243be" iid="04599d6f1b944a9d8615cb9188e3f027" creation-date="06/13/2025 22:24:01" order-index="3" type="entity">
+            <layout ax="674" ay="265" awidth="140" aheight="78" x="674" y="265" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="3a5535679587480ba06f8017dd2da320" iid="0ac0e281f61b4b4398a18035d999f5ac" creation-date="06/13/2025 22:25:04" order-index="4" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="744" y1="425" x2="744" y2="343" start-border-pos="0.125" end-border-pos="0.625" name-position="0,20">
+              <points>
+                <point x="744" y="425" />
+                <point x="744" y="343" />
+              </points>
+            </layout>
+            <relation from="0b837038cdb448bbae97d1af9ba3262d" from-iid="a28e7a517c44418c94ceeda906f074aa" to="0bf518cb967d46fb8dfa2023b80243be" to-iid="04599d6f1b944a9d8615cb9188e3f027" />
+          </item>
+          <item id="23a7ce8de489486baf4efa42f8d6c2dc" iid="921bbca159be4b7bbd092073b3fd836f" creation-date="06/13/2025 22:25:47" order-index="5" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="589" y1="304" x2="674" y2="304" start-border-pos="0.375" end-border-pos="0.875" name-position="0,20">
+              <points>
+                <point x="589" y="304" />
+                <point x="674" y="304" />
+              </points>
+            </layout>
+            <relation from="b5064fc2abcf4ac5852cb202c4193ff7" from-iid="6892db7777074b118bee86c9145d628e" to="0bf518cb967d46fb8dfa2023b80243be" to-iid="04599d6f1b944a9d8615cb9188e3f027" />
+          </item>
+          <item id="b43aaa7eaa5e4a5abacd3f7433d5b25a" iid="5a6c92aa6dbd468f8dd1eb6bb6ea743e" creation-date="06/13/2025 22:26:33" order-index="6" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="674" y1="454" x2="589" y2="454" start-border-pos="0.875" end-border-pos="0.375" name-position="0,20">
+              <points>
+                <point x="674" y="454" />
+                <point x="589" y="454" />
+              </points>
+            </layout>
+            <relation from="0b837038cdb448bbae97d1af9ba3262d" from-iid="a28e7a517c44418c94ceeda906f074aa" to="76ff9f6b6f9a494d9ffe08262acfe462" to-iid="2db4116d9d7a47489b20eb59baeacdda" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>

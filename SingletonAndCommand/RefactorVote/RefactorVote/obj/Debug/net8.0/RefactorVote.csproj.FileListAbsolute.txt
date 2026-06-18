@@ -1,0 +1,14 @@
+C:\Labs\CSharp\ObserverAndDecorator\RefactorVote\RefactorVote\bin\Debug\net8.0\RefactorVote.exe
+C:\Labs\CSharp\ObserverAndDecorator\RefactorVote\RefactorVote\bin\Debug\net8.0\RefactorVote.deps.json
+C:\Labs\CSharp\ObserverAndDecorator\RefactorVote\RefactorVote\bin\Debug\net8.0\RefactorVote.runtimeconfig.json
+C:\Labs\CSharp\ObserverAndDecorator\RefactorVote\RefactorVote\bin\Debug\net8.0\RefactorVote.dll
+C:\Labs\CSharp\ObserverAndDecorator\RefactorVote\RefactorVote\bin\Debug\net8.0\RefactorVote.pdb
+C:\Labs\CSharp\ObserverAndDecorator\RefactorVote\RefactorVote\obj\Debug\net8.0\RefactorVote.GeneratedMSBuildEditorConfig.editorconfig
+C:\Labs\CSharp\ObserverAndDecorator\RefactorVote\RefactorVote\obj\Debug\net8.0\RefactorVote.AssemblyInfoInputs.cache
+C:\Labs\CSharp\ObserverAndDecorator\RefactorVote\RefactorVote\obj\Debug\net8.0\RefactorVote.AssemblyInfo.cs
+C:\Labs\CSharp\ObserverAndDecorator\RefactorVote\RefactorVote\obj\Debug\net8.0\RefactorVote.csproj.CoreCompileInputs.cache
+C:\Labs\CSharp\ObserverAndDecorator\RefactorVote\RefactorVote\obj\Debug\net8.0\RefactorVote.dll
+C:\Labs\CSharp\ObserverAndDecorator\RefactorVote\RefactorVote\obj\Debug\net8.0\refint\RefactorVote.dll
+C:\Labs\CSharp\ObserverAndDecorator\RefactorVote\RefactorVote\obj\Debug\net8.0\RefactorVote.pdb
+C:\Labs\CSharp\ObserverAndDecorator\RefactorVote\RefactorVote\obj\Debug\net8.0\RefactorVote.genruntimeconfig.cache
+C:\Labs\CSharp\ObserverAndDecorator\RefactorVote\RefactorVote\obj\Debug\net8.0\ref\RefactorVote.dll

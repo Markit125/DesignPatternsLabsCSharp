@@ -1,0 +1,508 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="14.82" multi-file="no" uid="simp6c3b2f9924b3446fa733c37c2108739d" creation-date="06/11/2025 23:10:02">
+  <meta>
+    <name>SuperHeroesGame</name>
+    <authors> </authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>10</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>11</value>
+      </counter>
+      <counter>
+        <item-type type-id="generalization" type="Generalization" />
+        <value>7</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>21</value>
+      </counter>
+      <counter>
+        <item-type type-id="relationship" type="Association" />
+        <value>9</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlClassDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.OperationField</type>
+        <value>18</value>
+      </counter>
+    </fields>
+  </counters>
+  <alias-groups />
+  <management uid="md-2acb7c670603484487c22d523e4d8a30" name="" task-id-sequence="0">
+    <persons>
+      <person id="">
+        <first-name />
+        <last-name />
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-3ae0b8331cdb4b5a8751100397c2e8ed" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types>
+        <type id="Class:83043e4402a1412d8a44ba91b19b6706" name="Arbalet" class-ref="83043e4402a1412d8a44ba91b19b6706" />
+        <type id="Class:6491a16b1d864bf48f5d3215bb9ce89f" name="RunMovement" class-ref="6491a16b1d864bf48f5d3215bb9ce89f" />
+        <type id="Class:5aa0090a028a45da93428c09e90358e7" name="VoinFactory" class-ref="5aa0090a028a45da93428c09e90358e7" />
+        <type id="Class:21f5687ac436495889380993c5889ba7" name="Weapon" class-ref="21f5687ac436495889380993c5889ba7" />
+        <type id="Class:783ddb966d954f2980cff3bce66939fc" name="Sword" class-ref="783ddb966d954f2980cff3bce66939fc" />
+        <type id="Class:0e926c98a05b49ae9932c293d8998cac" name="HeroFactory" class-ref="0e926c98a05b49ae9932c293d8998cac" />
+        <type id="Class:ee7ff52aeb7047e29f4c8b44992eb5b5" name="ElfFactory" class-ref="ee7ff52aeb7047e29f4c8b44992eb5b5" />
+        <type id="Class:3b32e9b57b8e409fb368b2dff9a11963" name="Hero" class-ref="3b32e9b57b8e409fb368b2dff9a11963" />
+        <type id="Class:7222f2482d764400a95ffe4eff597cf7" name="Movement" class-ref="7222f2482d764400a95ffe4eff597cf7" />
+        <type id="Class:4c1bc76cad444cb79cd2cc743e54e8a0" name="FlyMovement" class-ref="4c1bc76cad444cb79cd2cc743e54e8a0" />
+      </types>
+    </custom-types>
+  </types>
+  <items>
+    <item id="4f191c21352e4a59bffce3f0ce1acb97" cid="PROP015" type="property" owner="162e008fe9144b72909e5785d4cff8c2" creator="" creation-date="06/11/2025 23:44:19" visibility="private">
+      <structural-feature type="VoinFactory" type-id="Class:5aa0090a028a45da93428c09e90358e7" />
+    </item>
+    <item id="4d38f7ab91a241b2b4986f1bd9153921" cid="PROP018" type="property" owner="3ab1220af97244a1ae216f3b24ca9aeb" creator="" creation-date="06/11/2025 23:44:53" visibility="private">
+      <structural-feature type="Sword" type-id="Class:783ddb966d954f2980cff3bce66939fc" />
+    </item>
+    <item id="cef0da26e72646fb8d031a23bb3df916" cid="PROP011" type="property" owner="9e09d9194d8241f39b0700b0b2720c32" creator="" creation-date="06/11/2025 23:43:58" visibility="private">
+      <structural-feature type="ElfFactory" type-id="Class:ee7ff52aeb7047e29f4c8b44992eb5b5" />
+    </item>
+    <item id="40c62ae52f7b48e8b28acef9f7684682" cid="PROP013" type="property" owner="a6b8f4cde4d14b69881e7142984e038a" creator="" creation-date="06/11/2025 23:44:11" visibility="private">
+      <structural-feature type="ElfFactory" type-id="Class:ee7ff52aeb7047e29f4c8b44992eb5b5" />
+    </item>
+    <item id="424e26da8eba4b4ea731cd81ebc785b3" cid="PROP008" type="property" owner="21afcc76e19f4a6db21c272237a49bea" creator="" creation-date="06/11/2025 23:42:42" visibility="private">
+      <structural-feature type="Movement" type-id="Class:7222f2482d764400a95ffe4eff597cf7" />
+    </item>
+    <item id="21bbda68ec6d4997bc77a73a63372191" cid="PROP019" type="property" owner="4428ec3244b14d59bdd6552df00dd9d4" creator="" creation-date="06/11/2025 23:47:08" visibility="private">
+      <structural-feature type="Hero" type-id="Class:3b32e9b57b8e409fb368b2dff9a11963" />
+      <property aggregation="shared" />
+    </item>
+    <item id="9d3425f8dcfc487999bd429759298f3c" cid="PROP016" type="property" owner="162e008fe9144b72909e5785d4cff8c2" creator="" creation-date="06/11/2025 23:44:19" visibility="private">
+      <structural-feature type="RunMovement" type-id="Class:6491a16b1d864bf48f5d3215bb9ce89f" />
+    </item>
+    <item id="83f05df8d9884302893109cd83975b9b" cid="PROP005" type="property" owner="9c1807690e9442568c16b478fe326892" creator="" creation-date="06/11/2025 23:42:35" visibility="private">
+      <structural-feature type="Hero" type-id="Class:3b32e9b57b8e409fb368b2dff9a11963" />
+    </item>
+    <item id="ce313400c5c6464eb21c6caba21f9257" cid="PROP020" type="property" owner="4428ec3244b14d59bdd6552df00dd9d4" creator="" creation-date="06/11/2025 23:47:08" visibility="private">
+      <structural-feature type="HeroFactory" type-id="Class:0e926c98a05b49ae9932c293d8998cac" />
+    </item>
+    <item id="678e1b35c5b5452b90e796d36053c6fb" cid="PROP014" type="property" owner="a6b8f4cde4d14b69881e7142984e038a" creator="" creation-date="06/11/2025 23:44:11" visibility="private">
+      <structural-feature type="Arbalet" type-id="Class:83043e4402a1412d8a44ba91b19b6706" />
+    </item>
+    <item id="8ef8a86b9ebc4ec8b27aea74f7fddf62" cid="PROP007" type="property" owner="21afcc76e19f4a6db21c272237a49bea" creator="" creation-date="06/11/2025 23:42:42" visibility="private">
+      <structural-feature type="Hero" type-id="Class:3b32e9b57b8e409fb368b2dff9a11963" />
+    </item>
+    <item id="2ebd5fa4c12c40cd8e7816677e97e604" cid="PROP012" type="property" owner="9e09d9194d8241f39b0700b0b2720c32" creator="" creation-date="06/11/2025 23:43:58" visibility="private">
+      <structural-feature type="FlyMovement" type-id="Class:4c1bc76cad444cb79cd2cc743e54e8a0" />
+    </item>
+    <item id="14793f3f74704c7aaaea019bf8a0d6be" cid="PROP006" type="property" owner="9c1807690e9442568c16b478fe326892" creator="" creation-date="06/11/2025 23:42:35" visibility="private">
+      <structural-feature type="Weapon" type-id="Class:21f5687ac436495889380993c5889ba7" />
+    </item>
+    <item id="ab602f2648a0416e9ac538ab58a6c569" cid="PROP017" type="property" owner="3ab1220af97244a1ae216f3b24ca9aeb" creator="" creation-date="06/11/2025 23:44:53" visibility="private">
+      <structural-feature type="VoinFactory" type-id="Class:5aa0090a028a45da93428c09e90358e7" />
+    </item>
+  </items>
+  <models>
+    <model id="p6e9bcb22734440c8b11c0775e7e5c49a_708191477" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>06/11/2025 23:11:14</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-class" id="p564b23f612e3488b87d47147b74f2d76_441425867" name="ClassDiagram1" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>06/11/2025 23:11:14</creation-date>
+          <change-date>06/11/2025 23:47:08</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="5aa0090a028a45da93428c09e90358e7" cid="C009" type="class" name="VoinFactory" creator="" creation-date="06/11/2025 23:29:03">
+            <operations>
+              <operation id="o66564063b6c74b3b9c68e3ce8813ae87423" cid="OP011" name="CreateMovement" creation-date="06/11/2025 23:29:20" type="Movement" type-id="Class:7222f2482d764400a95ffe4eff597cf7" visibility="public" />
+              <operation id="oea9434ff5b8244e3a072e58e50a2047b47" cid="OP012" name="CreateWeapon" creation-date="06/11/2025 23:29:27" type="Weapon" type-id="Class:21f5687ac436495889380993c5889ba7" visibility="public" />
+            </operations>
+          </item>
+          <item id="21f5687ac436495889380993c5889ba7" cid="C001" type="class" name="Weapon" creator="" creation-date="06/11/2025 23:11:28">
+            <stereotypes>
+              <stereotype name="abstract" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="21f5687ac436495889380993c5889ba7_abstract_c" type="abstract" creation-date="06/11/2025 23:11:57" ref="" />
+            </stereotype-instances>
+            <operations>
+              <operation id="o58d0f568f6754a6087e230a1f4a4dbd7584" cid="OP001" name="Hit" creation-date="06/11/2025 23:11:44" type="" type-id="" visibility="undefined" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="533a6a9fd638426c91464d8fd8d0b7c7" cid="GNR001" type="generalization" creator="" creation-date="06/11/2025 23:14:57" from="83043e4402a1412d8a44ba91b19b6706" to="21f5687ac436495889380993c5889ba7" visibility="package" />
+          <item id="865cd8e8261c4ce8b6196fcad65caedd" cid="GNR006" type="generalization" creator="" creation-date="06/11/2025 23:47:02" from="ee7ff52aeb7047e29f4c8b44992eb5b5" to="0e926c98a05b49ae9932c293d8998cac" visibility="package" />
+          <item id="3b32e9b57b8e409fb368b2dff9a11963" cid="C010" type="class" name="Hero" creator="" creation-date="06/11/2025 23:30:22">
+            <owned-items />
+            <attributes>
+              <attribute id="a6b0913f4a06a46fd914f65c453c71c16311" cid="PROP003" name="weapon" creation-date="06/11/2025 23:41:40" property-ref="d70f5edfcb6b4c06aa2af5431fbcd52c" />
+              <attribute id="a97593eff9e5d4485b7fb656ad1b042fc437" cid="PROP004" name="movement" creation-date="06/11/2025 23:41:52" property-ref="a6bd256bad1a4f44a5c7c594c31d8c68" />
+            </attributes>
+            <operations>
+              <operation id="o264eeff39f1f49bcaac120f4289afc71982" cid="OP015" name="Run" creation-date="06/11/2025 23:39:24" type="" type-id="" visibility="public" />
+              <operation id="o06babf16a6b04fd48c94127934ed7014557" cid="OP016" name="Hit" creation-date="06/11/2025 23:39:29" type="" type-id="" visibility="public" />
+              <operation id="of27bfb346ac9458aa2c3892fd070a0e4796" cid="OP017" name="Hero" creation-date="06/11/2025 23:41:16" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pc611de7f436a4c199a6ce3c27c02e029" name="factory" type="HeroFactory" type-id="Class:0e926c98a05b49ae9932c293d8998cac" creation-date="06/11/2025 23:41:34" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+          <item id="188eaa8ada1e4530ad5efddf7b908f08" cid="GNR002" type="generalization" creator="" creation-date="06/11/2025 23:14:59" from="783ddb966d954f2980cff3bce66939fc" to="21f5687ac436495889380993c5889ba7" visibility="package" />
+          <item id="83043e4402a1412d8a44ba91b19b6706" cid="C003" type="class" name="Arbalet" creator="" creation-date="06/11/2025 23:13:52">
+            <operations>
+              <operation id="of260afd76c264f1cb44b8dfcf0d047d8388" cid="OP003" name="Hit" creation-date="06/11/2025 23:14:36" type="" type-id="" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="a6bd256bad1a4f44a5c7c594c31d8c68" cid="PROP004" type="property" name="movement" owner="3b32e9b57b8e409fb368b2dff9a11963" creator="" creation-date="06/11/2025 23:41:52" visibility="private">
+            <structural-feature type="Movement" type-id="Class:7222f2482d764400a95ffe4eff597cf7" />
+          </item>
+          <item id="9c1807690e9442568c16b478fe326892" cid="REL001" type="relationship" creator="" creation-date="06/11/2025 23:42:35" from="3b32e9b57b8e409fb368b2dff9a11963" to="21f5687ac436495889380993c5889ba7" visibility="package">
+            <owned-items />
+            <relation from="3b32e9b57b8e409fb368b2dff9a11963" to="21f5687ac436495889380993c5889ba7" derived="false">
+              <start-role id="umlar-91884b6a-f97f-4faa-9986-db20ee257533" name="" navigability="" association-type="association" visibility="private" property-ref="83f05df8d9884302893109cd83975b9b" />
+              <end-role id="umlar-f509061d-20a2-478a-ab08-7bb339a01b49" name="" navigability="yes" association-type="association" visibility="private" property-ref="14793f3f74704c7aaaea019bf8a0d6be" />
+            </relation>
+          </item>
+          <item id="d70f5edfcb6b4c06aa2af5431fbcd52c" cid="PROP003" type="property" name="weapon" owner="3b32e9b57b8e409fb368b2dff9a11963" creator="" creation-date="06/11/2025 23:41:40" visibility="private">
+            <structural-feature type="Weapon" type-id="Class:21f5687ac436495889380993c5889ba7" />
+          </item>
+          <item id="a6b8f4cde4d14b69881e7142984e038a" cid="REL005" type="relationship" creator="" creation-date="06/11/2025 23:44:11" from="ee7ff52aeb7047e29f4c8b44992eb5b5" to="83043e4402a1412d8a44ba91b19b6706" visibility="package">
+            <owned-items />
+            <relation from="ee7ff52aeb7047e29f4c8b44992eb5b5" to="83043e4402a1412d8a44ba91b19b6706" derived="false">
+              <start-role id="umlar-d4eeba87-4b6a-4ce8-b903-ac50bc73728c" name="" navigability="" association-type="association" visibility="private" property-ref="40c62ae52f7b48e8b28acef9f7684682" />
+              <end-role id="umlar-80c8382a-0c61-4210-a55d-6f3f84d69ce9" name="" navigability="yes" association-type="association" visibility="private" property-ref="678e1b35c5b5452b90e796d36053c6fb" />
+            </relation>
+          </item>
+          <item id="9e09d9194d8241f39b0700b0b2720c32" cid="REL004" type="relationship" creator="" creation-date="06/11/2025 23:43:58" from="ee7ff52aeb7047e29f4c8b44992eb5b5" to="4c1bc76cad444cb79cd2cc743e54e8a0" visibility="package">
+            <owned-items />
+            <relation from="ee7ff52aeb7047e29f4c8b44992eb5b5" to="4c1bc76cad444cb79cd2cc743e54e8a0" derived="false">
+              <start-role id="umlar-1394b3b6-5861-4dc0-842f-bf866055c369" name="" navigability="" association-type="association" visibility="private" property-ref="cef0da26e72646fb8d031a23bb3df916" />
+              <end-role id="umlar-8df18d0d-51f8-46e4-a84e-febaf3685344" name="" navigability="yes" association-type="association" visibility="private" property-ref="2ebd5fa4c12c40cd8e7816677e97e604" />
+            </relation>
+          </item>
+          <item id="162e008fe9144b72909e5785d4cff8c2" cid="REL006" type="relationship" creator="" creation-date="06/11/2025 23:44:19" from="5aa0090a028a45da93428c09e90358e7" to="6491a16b1d864bf48f5d3215bb9ce89f" visibility="package">
+            <owned-items />
+            <relation from="5aa0090a028a45da93428c09e90358e7" to="6491a16b1d864bf48f5d3215bb9ce89f" derived="false">
+              <start-role id="umlar-68a65b2c-a411-4ce0-80a2-0928744df5d7" name="" navigability="" association-type="association" visibility="private" property-ref="4f191c21352e4a59bffce3f0ce1acb97" />
+              <end-role id="umlar-8f325a83-5503-48a3-a1d5-b4e259e7b5da" name="" navigability="yes" association-type="association" visibility="private" property-ref="9d3425f8dcfc487999bd429759298f3c" />
+            </relation>
+          </item>
+          <item id="6491a16b1d864bf48f5d3215bb9ce89f" cid="C006" type="class" name="RunMovement" creator="" creation-date="06/11/2025 23:15:19">
+            <operations>
+              <operation id="o71b5729f41be44568142ffdf250196eb321" cid="OP006" name="Move" creation-date="06/11/2025 23:16:12" type="" type-id="" visibility="public" />
+            </operations>
+          </item>
+          <item id="fc8126fb0f694b0c93942b5030dfa6fb" cid="GNR004" type="generalization" creator="" creation-date="06/11/2025 23:20:25" from="6491a16b1d864bf48f5d3215bb9ce89f" to="7222f2482d764400a95ffe4eff597cf7" visibility="package" />
+          <item id="7222f2482d764400a95ffe4eff597cf7" cid="C002" type="class" name="Movement" creator="" creation-date="06/11/2025 23:12:44">
+            <stereotypes>
+              <stereotype name="abstract" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="7222f2482d764400a95ffe4eff597cf7_abstract_c" type="abstract" creation-date="06/11/2025 23:13:09" ref="" />
+            </stereotype-instances>
+            <operations>
+              <operation id="oacb475562e3549ab95746f801fbc077f787" cid="OP002" name="Move" creation-date="06/11/2025 23:13:09" type="" type-id="" visibility="undefined" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="783ddb966d954f2980cff3bce66939fc" cid="C004" type="class" name="Sword" creator="" creation-date="06/11/2025 23:14:17">
+            <operations>
+              <operation id="o58964fff58124c94afa537033bfd76dc124" cid="OP004" name="Hit" creation-date="06/11/2025 23:14:41" type="" type-id="" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="3ab1220af97244a1ae216f3b24ca9aeb" cid="REL007" type="relationship" creator="" creation-date="06/11/2025 23:44:53" from="5aa0090a028a45da93428c09e90358e7" to="783ddb966d954f2980cff3bce66939fc" visibility="package">
+            <owned-items />
+            <relation from="5aa0090a028a45da93428c09e90358e7" to="783ddb966d954f2980cff3bce66939fc" derived="false">
+              <start-role id="umlar-64b3b9a1-1f53-42c9-9116-e270045f9a8a" name="" navigability="" association-type="association" visibility="private" property-ref="ab602f2648a0416e9ac538ab58a6c569" />
+              <end-role id="umlar-c6c85df3-773e-435e-9995-b034fd7751b8" name="" navigability="yes" association-type="association" visibility="private" property-ref="4d38f7ab91a241b2b4986f1bd9153921" />
+            </relation>
+          </item>
+          <item id="396784e1dcf84d50a46d254aa3867c65" cid="GNR005" type="generalization" creator="" creation-date="06/11/2025 23:46:58" from="5aa0090a028a45da93428c09e90358e7" to="0e926c98a05b49ae9932c293d8998cac" visibility="package" />
+          <item id="21afcc76e19f4a6db21c272237a49bea" cid="REL002" type="relationship" creator="" creation-date="06/11/2025 23:42:42" from="3b32e9b57b8e409fb368b2dff9a11963" to="7222f2482d764400a95ffe4eff597cf7" visibility="package">
+            <owned-items />
+            <relation from="3b32e9b57b8e409fb368b2dff9a11963" to="7222f2482d764400a95ffe4eff597cf7" derived="false">
+              <start-role id="umlar-14587e87-f86c-4a1f-947a-e24214536678" name="" navigability="" association-type="association" visibility="private" property-ref="8ef8a86b9ebc4ec8b27aea74f7fddf62" />
+              <end-role id="umlar-0a0206af-d76e-405e-8f62-b566b57c3331" name="" navigability="yes" association-type="association" visibility="private" property-ref="424e26da8eba4b4ea731cd81ebc785b3" />
+            </relation>
+          </item>
+          <item id="0e926c98a05b49ae9932c293d8998cac" cid="C007" type="class" name="HeroFactory" creator="" creation-date="06/11/2025 23:22:17">
+            <stereotypes>
+              <stereotype name="abstract" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="0e926c98a05b49ae9932c293d8998cac_abstract_c" type="abstract" creation-date="06/11/2025 23:23:46" ref="" />
+            </stereotype-instances>
+            <operations>
+              <operation id="o66f4d9ead526407d87b224d7f76b9cff620" cid="OP007" name="CreateMovement" creation-date="06/11/2025 23:22:28" type="Movement" type-id="Class:7222f2482d764400a95ffe4eff597cf7" visibility="undefined" />
+              <operation id="o0d2f2597678548aca3df320c3e1a614b646" cid="OP008" name="CreateWeapon" creation-date="06/11/2025 23:23:09" type="Weapon" type-id="Class:21f5687ac436495889380993c5889ba7" visibility="undefined" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="ee7ff52aeb7047e29f4c8b44992eb5b5" cid="C008" type="class" name="ElfFactory" creator="" creation-date="06/11/2025 23:23:59">
+            <operations>
+              <operation id="oa025f9f905ae4db5905f72531d9d5ae2472" cid="OP009" name="CreateMovement" creation-date="06/11/2025 23:28:36" type="Movement" type-id="Class:7222f2482d764400a95ffe4eff597cf7" visibility="public" />
+              <operation id="od0c38446e06b4222bb9fc8121bf9b865796" cid="OP010" name="CreateWeapon" creation-date="06/11/2025 23:28:53" type="Weapon" type-id="Class:21f5687ac436495889380993c5889ba7" visibility="public" />
+            </operations>
+          </item>
+          <item id="eaf1b57c166a487ebe2633857e2563db" cid="GNR003" type="generalization" creator="" creation-date="06/11/2025 23:20:21" from="4c1bc76cad444cb79cd2cc743e54e8a0" to="7222f2482d764400a95ffe4eff597cf7" visibility="package" />
+          <item id="4c1bc76cad444cb79cd2cc743e54e8a0" cid="C005" type="class" name="FlyMovement" creator="" creation-date="06/11/2025 23:15:08">
+            <operations>
+              <operation id="od0d193dbdf514c7f9a4fc0b2a5ba9bab539" cid="OP005" name="Move" creation-date="06/11/2025 23:15:35" type="" type-id="" visibility="public" />
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="4428ec3244b14d59bdd6552df00dd9d4" cid="REL008" type="relationship" creator="" creation-date="06/11/2025 23:47:08" from="3b32e9b57b8e409fb368b2dff9a11963" to="0e926c98a05b49ae9932c293d8998cac" visibility="package">
+            <owned-items />
+            <relation from="3b32e9b57b8e409fb368b2dff9a11963" to="0e926c98a05b49ae9932c293d8998cac" derived="false">
+              <start-role id="umlar-bdc57951-099e-441d-a00a-94df6fe902b9" name="" navigability="" association-type="association" visibility="private" property-ref="21bbda68ec6d4997bc77a73a63372191" />
+              <end-role id="umlar-8eae6767-9d9d-48c6-9d9b-6583a9999d22" name="" navigability="yes" association-type="association" visibility="private" property-ref="ce313400c5c6464eb21c6caba21f9257" />
+            </relation>
+          </item>
+        </abstract-items>
+        <layer id="be67d6f2baf94480b2eab1120cadbbaa" name="Default" visible="true" enabled="true" locked="false">
+          <item id="21f5687ac436495889380993c5889ba7" iid="6c35ddfbbed84ada9b44a869946b4489" show-fields="true" creation-date="06/11/2025 23:11:28" order-index="0" type="entity">
+            <layout ax="766" ay="403" awidth="121" aheight="75" x="766" y="403" width="121" height="83" />
+            <classifier />
+            <class />
+          </item>
+          <item id="7222f2482d764400a95ffe4eff597cf7" iid="1cbd4541aa3f4bcb84f81796bde11002" show-fields="true" creation-date="06/11/2025 23:12:44" order-index="1" type="entity">
+            <layout ax="766" ay="636" awidth="121" aheight="75" x="766" y="636" width="121" height="64" />
+            <classifier />
+            <class />
+          </item>
+          <item id="83043e4402a1412d8a44ba91b19b6706" iid="b26e87f5c50e4bf9949891fc1a38f6ac" show-fields="true" creation-date="06/11/2025 23:13:52" order-index="2" type="entity">
+            <layout ax="626" ay="522" awidth="140" aheight="58" x="626" y="522" width="140" height="63" />
+            <classifier />
+            <class />
+          </item>
+          <item id="783ddb966d954f2980cff3bce66939fc" iid="8e2f9d68be3c4dc7948656bb9079d30c" show-fields="true" creation-date="06/11/2025 23:14:17" order-index="3" type="entity">
+            <layout ax="887" ay="522" awidth="140" aheight="58" x="887" y="522" width="140" height="63" />
+            <classifier />
+            <class />
+          </item>
+          <item id="533a6a9fd638426c91464d8fd8d0b7c7" iid="683b27078d454555bde3bc567ee6ae24" creation-date="06/11/2025 23:14:57" order-index="4" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="730" y1="522" x2="781" y2="478" start-border-pos="0.18564998081752232" end-border-pos="0.7179845384329804" name-position="0,20">
+              <points>
+                <point x="730" y="522" />
+                <point x="781" y="478" />
+              </points>
+            </layout>
+            <relation from="83043e4402a1412d8a44ba91b19b6706" from-iid="b26e87f5c50e4bf9949891fc1a38f6ac" to="21f5687ac436495889380993c5889ba7" to-iid="6c35ddfbbed84ada9b44a869946b4489" />
+          </item>
+          <item id="188eaa8ada1e4530ad5efddf7b908f08" iid="f499903cc1af432599fa00e8942e3694" creation-date="06/11/2025 23:14:59" order-index="5" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="923" y1="522" x2="871" y2="478" start-border-pos="0.06388353620256697" end-border-pos="0.5333742504277506" name-position="0,20">
+              <points>
+                <point x="923" y="522" />
+                <point x="871" y="478" />
+              </points>
+            </layout>
+            <relation from="783ddb966d954f2980cff3bce66939fc" from-iid="8e2f9d68be3c4dc7948656bb9079d30c" to="21f5687ac436495889380993c5889ba7" to-iid="6c35ddfbbed84ada9b44a869946b4489" />
+          </item>
+          <item id="4c1bc76cad444cb79cd2cc743e54e8a0" iid="112a1f59fcfd486487f4a56cf01c4939" show-fields="true" creation-date="06/11/2025 23:15:08" order-index="6" type="entity">
+            <layout ax="626" ay="767" awidth="140" aheight="58" x="626" y="767" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="6491a16b1d864bf48f5d3215bb9ce89f" iid="ac73124436104ff7b56cdde8271ee7bd" show-fields="true" creation-date="06/11/2025 23:15:19" order-index="7" type="entity">
+            <layout ax="887" ay="768" awidth="140" aheight="58" x="887" y="768" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="eaf1b57c166a487ebe2633857e2563db" iid="3005b7b27ee74b4e88a4cc404e4e934e" creation-date="06/11/2025 23:20:21" order-index="8" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="727" y1="767" x2="787" y2="711" start-border-pos="0.18018144880022322" end-border-pos="0.7074921663142433" name-position="0,20">
+              <points>
+                <point x="727" y="767" />
+                <point x="787" y="711" />
+              </points>
+            </layout>
+            <relation from="4c1bc76cad444cb79cd2cc743e54e8a0" from-iid="112a1f59fcfd486487f4a56cf01c4939" to="7222f2482d764400a95ffe4eff597cf7" to-iid="1cbd4541aa3f4bcb84f81796bde11002" />
+          </item>
+          <item id="fc8126fb0f694b0c93942b5030dfa6fb" iid="d478cb6e74454a5c9029fa3218ed73d8" creation-date="06/11/2025 23:20:25" order-index="9" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="926" y1="768" x2="865" y2="711" start-border-pos="0.06984612601143973" end-border-pos="0.5446146815276343" name-position="0,20">
+              <points>
+                <point x="926" y="768" />
+                <point x="865" y="711" />
+              </points>
+            </layout>
+            <relation from="6491a16b1d864bf48f5d3215bb9ce89f" from-iid="ac73124436104ff7b56cdde8271ee7bd" to="7222f2482d764400a95ffe4eff597cf7" to-iid="1cbd4541aa3f4bcb84f81796bde11002" />
+          </item>
+          <item id="0e926c98a05b49ae9932c293d8998cac" iid="09722ef4f4294d2bb656bfd78cdfd699" show-fields="true" creation-date="06/11/2025 23:22:17" order-index="10" type="entity">
+            <layout ax="245" ay="486" awidth="203" aheight="94" x="245" y="486" width="203" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="ee7ff52aeb7047e29f4c8b44992eb5b5" iid="26d995b7cbf549cf9fef4d0e8b0aedd9" show-fields="true" creation-date="06/11/2025 23:23:59" order-index="11" type="entity">
+            <layout ax="379" ay="635.5" awidth="216" aheight="77" x="379" y="635.5" width="216" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="5aa0090a028a45da93428c09e90358e7" iid="d57395bc30fd448f96c35135f762a261" show-fields="true" creation-date="06/11/2025 23:29:03" order-index="12" type="entity">
+            <layout ax="98" ay="634.5" awidth="216" aheight="77" x="98" y="634.5" width="216" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="3b32e9b57b8e409fb368b2dff9a11963" iid="c198fd4d5cf44e8b9bd87170ab13e08c" show-fields="true" creation-date="06/11/2025 23:30:22" order-index="13" type="entity">
+            <layout ax="475" ay="213" awidth="187" aheight="134" x="475" y="213" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="9c1807690e9442568c16b478fe326892" iid="4914be8e988743ebb26031a88d5b6c84" creation-date="06/11/2025 23:42:35" order-index="14" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="568" y1="347" x2="766" y2="440" start-border-pos="0.625668449197861" end-border-pos="0.8766666666666667" name-position="0,20">
+              <points>
+                <point x="568" y="347" />
+                <point x="568" y="440.5" />
+                <point x="766" y="440" />
+              </points>
+            </layout>
+            <relation from="3b32e9b57b8e409fb368b2dff9a11963" from-iid="c198fd4d5cf44e8b9bd87170ab13e08c" to="21f5687ac436495889380993c5889ba7" to-iid="6c35ddfbbed84ada9b44a869946b4489" />
+          </item>
+          <item id="21afcc76e19f4a6db21c272237a49bea" iid="505308436cd047c69dcea7a7a64ff434" creation-date="06/11/2025 23:42:42" order-index="15" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-end-point="true" lock-to-fields="true" auto-path="" x1="662" y1="280" x2="887" y2="674" start-border-pos="0.375" end-border-pos="0.3766666650772095" end-local-pos="38" name-position="0,20">
+              <points>
+                <point x="662" y="280" />
+                <point x="1166" y="280" />
+                <point x="1167" y="673" />
+                <point x="887" y="674" />
+              </points>
+            </layout>
+            <relation from="3b32e9b57b8e409fb368b2dff9a11963" from-iid="c198fd4d5cf44e8b9bd87170ab13e08c" to="7222f2482d764400a95ffe4eff597cf7" to-iid="1cbd4541aa3f4bcb84f81796bde11002" />
+          </item>
+          <item id="9e09d9194d8241f39b0700b0b2720c32" iid="bef7f8b2b10d46c3a8554e65bb9e2331" creation-date="06/11/2025 23:43:58" order-index="16" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="487" y1="712" x2="626" y2="796" start-border-pos="0.625" end-border-pos="0.875" name-position="0,20">
+              <points>
+                <point x="487" y="712" />
+                <point x="487" y="796" />
+                <point x="626" y="796" />
+              </points>
+            </layout>
+            <relation from="ee7ff52aeb7047e29f4c8b44992eb5b5" from-iid="26d995b7cbf549cf9fef4d0e8b0aedd9" to="4c1bc76cad444cb79cd2cc743e54e8a0" to-iid="112a1f59fcfd486487f4a56cf01c4939" />
+          </item>
+          <item id="a6b8f4cde4d14b69881e7142984e038a" iid="de0caa258ef047d59c1707daa166a4cc" creation-date="06/11/2025 23:44:11" order-index="17" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="487" y1="636" x2="626" y2="551" start-border-pos="0.125" end-border-pos="0.875" name-position="0,20">
+              <points>
+                <point x="487" y="636" />
+                <point x="487" y="551" />
+                <point x="626" y="551" />
+              </points>
+            </layout>
+            <relation from="ee7ff52aeb7047e29f4c8b44992eb5b5" from-iid="26d995b7cbf549cf9fef4d0e8b0aedd9" to="83043e4402a1412d8a44ba91b19b6706" to-iid="b26e87f5c50e4bf9949891fc1a38f6ac" />
+          </item>
+          <item id="162e008fe9144b72909e5785d4cff8c2" iid="81a46ba00383441cb31468acddb982cb" creation-date="06/11/2025 23:44:19" order-index="18" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="206" y1="712" x2="957" y2="826" start-border-pos="0.6248079405890571" end-border-pos="0.6245068141392299" name-position="0,20">
+              <points>
+                <point x="206" y="712" />
+                <point x="207" y="902" />
+                <point x="958" y="902" />
+                <point x="957" y="826" />
+              </points>
+            </layout>
+            <relation from="5aa0090a028a45da93428c09e90358e7" from-iid="d57395bc30fd448f96c35135f762a261" to="6491a16b1d864bf48f5d3215bb9ce89f" to-iid="ac73124436104ff7b56cdde8271ee7bd" />
+          </item>
+          <item id="3ab1220af97244a1ae216f3b24ca9aeb" iid="7039459eef7540c7bd329f6c1b0b0f3c" creation-date="06/11/2025 23:44:53" order-index="19" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-to-fields="false" auto-path="" x1="178" y1="712" x2="1027" y2="551" start-border-pos="0.6574074074074074" end-border-pos="0.375" start-local-pos="81.82617" name-position="0,20">
+              <points>
+                <point x="178" y="712" />
+                <point x="177" y="928" />
+                <point x="1114" y="928" />
+                <point x="1112" y="551" />
+                <point x="1027" y="551" />
+              </points>
+            </layout>
+            <relation from="5aa0090a028a45da93428c09e90358e7" from-iid="d57395bc30fd448f96c35135f762a261" to="783ddb966d954f2980cff3bce66939fc" to-iid="8e2f9d68be3c4dc7948656bb9079d30c" />
+          </item>
+          <item id="396784e1dcf84d50a46d254aa3867c65" iid="8cb0cb59e34f4f28b77af2bd5d3edf53" creation-date="06/11/2025 23:46:58" order-index="20" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="245" y1="634" x2="299" y2="580" start-border-pos="0.1701388888888889" end-border-pos="0.6834975369458128" name-position="0,20">
+              <points>
+                <point x="245" y="634" />
+                <point x="299" y="580" />
+              </points>
+            </layout>
+            <relation from="5aa0090a028a45da93428c09e90358e7" from-iid="d57395bc30fd448f96c35135f762a261" to="0e926c98a05b49ae9932c293d8998cac" to-iid="09722ef4f4294d2bb656bfd78cdfd699" />
+          </item>
+          <item id="865cd8e8261c4ce8b6196fcad65caedd" iid="4bea5b921538497cb1c6062e169d165f" creation-date="06/11/2025 23:47:02" order-index="21" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="449" y1="636" x2="393" y2="580" start-border-pos="0.08101851851851852" end-border-pos="0.5677339901477833" name-position="0,20">
+              <points>
+                <point x="449" y="636" />
+                <point x="393" y="580" />
+              </points>
+            </layout>
+            <relation from="ee7ff52aeb7047e29f4c8b44992eb5b5" from-iid="26d995b7cbf549cf9fef4d0e8b0aedd9" to="0e926c98a05b49ae9932c293d8998cac" to-iid="09722ef4f4294d2bb656bfd78cdfd699" />
+          </item>
+          <item id="4428ec3244b14d59bdd6552df00dd9d4" iid="9e8b5ff2580a4f1a9391506233d02866" creation-date="06/11/2025 23:47:08" order-index="22" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-to-fields="false" auto-path="" x1="475" y1="280" x2="346" y2="486" start-border-pos="0.875" end-border-pos="0.12438423645320197" name-position="0,20">
+              <points>
+                <point x="475" y="280" />
+                <point x="346" y="280" />
+                <point x="346" y="486" />
+              </points>
+            </layout>
+            <relation from="3b32e9b57b8e409fb368b2dff9a11963" from-iid="c198fd4d5cf44e8b9bd87170ab13e08c" to="0e926c98a05b49ae9932c293d8998cac" to-iid="09722ef4f4294d2bb656bfd78cdfd699" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>

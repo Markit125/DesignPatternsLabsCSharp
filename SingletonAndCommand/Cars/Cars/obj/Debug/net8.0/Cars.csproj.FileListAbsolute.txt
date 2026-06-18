@@ -1,0 +1,14 @@
+C:\Labs\CSharp\ObserverAndDecorator\Cars\Cars\bin\Debug\net8.0\Cars.exe
+C:\Labs\CSharp\ObserverAndDecorator\Cars\Cars\bin\Debug\net8.0\Cars.deps.json
+C:\Labs\CSharp\ObserverAndDecorator\Cars\Cars\bin\Debug\net8.0\Cars.runtimeconfig.json
+C:\Labs\CSharp\ObserverAndDecorator\Cars\Cars\bin\Debug\net8.0\Cars.dll
+C:\Labs\CSharp\ObserverAndDecorator\Cars\Cars\bin\Debug\net8.0\Cars.pdb
+C:\Labs\CSharp\ObserverAndDecorator\Cars\Cars\obj\Debug\net8.0\Cars.GeneratedMSBuildEditorConfig.editorconfig
+C:\Labs\CSharp\ObserverAndDecorator\Cars\Cars\obj\Debug\net8.0\Cars.AssemblyInfoInputs.cache
+C:\Labs\CSharp\ObserverAndDecorator\Cars\Cars\obj\Debug\net8.0\Cars.AssemblyInfo.cs
+C:\Labs\CSharp\ObserverAndDecorator\Cars\Cars\obj\Debug\net8.0\Cars.csproj.CoreCompileInputs.cache
+C:\Labs\CSharp\ObserverAndDecorator\Cars\Cars\obj\Debug\net8.0\Cars.dll
+C:\Labs\CSharp\ObserverAndDecorator\Cars\Cars\obj\Debug\net8.0\refint\Cars.dll
+C:\Labs\CSharp\ObserverAndDecorator\Cars\Cars\obj\Debug\net8.0\Cars.pdb
+C:\Labs\CSharp\ObserverAndDecorator\Cars\Cars\obj\Debug\net8.0\Cars.genruntimeconfig.cache
+C:\Labs\CSharp\ObserverAndDecorator\Cars\Cars\obj\Debug\net8.0\ref\Cars.dll

@@ -1,0 +1,14 @@
+C:\Labs\CSharp\ObserverAndDecorator\SpeedCalculator\SpeedCalculator\bin\Debug\net8.0\SpeedCalculator.exe
+C:\Labs\CSharp\ObserverAndDecorator\SpeedCalculator\SpeedCalculator\bin\Debug\net8.0\SpeedCalculator.deps.json
+C:\Labs\CSharp\ObserverAndDecorator\SpeedCalculator\SpeedCalculator\bin\Debug\net8.0\SpeedCalculator.runtimeconfig.json
+C:\Labs\CSharp\ObserverAndDecorator\SpeedCalculator\SpeedCalculator\bin\Debug\net8.0\SpeedCalculator.dll
+C:\Labs\CSharp\ObserverAndDecorator\SpeedCalculator\SpeedCalculator\bin\Debug\net8.0\SpeedCalculator.pdb
+C:\Labs\CSharp\ObserverAndDecorator\SpeedCalculator\SpeedCalculator\obj\Debug\net8.0\SpeedCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Labs\CSharp\ObserverAndDecorator\SpeedCalculator\SpeedCalculator\obj\Debug\net8.0\SpeedCalculator.AssemblyInfoInputs.cache
+C:\Labs\CSharp\ObserverAndDecorator\SpeedCalculator\SpeedCalculator\obj\Debug\net8.0\SpeedCalculator.AssemblyInfo.cs
+C:\Labs\CSharp\ObserverAndDecorator\SpeedCalculator\SpeedCalculator\obj\Debug\net8.0\SpeedCalculator.csproj.CoreCompileInputs.cache
+C:\Labs\CSharp\ObserverAndDecorator\SpeedCalculator\SpeedCalculator\obj\Debug\net8.0\SpeedCalculator.dll
+C:\Labs\CSharp\ObserverAndDecorator\SpeedCalculator\SpeedCalculator\obj\Debug\net8.0\refint\SpeedCalculator.dll
+C:\Labs\CSharp\ObserverAndDecorator\SpeedCalculator\SpeedCalculator\obj\Debug\net8.0\SpeedCalculator.pdb
+C:\Labs\CSharp\ObserverAndDecorator\SpeedCalculator\SpeedCalculator\obj\Debug\net8.0\SpeedCalculator.genruntimeconfig.cache
+C:\Labs\CSharp\ObserverAndDecorator\SpeedCalculator\SpeedCalculator\obj\Debug\net8.0\ref\SpeedCalculator.dll

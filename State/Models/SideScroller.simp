@@ -1,0 +1,297 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="14.82" multi-file="no" uid="simpc1d6ab5b7a8c4ea18fb6e4e11502a2b0" creation-date="06/17/2025 19:54:19">
+  <meta>
+    <name>SideScroller</name>
+    <authors> </authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>3</value>
+      </counter>
+      <counter>
+        <item-type stereotype="interface" type-id="uml-interface-classifier" type="Interface" />
+        <value>1</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>7</value>
+      </counter>
+      <counter>
+        <item-type type-id="uml-interface-classifier" type="Interface" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="realization" type="Realization" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="relationship" type="Association" />
+        <value>3</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlClassDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.OperationField</type>
+        <value>6</value>
+      </counter>
+    </fields>
+  </counters>
+  <alias-groups />
+  <management uid="md-d073a74c8d91425080ff4515e607c201" name="" task-id-sequence="0">
+    <persons>
+      <person id="">
+        <first-name />
+        <last-name />
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-e4ece7d2c838448d8321eab01398f903" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types>
+        <type id="void" name="void" />
+        <type id="Hero" name="Hero" />
+        <type id="IHeroState" name="IHeroState" />
+        <type id="Class:2fd591f6bd1d42d1969d3424fdea3b0f" name="Hero" class-ref="2fd591f6bd1d42d1969d3424fdea3b0f" />
+      </types>
+    </custom-types>
+  </types>
+  <items>
+    <item id="f17bf149ef8e4f35b642a6e8926668b3" cid="PROP001" type="property" name="name" owner="2fd591f6bd1d42d1969d3424fdea3b0f" creator="" creation-date="06/17/2025 19:55:26" visibility="public">
+      <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+        <text-style type="name" color="#555555" font="Segoe UI;11.25;B" />
+        <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+        <text-style type="text" color="#555555" font="Segoe UI;9.75;" horizontal-alignment="left" />
+        <text-style type="tagged-value" color="#555555" font="Segoe UI;9.75;" />
+        <text-style type="stereotype" color="#555555" font="Segoe UI;9;I" />
+        <background type="solid" colors="#F2F2F2,#F2F2F2" />
+        <border color="#555555" width="2" />
+        <label-connector color="#80000000" dash-style="Dash" />
+        <alternate-styles>
+          <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="3" glow-color="#FFFFFF" accuracy="0.9">
+            <text-style type="name" color="#E9E9E9" font="Segoe UI;11.25;B" />
+            <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+            <text-style type="text" color="#E9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" />
+            <text-style type="tagged-value" color="#E9E9E9" font="Segoe UI;9.75;" />
+            <text-style type="stereotype" color="#E9E9E9" font="Segoe UI;9;I" />
+            <background type="solid" colors="#203D85,#203D85" />
+            <border color="#203D85" width="2" />
+            <label-connector color="#80000000" dash-style="Dash" />
+          </alternate-style>
+        </alternate-styles>
+      </style>
+      <structural-feature type="String" type-id="Uml.String" />
+    </item>
+    <item id="bef07c925c774e44ae599b2b699bbde6" cid="PROP006" type="property" owner="40c2921f23974e9fa3afb484be7550e7" creator="" creation-date="06/17/2025 20:04:17" visibility="private" />
+    <item id="a3ac37eb52de40538a158d03cca51271" cid="PROP002" type="property" name="state" owner="2fd591f6bd1d42d1969d3424fdea3b0f" creator="" creation-date="06/17/2025 19:55:31" visibility="private">
+      <style style-name="Default" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+        <text-style type="name" color="#555555" font="Segoe UI;11.25;B" />
+        <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+        <text-style type="text" color="#555555" font="Segoe UI;9.75;" horizontal-alignment="left" />
+        <text-style type="tagged-value" color="#555555" font="Segoe UI;9.75;" />
+        <text-style type="stereotype" color="#555555" font="Segoe UI;9;I" />
+        <background type="solid" colors="#F2F2F2,#F2F2F2" />
+        <border color="#555555" width="2" />
+        <label-connector color="#80000000" dash-style="Dash" />
+        <alternate-styles>
+          <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="3" glow-color="#FFFFFF" accuracy="0.9">
+            <text-style type="name" color="#E9E9E9" font="Segoe UI;11.25;B" />
+            <text-style type="part-header" color="#1E1E1E" font="Verdana;9;I" />
+            <text-style type="text" color="#E9E9E9" font="Segoe UI;9.75;" horizontal-alignment="left" />
+            <text-style type="tagged-value" color="#E9E9E9" font="Segoe UI;9.75;" />
+            <text-style type="stereotype" color="#E9E9E9" font="Segoe UI;9;I" />
+            <background type="solid" colors="#203D85,#203D85" />
+            <border color="#203D85" width="2" />
+            <label-connector color="#80000000" dash-style="Dash" />
+          </alternate-style>
+        </alternate-styles>
+      </style>
+      <structural-feature type="IHeroState" type-id="IHeroState" />
+    </item>
+    <item id="e1a55fe9fdab4957aca2e59bd2fd5885" cid="PROP005" type="property" owner="40c2921f23974e9fa3afb484be7550e7" creator="" creation-date="06/17/2025 20:04:17" visibility="private">
+      <structural-feature type="Hero" type-id="Class:2fd591f6bd1d42d1969d3424fdea3b0f" />
+      <property aggregation="composite" />
+    </item>
+  </items>
+  <models>
+    <model id="p78f1ebf43ba2429499887fd5cd7867b5_225709445" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>06/17/2025 19:54:47</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-class" id="pb7363dfdc62d43709ff358b34ccbe5c6_317579353" name="ClassDiagram1" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="180,0">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>06/17/2025 19:54:47</creation-date>
+          <change-date>06/17/2025 20:04:17</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="40c2921f23974e9fa3afb484be7550e7" cid="REL002" type="relationship" creator="" creation-date="06/17/2025 20:04:17" from="2fd591f6bd1d42d1969d3424fdea3b0f" to="acd428c11c674ba693d3b62b4207c025" visibility="package">
+            <owned-items />
+            <relation from="2fd591f6bd1d42d1969d3424fdea3b0f" to="acd428c11c674ba693d3b62b4207c025" derived="false">
+              <start-role id="umlar-0b0b4ec8-92fd-4252-981d-da38d6306f58" name="" navigability="" association-type="composition" visibility="private" attribute-ref="ad306045beb3945d39f01fb317db72c61407" property-ref="e1a55fe9fdab4957aca2e59bd2fd5885" />
+              <end-role id="umlar-f39f6c6d-c86d-4173-b94a-fabeb1981344" name="" navigability="" association-type="association" visibility="private" property-ref="bef07c925c774e44ae599b2b699bbde6" />
+            </relation>
+          </item>
+          <item id="acd428c11c674ba693d3b62b4207c025" cid="I001" type="uml-interface-classifier" name="IHeroInterface" creator="" creation-date="06/17/2025 20:02:03">
+            <stereotypes>
+              <stereotype name="interface" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="acd428c11c674ba693d3b62b4207c025_interface_c" type="interface" creation-date="06/17/2025 20:02:03" ref="" />
+            </stereotype-instances>
+            <operations>
+              <operation id="o5f141cb2131948d489c1986ea6c155de568" cid="OP005" name="HandleInput" creation-date="06/17/2025 20:02:11" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="p820a1730153a473b85967bccef4ec819" name="hero" type="Hero" type-id="Hero" creation-date="06/17/2025 20:02:27" />
+                  <parameter id="p8985d8ab8659420a9a049a0650d25618" name="key" type="String" type-id="Uml.String" creation-date="06/17/2025 20:02:27" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+          <item id="2fd591f6bd1d42d1969d3424fdea3b0f" cid="C002" type="class" name="Hero" creator="" creation-date="06/17/2025 19:55:22">
+            <owned-items />
+            <attributes>
+              <attribute id="ad306045beb3945d39f01fb317db72c61407" cid="PROP001" name="name" creation-date="06/17/2025 19:55:26" property-ref="f17bf149ef8e4f35b642a6e8926668b3" />
+              <attribute id="ac6d68486857d4dd5a245cb05990216a7218" cid="PROP002" name="state" creation-date="06/17/2025 19:55:31" property-ref="a3ac37eb52de40538a158d03cca51271" />
+            </attributes>
+            <operations>
+              <operation id="of1e8b77ae2ed45ab9cb5bef8345eb14b492" cid="OP002" name="SetState" creation-date="06/17/2025 19:56:00" type="void" type-id="void" visibility="package">
+                <parameters>
+                  <parameter id="p78da4f2317a84d48a0bfb77c17414ee3" name="state" type="IHeroState" type-id="IHeroState" creation-date="06/17/2025 19:56:14" />
+                </parameters>
+              </operation>
+              <operation id="o99ebc566911442ab847360c7e71b6951993" cid="OP003" name="HandleInput" creation-date="06/17/2025 19:56:15" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="pee20d52baee240948360a876190b38ac" name="key" type="String" type-id="Uml.String" creation-date="06/17/2025 19:56:40" />
+                </parameters>
+              </operation>
+            </operations>
+            <source-codes>
+              <source-code language="ActionScript" />
+            </source-codes>
+          </item>
+          <item id="881cd1204ba14905849f02568064852f" cid="C001" type="class" name="IdleState" creator="" creation-date="06/17/2025 19:54:51">
+            <operations>
+              <operation id="oe98a8c8c2abb4dcc9b0021fb46127cd9406" cid="OP001" name="HandleInput" creation-date="06/17/2025 19:55:02" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="pdc793e62d7bd43698e2d0ab82e1a42a6" name="hero" type="Hero" type-id="Hero" creation-date="06/17/2025 19:55:19" />
+                  <parameter id="pc1e4a2bbe03544d4864c2a4d5476ce81" name="key" type="String" type-id="Uml.String" creation-date="06/17/2025 19:55:19" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+          <item id="cf5d95d0f0e0449ba8945f02828da315" cid="REA003" type="realization" creator="" creation-date="06/17/2025 20:03:12" to="acd428c11c674ba693d3b62b4207c025" visibility="package" />
+          <item id="f3e1a4a05c604f1da34b0e3c790193a9" cid="REA002" type="realization" creator="" creation-date="06/17/2025 20:03:09" from="881cd1204ba14905849f02568064852f" to="acd428c11c674ba693d3b62b4207c025" visibility="package" />
+          <item id="624060c7c8d646a6946e3a3a2939a74f" cid="C003" type="class" name="JumpingState" creator="" creation-date="06/17/2025 20:01:33">
+            <operations>
+              <operation id="od1a30032e2894429a6f8e2592023b2fc355" cid="OP004" name="HandleInput" creation-date="06/17/2025 20:01:45" type="void" type-id="void" visibility="public">
+                <parameters>
+                  <parameter id="p6e96cd1368484016bc18d0699f3a9421" name="hero" type="Hero" type-id="Hero" creation-date="06/17/2025 20:02:01" />
+                  <parameter id="pbf2412a177664b72be1daaca9c3f3428" name="key" type="String" type-id="Uml.String" creation-date="06/17/2025 20:02:01" />
+                </parameters>
+              </operation>
+            </operations>
+          </item>
+        </abstract-items>
+        <layer id="751267ae99e24383a48e94131b8d7e71" name="Default" visible="true" enabled="true" locked="false">
+          <item id="881cd1204ba14905849f02568064852f" iid="7d0eaf6003a849abbcdd2f69904f6581" show-fields="true" creation-date="06/17/2025 19:54:51" order-index="0" type="entity">
+            <layout ax="229" ay="502" awidth="140" aheight="76" x="229" y="502" width="140" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="2fd591f6bd1d42d1969d3424fdea3b0f" iid="55856bef388345b38c9b0ed1b6913ce2" show-fields="true" creation-date="06/17/2025 19:55:22" order-index="1" type="entity">
+            <layout ax="658" ay="312.5" awidth="226" aheight="115" x="658" y="312.5" width="226" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="624060c7c8d646a6946e3a3a2939a74f" iid="bd2afba45cc94d229dab4d767c7a1570" show-fields="true" creation-date="06/17/2025 20:01:33" order-index="2" type="entity">
+            <layout ax="445" ay="502" awidth="279" aheight="58" x="445" y="502" width="279" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="acd428c11c674ba693d3b62b4207c025" iid="d0286eebfeac4cd2ab6469980c2ff518" creation-date="06/17/2025 20:02:03" order-index="3" type="entity">
+            <layout ax="268" ay="331" awidth="279" aheight="78" x="268" y="331" width="279" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="f3e1a4a05c604f1da34b0e3c790193a9" iid="e0ca0ea2363240e5a4c6262651b83eb3" creation-date="06/17/2025 20:03:09" order-index="4" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="323" y1="502" x2="383" y2="409" start-border-pos="0.1685084206717355" end-border-pos="0.6469586826994428" name-position="0,20">
+              <points>
+                <point x="323" y="502" />
+                <point x="383" y="409" />
+              </points>
+            </layout>
+            <relation from="881cd1204ba14905849f02568064852f" from-iid="7d0eaf6003a849abbcdd2f69904f6581" to="acd428c11c674ba693d3b62b4207c025" to-iid="d0286eebfeac4cd2ab6469980c2ff518" />
+          </item>
+          <item id="cf5d95d0f0e0449ba8945f02828da315" iid="61a4837ebbdc4bcd88174cf7c32df23d" creation-date="06/17/2025 20:03:12" order-index="5" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-to-fields="false" auto-path="" x1="552" y1="502" x2="451" y2="409" start-border-pos="0.09587813913822174" end-border-pos="0.5864287892550123" start-local-pos="107" name-position="0,20">
+              <points>
+                <point x="552" y="502" />
+                <point x="451" y="409" />
+              </points>
+            </layout>
+            <relation to="acd428c11c674ba693d3b62b4207c025" to-iid="d0286eebfeac4cd2ab6469980c2ff518" />
+          </item>
+          <item id="40c2921f23974e9fa3afb484be7550e7" iid="e6b7297b0192403aa0ae6ecd18df4586" creation-date="06/17/2025 20:04:17" order-index="6" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" start-auto-side="false" lock-to-fields="true" auto-path="" x1="658" y1="372" x2="547" y2="370" start-border-pos="0.8717391304347826" end-border-pos="0.375" start-local-pos="59.5" name-position="0,20">
+              <points>
+                <point x="658" y="372" />
+                <point x="547" y="370" />
+              </points>
+            </layout>
+            <relation from="2fd591f6bd1d42d1969d3424fdea3b0f" from-iid="55856bef388345b38c9b0ed1b6913ce2" from-field="ac6d68486857d4dd5a245cb05990216a7218" to="acd428c11c674ba693d3b62b4207c025" to-iid="d0286eebfeac4cd2ab6469980c2ff518" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>
